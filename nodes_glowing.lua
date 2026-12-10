@@ -449,6 +449,8 @@ minetest.register_node("too_many_stones:glow_willemite_cracked_brick", {
 	light_source = minetest.LIGHT_MAX,
 })
 
+if too_many_stones.enabled("crafting") then
+
 --
 -- Crafting
 --
@@ -663,6 +665,10 @@ minetest.register_craft({
 	recipe = "too_many_stones:glow_willemite_brick",
 })
 
+end
+
+if too_many_stones.enabled("mapgen") then
+
 --
 -- Mapgen
 --
@@ -751,7 +757,7 @@ if minetest.get_modpath("mcl_mapgen_core") ~= nil then
 	minetest.register_ore({
 		ore_type       = "scatter",
 		ore            = "too_many_stones:glow_apatite",
-		wherein        = "mapgen_stone",
+		wherein        = {"mapgen_stone", "mcl_deepslate:deepslate"},
 		clust_scarcity = 48 * 48 * 48,
 		clust_num_ores = 20,
 		clust_size     = 5,
@@ -762,7 +768,7 @@ if minetest.get_modpath("mcl_mapgen_core") ~= nil then
 	minetest.register_ore({
 		ore_type       = "scatter",
 		ore            = "too_many_stones:glow_calcite",
-		wherein        = "mapgen_stone",
+		wherein        = {"mapgen_stone", "mcl_deepslate:deepslate"},
 		clust_scarcity = 48 * 48 * 48,
 		clust_num_ores = 20,
 		clust_size     = 5,
@@ -773,7 +779,7 @@ if minetest.get_modpath("mcl_mapgen_core") ~= nil then
 	minetest.register_ore({
 		ore_type       = "scatter",
 		ore            = "too_many_stones:glow_esperite",
-		wherein        = "mapgen_stone",
+		wherein        = {"mapgen_stone", "mcl_deepslate:deepslate"},
 		clust_scarcity = 48 * 48 * 48,
 		clust_num_ores = 20,
 		clust_size     = 5,
@@ -784,7 +790,7 @@ if minetest.get_modpath("mcl_mapgen_core") ~= nil then
 	minetest.register_ore({
 		ore_type       = "scatter",
 		ore            = "too_many_stones:glow_fluorite",
-		wherein        = "mapgen_stone",
+		wherein        = {"mapgen_stone", "mcl_deepslate:deepslate"},
 		clust_scarcity = 48 * 48 * 48,
 		clust_num_ores = 20,
 		clust_size     = 5,
@@ -795,7 +801,7 @@ if minetest.get_modpath("mcl_mapgen_core") ~= nil then
 	minetest.register_ore({
 		ore_type       = "scatter",
 		ore            = "too_many_stones:glow_selenite",
-		wherein        = "mapgen_stone",
+		wherein        = {"mapgen_stone", "mcl_deepslate:deepslate"},
 		clust_scarcity = 48 * 48 * 48,
 		clust_num_ores = 20,
 		clust_size     = 5,
@@ -806,7 +812,7 @@ if minetest.get_modpath("mcl_mapgen_core") ~= nil then
 	minetest.register_ore({
 		ore_type       = "scatter",
 		ore            = "too_many_stones:glow_sodalite",
-		wherein        = "mapgen_stone",
+		wherein        = {"mapgen_stone", "mcl_deepslate:deepslate"},
 		clust_scarcity = 48 * 48 * 48,
 		clust_num_ores = 20,
 		clust_size     = 5,
@@ -817,12 +823,14 @@ if minetest.get_modpath("mcl_mapgen_core") ~= nil then
 	minetest.register_ore({
 		ore_type       = "scatter",
 		ore            = "too_many_stones:glow_willemite",
-		wherein        = "mapgen_stone",
+		wherein        = {"mapgen_stone", "mcl_deepslate:deepslate"},
 		clust_scarcity = 48 * 48 * 48,
 		clust_num_ores = 20,
 		clust_size     = 5,
 		y_max          = -40,
 		y_min          = -64,
 	})
+
+end
 
 end

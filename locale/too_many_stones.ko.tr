@@ -1,0 +1,2650 @@
+# textdomain: too_many_stones
+
+Too Many Stones=돌이 너무 많아
+90 stones that will spawn in most games. Supports English, Español, Français, Deutsch, Pусский, Português, 日本語, Kiswahili, 简体中文, 繁體中文, Italiano, Nederlands, 한국어=대부분의 게임에서 생성되는 90가지 돌. English, Español, Français, Deutsch, Pусский, Português, 日本語, Kiswahili, 简体中文, 繁體中文, Italiano, Nederlands, 한국어 지원
+
+### nodes.lua ###
+
+Aegirine=에지린
+Aegirine Block=에지린 블록
+Aegirine Brick=에지린 벽돌
+Cracked Aegirine Brick=금이 간 에지린 벽돌
+
+Blue Agate=파란색 마노
+Gray Agate=회색 마노
+Green Agate=초록색 마노
+Moss Agate=이끼 마노
+Orange Agate=주황색 마노
+Purple Agate=보라색 마노
+Red Agate=빨간색 마노
+
+Amazonite=천하석
+Amazonite Block=천하석 블록
+Cobbled Amazonite=천하석 조약돌
+Amazonite Brick=천하석 벽돌
+Cracked Amazonite Brick=금이 간 천하석 벽돌
+
+Amber=호박
+Amber Block=호박 블록
+Amber Brick=호박 벽돌
+Cracked Amber Brick=금이 간 호박 벽돌
+
+Amethyst=자수정
+Amethyst Block=자수정 블록
+Amethyst Brick=자수정 벽돌
+Cracked Amethyst Brick=금이 간 자수정 벽돌
+
+Andesite=안산암
+Andesite Block=안산암 블록
+Andesite Brick=안산암 벽돌
+Cracked Andesite Brick=금이 간 안산암 벽돌
+Cobbled Andesite=안산암 조약돌
+
+Basalt=현무암
+Basalt Block=현무암 블록
+Basalt Brick=현무암 벽돌
+Cracked Basalt Brick=금이 간 현무암 벽돌
+Cobbled Basalt=현무암 조약돌
+Basalt Tile=현무암 타일
+
+Columnar Basalt=주상 현무암
+
+Batch=유리 원료
+
+Black Moonstone=검은색 월장석
+Black Moonstone Block=검은색 월장석 블록
+Black Moonstone Brick=검은색 월장석 벽돌
+Cracked Black Moonstone Brick=금이 간 검은색 월장석 벽돌
+
+Black Opal=블랙 오팔
+
+Calcite=방해석
+Calcite Block=방해석 블록
+Calcite Brick=방해석 벽돌
+Cracked Calcite Brick=금이 간 방해석 벽돌
+
+Grey Calcite=회색 방해석
+Grey Calcite Block=회색 방해석 블록
+Grey Calcite Brick=회색 방해석 벽돌
+Cracked Grey Calcite Brick=금이 간 회색 방해석 벽돌
+
+Orange Calcite=주황색 방해석
+Orange Calcite Block=주황색 방해석 블록
+Orange Calcite Brick=주황색 방해석 벽돌
+Cracked Orange Calcite Brick=금이 간 주황색 방해석 벽돌
+
+Carnotite=카르노타이트
+Carnotite Block=카르노타이트 블록
+Carnotite Brick=카르노타이트 벽돌
+Cracked Carnotite Brick=금이 간 카르노타이트 벽돌
+Cobbled Carnotite=카르노타이트 조약돌
+
+Celestine=천청석
+Celestine Block=천청석 블록
+Celestine Brick=천청석 벽돌
+Cracked Celestine Brick=금이 간 천청석 벽돌
+
+Chalcanthite=담반
+Chalcanthite Block=담반 블록
+Chalcanthite Brick=담반 벽돌
+Cracked Chalcanthite Brick=금이 간 담반 벽돌
+Cobbled Chalcanthite=담반 조약돌
+
+Chrysoprase=크리소프레이즈
+Chrysoprase Block=크리소프레이즈 블록
+Chrysoprase Brick=크리소프레이즈 벽돌
+Cracked Chrysoprase Brick=금이 간 크리소프레이즈 벽돌
+
+Citrine=황수정
+Citrine Block=황수정 블록
+Citrine Brick=황수정 벽돌
+Cracked Citrine Brick=금이 간 황수정 벽돌
+
+Covellite=코벨라이트
+Covellite Block=코벨라이트 블록
+Covellite Brick=코벨라이트 벽돌
+Cracked Covellite Brick=금이 간 코벨라이트 벽돌
+Cobbled Covellite=코벨라이트 조약돌
+
+Crocoite=크로코아이트
+Crocoite Block=크로코아이트 블록
+Crocoite Brick=크로코아이트 벽돌
+Cracked Crocoite Brick=금이 간 크로코아이트 벽돌
+
+Diorite=섬록암
+Diorite Block=섬록암 블록
+Diorite Brick=섬록암 벽돌
+Cracked Diorite Brick=금이 간 섬록암 벽돌
+Cobbled Diorite=섬록암 조약돌
+
+Erythrite=에리스라이트
+Erythrite Block=에리스라이트 블록
+Erythrite Brick=에리스라이트 벽돌
+Cracked Erythrite Brick=금이 간 에리스라이트 벽돌
+
+Eudialite=유디알라이트
+Eudialite Block=유디알라이트 블록
+Eudialite Brick=유디알라이트 벽돌
+Cracked Eudialite Brick=금이 간 유디알라이트 벽돌
+
+Fluorite=형석
+Fluorite Block=형석 블록
+Fluorite Brick=형석 벽돌
+Cracked Fluorite Brick=금이 간 형석 벽돌
+
+Fire Opal=파이어 오팔
+
+Gabbro=반려암
+Gabbro Block=반려암 블록
+Cobbled Gabbro=반려암 조약돌
+Gabbro Brick=반려암 벽돌
+Cracked Gabbro Brick=금이 간 반려암 벽돌
+
+Galena=방연석
+Galena Block=방연석 블록
+Galena Brick=방연석 벽돌
+Cracked Galena Brick=금이 간 방연석 벽돌
+
+Geyserite=간헐천화
+Geyserite Block=간헐천화 블록
+Cobbled Geyserite=간헐천화 조약돌
+Geyserite Brick=간헐천화 벽돌
+Cracked Geyserite Brick=금이 간 간헐천화 벽돌
+
+Gneiss=편마암
+Gneiss Block=편마암 블록
+Cobbled Gneiss=편마암 조약돌
+Gneiss Brick=편마암 벽돌
+Cracked Gneiss Brick=금이 간 편마암 벽돌
+
+Black Granite=검은색 화강암
+Black Granite Block=검은색 화강암 블록
+Black Granite Brick=검은색 화강암 벽돌
+Cracked Black Granite Brick=금이 간 검은색 화강암 벽돌
+Cobbled Black Granite=검은색 화강암 조약돌
+
+Blue Granite=파란색 화강암
+Blue Granite Block=파란색 화강암 블록
+Blue Granite Brick=파란색 화강암 벽돌
+Cracked Blue Granite Brick=금이 간 파란색 화강암 벽돌
+Cobbled Blue Granite=파란색 화강암 조약돌
+
+Gray Granite=회색 화강암
+Gray Granite Block=회색 화강암 블록
+Gray Granite Brick=회색 화강암 벽돌
+Cracked Gray Granite Brick=금이 간 회색 화강암 벽돌
+Cobbled Gray Granite=회색 화강암 조약돌
+
+Green Granite=초록색 화강암
+Green Granite Block=초록색 화강암 블록
+Green Granite Brick=초록색 화강암 벽돌
+Cracked Green Granite Brick=금이 간 초록색 화강암 벽돌
+Cobbled Green Granite=초록색 화강암 조약돌
+
+Pink Granite=분홍색 화강암
+Pink Granite Block=분홍색 화강암 블록
+Pink Granite Brick=분홍색 화강암 벽돌
+Cracked Pink Granite Brick=금이 간 분홍색 화강암 벽돌
+Cobbled Pink Granite=분홍색 화강암 조약돌
+
+Red Granite=빨간색 화강암
+Red Granite Block=빨간색 화강암 블록
+Red Granite Brick=빨간색 화강암 벽돌
+Cracked Red Granite Brick=금이 간 빨간색 화강암 벽돌
+Cobbled Red Granite=빨간색 화강암 조약돌
+
+White Granite=흰색 화강암
+White Granite Block=흰색 화강암 블록
+White Granite Brick=흰색 화강암 벽돌
+Cracked White Granite Brick=금이 간 흰색 화강암 벽돌
+Cobbled White Granite=흰색 화강암 조약돌
+
+Yellow Granite=노란색 화강암
+Yellow Granite Block=노란색 화강암 블록
+Yellow Granite Brick=노란색 화강암 벽돌
+Cracked Yellow Granite Brick=금이 간 노란색 화강암 벽돌
+Cobbled Yellow Granite=노란색 화강암 조약돌
+
+Heliodor=헬리오도르
+Heliodor Block=헬리오도르 블록
+Heliodor Brick=헬리오도르 벽돌
+Cracked Heliodor Brick=금이 간 헬리오도르 벽돌
+
+Howlite=하울라이트
+Howlite Block=하울라이트 블록
+Howlite Brick=하울라이트 벽돌
+Cracked Howlite Brick=금이 간 하울라이트 벽돌
+Cobbled Howlite=하울라이트 조약돌
+
+Ilvaite=일바이트
+Ilvaite Block=일바이트 블록
+Ilvaite Brick=일바이트 벽돌
+Cracked Ilvaite Brick=금이 간 일바이트 벽돌
+Cobbled Ilvaite=일바이트 조약돌
+
+Jade=비취
+Jade Block=비취 블록
+Jade Brick=비취 벽돌
+Cracked Jade Brick=금이 간 비취 벽돌
+Cobbled Jade=비취 조약돌
+
+Red Jasper=빨간색 벽옥
+Picture Jasper=풍경 벽옥
+Red Jasper Block=빨간색 벽옥 블록
+Red Jasper Brick=빨간색 벽옥 벽돌
+Cracked Red Jasper Brick=금이 간 빨간색 벽옥 벽돌
+Cobbled Red Jasper=빨간색 벽옥 조약돌
+
+Kyanite=남정석
+Kyanite Block=남정석 블록
+Kyanite Brick=남정석 벽돌
+Cracked Kyanite Brick=금이 간 남정석 벽돌
+Cobbled Kyanite=남정석 조약돌
+
+Lapis Lazuli=청금석
+Lapis Lazuli Block=청금석 블록
+Lapis Lazuli Brick=청금석 벽돌
+Cracked Lapis Lazuli Brick=금이 간 청금석 벽돌
+
+Lepidolite=인운모
+Lepidolite Block=인운모 블록
+Lepidolite Brick=인운모 벽돌
+Cracked Lepidolite Brick=금이 간 인운모 벽돌
+Cobbled Lepidolite=인운모 조약돌
+
+Blue Limestone=파란색 석회암
+Blue Limestone Block=파란색 석회암 블록
+Blue Limestone Brick=파란색 석회암 벽돌
+Cracked Blue Limestone Brick=금이 간 파란색 석회암 벽돌
+Cobbled Blue Limestone=파란색 석회암 조약돌
+
+White Limestone=흰색 석회암
+White Limestone Block=흰색 석회암 블록
+White Limestone Brick=흰색 석회암 벽돌
+Cracked White Limestone Brick=금이 간 흰색 석회암 벽돌
+Cobbled White Limestone=흰색 석회암 조약돌
+
+Marble=대리석
+Marble Block=대리석 블록
+Marble Brick=대리석 벽돌
+Cracked Marble Brick=금이 간 대리석 벽돌
+Cobbled Marble=대리석 조약돌
+
+Moonstone=월장석
+Moonstone Block=월장석 블록
+Moonstone Brick=월장석 벽돌
+Cracked Moonstone Brick=금이 간 월장석 벽돌
+
+Morion Quartz=흑수정
+Morion Quartz Block=흑수정 블록
+Morion Quartz Brick=흑수정 벽돌
+Cracked Morion Quartz Brick=금이 간 흑수정 벽돌
+
+Mudstone=이암
+Mudstone Block=이암 블록
+Cobbled Mudstone=이암 조약돌
+Mudstone Brick=이암 벽돌
+Cracked Mudstone Brick=금이 간 이암 벽돌
+
+Opal=오팔
+
+Prasiolite=프라지올라이트
+Prasiolite Block=프라지올라이트 블록
+Prasiolite Brick=프라지올라이트 벽돌
+Cracked Prasiolite Brick=금이 간 프라지올라이트 벽돌
+
+Pumice=부석
+Pumice Block=부석 블록
+Pumice Brick=부석 벽돌
+Cracked Pumice Brick=금이 간 부석 벽돌
+
+Pyrite=황철석
+Pyrite Block=황철석 블록
+Pyrite Brick=황철석 벽돌
+Cracked Pyrite Brick=금이 간 황철석 벽돌
+
+Quartz=석영
+Quartz Block=석영 블록
+Quartz Brick=석영 벽돌
+Cracked Quartz Brick=금이 간 석영 벽돌
+
+Rhodonite=장미휘석
+Rhodonite Block=장미휘석 블록
+Rhodonite Brick=장미휘석 벽돌
+Cracked Rhodonite Brick=금이 간 장미휘석 벽돌
+Cobbled Rhodonite=장미휘석 조약돌
+
+Rose Quartz=장미석영
+Rose Quartz Block=장미석영 블록
+Rose Quartz Brick=장미석영 벽돌
+Cracked Rose Quartz Brick=금이 간 장미석영 벽돌
+
+Scoria=스코리아
+Scoria Block=스코리아 블록
+Scoria Brick=스코리아 벽돌
+Cracked Scoria Brick=금이 간 스코리아 벽돌
+Cobbled Scoria=스코리아 조약돌
+
+Serpentine=사문석
+Serpentine Block=사문석 블록
+Cobbled Serpentine=사문석 조약돌
+Serpentine Brick=사문석 벽돌
+Cracked Serpentine Brick=금이 간 사문석 벽돌
+
+Shale=셰일
+Shale Block=셰일 블록
+Shale Brick=셰일 벽돌
+Cracked Shale Brick=금이 간 셰일 벽돌
+Cobbled Shale=셰일 조약돌
+
+Slate=점판암
+Slate Block=점판암 블록
+Slate Brick=점판암 벽돌
+Cracked Slate Brick=금이 간 점판암 벽돌
+Cobbled Slate=점판암 조약돌
+Slate Tile=점판암 타일
+
+Smokey Quartz=연수정
+Smokey Quartz Block=연수정 블록
+Smokey Quartz Brick=연수정 벽돌
+Cracked Smokey Quartz Brick=금이 간 연수정 벽돌
+
+Soapstone=동석
+Soapstone Block=동석 블록
+Soapstone Brick=동석 벽돌
+Cracked Soapstone Brick=금이 간 동석 벽돌
+
+Sodalite=방소다석
+Sodalite Block=방소다석 블록
+Cobbled Sodalite=방소다석 조약돌
+Sodalite Brick=방소다석 벽돌
+Cracked Sodalite Brick=금이 간 방소다석 벽돌
+
+Sugilite=수기라이트
+Sugilite Block=수기라이트 블록
+Sugilite Brick=수기라이트 벽돌
+Cracked Sugilite Brick=금이 간 수기라이트 벽돌
+Cobbled Sugilite=수기라이트 조약돌
+
+Green Tourmaline=초록색 전기석
+Green Tourmaline Block=초록색 전기석 블록
+Green Tourmaline Brick=초록색 전기석 벽돌
+Cracked Green Tourmaline Brick=금이 간 초록색 전기석 벽돌
+
+Paraiba Tourmaline=파라이바 전기석
+Paraiba Tourmaline Block=파라이바 전기석 블록
+Paraiba Tourmaline Brick=파라이바 전기석 벽돌
+Cracked Paraiba Tourmaline Brick=금이 간 파라이바 전기석 벽돌
+
+Pink Tourmaline=분홍색 전기석
+Pink Tourmaline Block=분홍색 전기석 블록
+Pink Tourmaline Brick=분홍색 전기석 벽돌
+Cracked Pink Tourmaline Brick=금이 간 분홍색 전기석 벽돌
+
+Travertine=석회화
+Travertine Block=석회화 블록
+Cobbled Travertine=석회화 조약돌
+Travertine Brick=석회화 벽돌
+Cracked Travertine Brick=금이 간 석회화 벽돌
+
+Yellow Travertine=노란색 석회화
+Yellow Travertine Block=노란색 석회화 블록
+Cobbled Yellow Travertine=노란색 석회화 조약돌
+Yellow Travertine Brick=노란색 석회화 벽돌
+Cracked Yellow Travertine Brick=금이 간 노란색 석회화 벽돌
+
+Beige Tuff=베이지색 응회암
+Beige Tuff Block=베이지색 응회암 블록
+Cobbled Beige Tuff=베이지색 응회암 조약돌
+Beige Tuff Brick=베이지색 응회암 벽돌
+Cracked Beige Tuff Brick=금이 간 베이지색 응회암 벽돌
+
+Grey Tuff=회색 응회암
+Grey Tuff Block=회색 응회암 블록
+Cobbled Grey Tuff=회색 응회암 조약돌
+Grey Tuff Brick=회색 응회암 벽돌
+Cracked Grey Tuff Brick=금이 간 회색 응회암 벽돌
+
+Red Tuff=빨간색 응회암
+Red Tuff Block=빨간색 응회암 블록
+Cobbled Red Tuff=빨간색 응회암 조약돌
+Red Tuff Brick=빨간색 응회암 벽돌
+Cracked Red Tuff Brick=금이 간 빨간색 응회암 벽돌
+
+Turquoise=터키석
+Sandstone Turquoise Ore=사암 속 터키석 광석
+Desert Sandstone Turquoise Ore=사막 사암 속 터키석 광석
+Silver Sandstone Turquoise Ore=은색 사암 속 터키석 광석
+Turquoise Block=터키석 블록
+Turquoise Brick=터키석 벽돌
+Cracked Turquoise Brick=금이 간 터키석 벽돌
+Cobbled Turquoise=터키석 조약돌
+Turquoise Pebble=터키석 자갈
+
+Vivianite=남철석
+Vivianite Block=남철석 블록
+Vivianite Brick=남철석 벽돌
+Cracked Vivianite Brick=금이 간 남철석 벽돌
+
+### wall.lua ###
+
+Aegirine Wall=에지린 담장
+Aegirine Brick Wall=에지린 벽돌 담장
+
+Blue Agate Wall=파란색 마노 담장
+Gray Agate Wall=회색 마노 담장
+Green Agate Wall=초록색 마노 담장
+Moss Agate Wall=이끼 마노 담장
+Orange Agate Wall=주황색 마노 담장
+Purple Agate Wall=보라색 마노 담장
+Red Agate Wall=빨간색 마노 담장
+
+Amazonite Wall=천하석 담장
+Cobbled Amazonite Wall=천하석 조약돌 담장
+Amazonite Brick Wall=천하석 벽돌 담장
+Amazonite Block Wall=천하석 블록 담장
+Cracked Amazonite Brick Wall=금이 간 천하석 벽돌 담장
+
+Amber Wall=호박 담장
+Amber Brick Wall=호박 벽돌 담장
+Amber Block Wall=호박 블록 담장
+Cracked Amber Brick Wall=금이 간 호박 벽돌 담장
+
+Amethyst Wall=자수정 담장
+Amethyst Brick Wall=자수정 벽돌 담장
+Amethyst Block Wall=자수정 블록 담장
+Cracked Amethyst Brick Wall=금이 간 자수정 벽돌 담장
+
+Ammolite=암몰라이트
+
+Andesite Wall=안산암 담장
+Andesite Block Wall=안산암 블록 담장
+Andesite Brick Wall=안산암 벽돌 담장
+Cracked Andesite Brick Wall=금이 간 안산암 벽돌 담장
+Cobbled Andesite Wall=안산암 조약돌 담장
+
+Basalt Wall=현무암 담장
+Basalt Block Wall=현무암 블록 담장
+Basalt Brick Wall=현무암 벽돌 담장
+Cracked Basalt Brick Wall=금이 간 현무암 벽돌 담장
+Cobbled Basalt Wall=현무암 조약돌 담장
+Basalt Tile Wall=현무암 타일 담장
+
+Black Moonstone Wall=검은색 월장석 담장
+Black Moonstone Brick Wall=검은색 월장석 벽돌 담장
+Black Moonstone Block Wall=검은색 월장석 블록 담장
+Cracked Black Moonstone Brick Wall=금이 간 검은색 월장석 벽돌 담장
+
+Calcite Wall=방해석 담장
+Calcite Brick Wall=방해석 벽돌 담장
+Calcite Block Wall=방해석 블록 담장
+Cracked Calcite Brick Wall=금이 간 방해석 벽돌 담장
+
+Grey Calcite Wall=회색 방해석 담장
+Grey Calcite Brick Wall=회색 방해석 벽돌 담장
+Grey Calcite Block Wall=회색 방해석 블록 담장
+Cracked Grey Calcite Brick Wall=금이 간 회색 방해석 벽돌 담장
+
+Orange Calcite Wall=주황색 방해석 담장
+Orange Calcite Brick Wall=주황색 방해석 벽돌 담장
+Orange Calcite Block Wall=주황색 방해석 블록 담장
+Cracked Orange Calcite Brick Wall=금이 간 주황색 방해석 벽돌 담장
+
+Carnotite Wall=카르노타이트 담장
+Carnotite Brick Wall=카르노타이트 벽돌 담장
+Carnotite Block Wall=카르노타이트 블록 담장
+Cracked Carnotite Brick Wall=금이 간 카르노타이트 벽돌 담장
+Cobbled Carnotite Wall=카르노타이트 조약돌 담장
+
+Celestine Wall=천청석 담장
+Celestine Brick Wall=천청석 벽돌 담장
+Celestine Block Wall=천청석 블록 담장
+Cracked Celestine Brick Wall=금이 간 천청석 벽돌 담장
+
+Chalcanthite Wall=담반 담장
+Chalcanthite Brick Wall=담반 벽돌 담장
+Chalcanthite Block Wall=담반 블록 담장
+Cracked Chalcanthite Brick Wall=금이 간 담반 벽돌 담장
+Cobbled Chalcanthite Wall=담반 조약돌 담장
+
+Chrysoprase Wall=크리소프레이즈 담장
+Chrysoprase Brick Wall=크리소프레이즈 벽돌 담장
+Chrysoprase Block Wall=크리소프레이즈 블록 담장
+Cracked Chrysoprase Brick Wall=금이 간 크리소프레이즈 벽돌 담장
+
+Citrine Wall=황수정 담장
+Citrine Brick Wall=황수정 벽돌 담장
+Citrine Block Wall=황수정 블록 담장
+Cracked Citrine Brick Wall=금이 간 황수정 벽돌 담장
+
+Covellite Wall=코벨라이트 담장
+Covellite Brick Wall=코벨라이트 벽돌 담장
+Covellite Block Wall=코벨라이트 블록 담장
+Cracked Covellite Brick Wall=금이 간 코벨라이트 벽돌 담장
+Cobbled Covellite Wall=코벨라이트 조약돌 담장
+
+Crocoite Wall=크로코아이트 담장
+Crocoite Brick Wall=크로코아이트 벽돌 담장
+Crocoite Block Wall=크로코아이트 블록 담장
+Cracked Crocoite Brick Wall=금이 간 크로코아이트 벽돌 담장
+
+Diorite Wall=섬록암 담장
+Diorite Brick Wall=섬록암 벽돌 담장
+Diorite Block Wall=섬록암 블록 담장
+Cracked Diorite Brick Wall=금이 간 섬록암 벽돌 담장
+Cobbled Diorite Wall=섬록암 조약돌 담장
+
+Erythrite Wall=에리스라이트 담장
+Erythrite Brick Wall=에리스라이트 벽돌 담장
+Erythrite Block Wall=에리스라이트 블록 담장
+Cracked Erythrite Brick Wall=금이 간 에리스라이트 벽돌 담장
+
+Eudialite Wall=유디알라이트 담장
+Eudialite Brick Wall=유디알라이트 벽돌 담장
+Eudialite Block Wall=유디알라이트 블록 담장
+Cracked Eudialite Brick Wall=금이 간 유디알라이트 벽돌 담장
+
+Fluorite Wall=형석 담장
+Fluorite Brick Wall=형석 벽돌 담장
+Fluorite Block Wall=형석 블록 담장
+Cracked Fluorite Brick Wall=금이 간 형석 벽돌 담장
+
+Gabbro Wall=반려암 담장
+Cobbled Gabbro Wall=반려암 조약돌 담장
+Gabbro Brick Wall=반려암 벽돌 담장
+Gabbro Block Wall=반려암 블록 담장
+Cracked Gabbro Brick Wall=금이 간 반려암 벽돌 담장
+
+Galena Wall=방연석 담장
+Galena Brick Wall=방연석 벽돌 담장
+Galena Block Wall=방연석 블록 담장
+Cracked Galena Brick Wall=금이 간 방연석 벽돌 담장
+
+Geyserite Wall=간헐천화 담장
+Geyserite Block Wall=간헐천화 블록 담장
+Cobbled Geyserite Wall=간헐천화 조약돌 담장
+Geyserite Brick Wall=간헐천화 벽돌 담장
+Cracked Geyserite Brick Wall=금이 간 간헐천화 벽돌 담장
+
+Gneiss Wall=편마암 담장
+Gneiss Block Wall=편마암 블록 담장
+Cobbled Gneiss Wall=편마암 조약돌 담장
+Gneiss Brick Wall=편마암 벽돌 담장
+Cracked Gneiss Brick Wall=금이 간 편마암 벽돌 담장
+
+Black Granite Wall=검은색 화강암 담장
+Black Granite Brick Wall=검은색 화강암 벽돌 담장
+Black Granite Block Wall=검은색 화강암 블록 담장
+Cracked Black Granite Brick Wall=금이 간 검은색 화강암 벽돌 담장
+Cobbled Black Granite Wall=검은색 화강암 조약돌 담장
+
+Blue Granite Wall=파란색 화강암 담장
+Blue Granite Brick Wall=파란색 화강암 벽돌 담장
+Blue Granite Block Wall=파란색 화강암 블록 담장
+Cracked Blue Granite Brick Wall=금이 간 파란색 화강암 벽돌 담장
+Cobbled Blue Granite Wall=파란색 화강암 조약돌 담장
+
+Gray Granite Wall=회색 화강암 담장
+Gray Granite Brick Wall=회색 화강암 벽돌 담장
+Gray Granite Block Wall=회색 화강암 블록 담장
+Cracked Gray Granite Brick Wall=금이 간 회색 화강암 벽돌 담장
+Cobbled Gray Granite Wall=회색 화강암 조약돌 담장
+
+Green Granite Wall=초록색 화강암 담장
+Green Granite Brick Wall=초록색 화강암 벽돌 담장
+Green Granite Block Wall=초록색 화강암 블록 담장
+Cracked Green Granite Brick Wall=금이 간 초록색 화강암 벽돌 담장
+Cobbled Green Granite Wall=초록색 화강암 조약돌 담장
+
+Pink Granite Wall=분홍색 화강암 담장
+Pink Granite Brick Wall=분홍색 화강암 벽돌 담장
+Pink Granite Block Wall=분홍색 화강암 블록 담장
+Cracked Pink Granite Brick Wall=금이 간 분홍색 화강암 벽돌 담장
+Cobbled Pink Granite Wall=분홍색 화강암 조약돌 담장
+
+Red Granite Wall=빨간색 화강암 담장
+Red Granite Brick Wall=빨간색 화강암 벽돌 담장
+Red Granite Block Wall=빨간색 화강암 블록 담장
+Cracked Red Granite Brick Wall=금이 간 빨간색 화강암 벽돌 담장
+Cobbled Red Granite Wall=빨간색 화강암 조약돌 담장
+
+White Granite Wall=흰색 화강암 담장
+White Granite Brick Wall=흰색 화강암 벽돌 담장
+White Granite Block Wall=흰색 화강암 블록 담장
+Cracked White Granite Brick Wall=금이 간 흰색 화강암 벽돌 담장
+Cobbled White Granite Wall=흰색 화강암 조약돌 담장
+
+Yellow Granite Wall=노란색 화강암 담장
+Yellow Granite Brick Wall=노란색 화강암 벽돌 담장
+Yellow Granite Block Wall=노란색 화강암 블록 담장
+Cracked Yellow Granite Brick Wall=금이 간 노란색 화강암 벽돌 담장
+Cobbled Yellow Granite Wall=노란색 화강암 조약돌 담장
+
+Heliodor Wall=헬리오도르 담장
+Heliodor Brick Wall=헬리오도르 벽돌 담장
+Heliodor Block Wall=헬리오도르 블록 담장
+Cracked Heliodor Brick Wall=금이 간 헬리오도르 벽돌 담장
+
+Howlite Wall=하울라이트 담장
+Howlite Brick Wall=하울라이트 벽돌 담장
+Howlite Block Wall=하울라이트 블록 담장
+Cracked Howlite Brick Wall=금이 간 하울라이트 벽돌 담장
+Cobbled Howlite Wall=하울라이트 조약돌 담장
+
+Ilvaite Wall=일바이트 담장
+Ilvaite Brick Wall=일바이트 벽돌 담장
+Ilvaite Block Wall=일바이트 블록 담장
+Cracked Ilvaite Brick Wall=금이 간 일바이트 벽돌 담장
+Cobbled Ilvaite Wall=일바이트 조약돌 담장
+
+Jade Wall=비취 담장
+Jade Brick Wall=비취 벽돌 담장
+Jade Block Wall=비취 블록 담장
+Cracked Jade Brick Wall=금이 간 비취 벽돌 담장
+Cobbled Jade Wall=비취 조약돌 담장
+
+Red Jasper Wall=빨간색 벽옥 담장
+Red Jasper Brick Wall=빨간색 벽옥 벽돌 담장
+Red Jasper Block Wall=빨간색 벽옥 블록 담장
+Cracked Red Jasper Brick Wall=금이 간 빨간색 벽옥 벽돌 담장
+Cobbled Red Jasper Wall=빨간색 벽옥 조약돌 담장
+
+Kyanite Wall=남정석 담장
+Kyanite Brick Wall=남정석 벽돌 담장
+Kyanite Block Wall=남정석 블록 담장
+Cracked Kyanite Brick Wall=금이 간 남정석 벽돌 담장
+Cobbled Kyanite Wall=남정석 조약돌 담장
+
+Lapis Lazuli Wall=청금석 담장
+Lapis Lazuli Brick Wall=청금석 벽돌 담장
+Lapis Lazuli Block Wall=청금석 블록 담장
+Cracked Lapis Lazuli Brick Wall=금이 간 청금석 벽돌 담장
+
+Lepidolite Wall=인운모 담장
+Lepidolite Brick Wall=인운모 벽돌 담장
+Lepidolite Block Wall=인운모 블록 담장
+Cracked Lepidolite Brick Wall=금이 간 인운모 벽돌 담장
+Cobbled Lepidolite Wall=인운모 조약돌 담장
+
+Blue Limestone Wall=파란색 석회암 담장
+Blue Limestone Brick Wall=파란색 석회암 벽돌 담장
+Blue Limestone Block Wall=파란색 석회암 블록 담장
+Cracked Blue Limestone Brick Wall=금이 간 파란색 석회암 벽돌 담장
+Cobbled Blue Limestone Wall=파란색 석회암 조약돌 담장
+
+White Limestone Wall=흰색 석회암 담장
+White Limestone Brick Wall=흰색 석회암 벽돌 담장
+White Limestone Block Wall=흰색 석회암 블록 담장
+Cracked White Limestone Brick Wall=금이 간 흰색 석회암 벽돌 담장
+Cobbled White Limestone Wall=흰색 석회암 조약돌 담장
+
+Marble Wall=대리석 담장
+Marble Brick Wall=대리석 벽돌 담장
+Marble Block Wall=대리석 블록 담장
+Cracked Marble Brick Wall=금이 간 대리석 벽돌 담장
+Cobbled Marble Wall=대리석 조약돌 담장
+
+Moonstone Wall=월장석 담장
+Moonstone Brick Wall=월장석 벽돌 담장
+Moonstone Block Wall=월장석 블록 담장
+Cracked Moonstone Brick Wall=금이 간 월장석 벽돌 담장
+
+Morion Quartz Wall=흑수정 담장
+Morion Quartz Brick Wall=흑수정 벽돌 담장
+Morion Quartz Block Wall=흑수정 블록 담장
+Cracked Morion Quartz Brick Wall=금이 간 흑수정 벽돌 담장
+
+Mudstone Wall=이암 담장
+Cobbled Mudstone Wall=이암 조약돌 담장
+Mudstone Brick Wall=이암 벽돌 담장
+Mudstone Block Wall=이암 블록 담장
+Cracked Mudstone Brick Wall=금이 간 이암 벽돌 담장
+
+Prasiolite Wall=프라지올라이트 담장
+Prasiolite Brick Wall=프라지올라이트 벽돌 담장
+Prasiolite Block Wall=프라지올라이트 블록 담장
+Cracked Prasiolite Brick Wall=금이 간 프라지올라이트 벽돌 담장
+
+Pumice Wall=부석 담장
+Pumice Brick Wall=부석 벽돌 담장
+Pumice Block Wall=부석 블록 담장
+Cracked Pumice Brick Wall=금이 간 부석 벽돌 담장
+
+Pyrite Wall=황철석 담장
+Pyrite Brick Wall=황철석 벽돌 담장
+Pyrite Block Wall=황철석 블록 담장
+Cracked Pyrite Brick Wall=금이 간 황철석 벽돌 담장
+
+Quartz Wall=석영 담장
+Quartz Brick Wall=석영 벽돌 담장
+Quartz Block Wall=석영 블록 담장
+Cracked Quartz Brick Wall=금이 간 석영 벽돌 담장
+
+Rhodonite Wall=장미휘석 담장
+Rhodonite Brick Wall=장미휘석 벽돌 담장
+Rhodonite Block Wall=장미휘석 블록 담장
+Cracked Rhodonite Brick Wall=금이 간 장미휘석 벽돌 담장
+Cobbled Rhodonite Wall=장미휘석 조약돌 담장
+
+Rose Quartz Wall=장미석영 담장
+Rose Quartz Brick Wall=장미석영 벽돌 담장
+Rose Quartz Block Wall=장미석영 블록 담장
+Cracked Rose Quartz Brick Wall=금이 간 장미석영 벽돌 담장
+
+Scoria Wall=스코리아 담장
+Scoria Brick Wall=스코리아 벽돌 담장
+Scoria Block Wall=스코리아 블록 담장
+Cracked Scoria Brick Wall=금이 간 스코리아 벽돌 담장
+Cobbled Scoria Wall=스코리아 조약돌 담장
+
+Serpentine Wall=사문석 담장
+Cobbled Serpentine Wall=사문석 조약돌 담장
+Serpentine Brick Wall=사문석 벽돌 담장
+Serpentine Block Wall=사문석 블록 담장
+Cracked Serpentine Brick Wall=금이 간 사문석 벽돌 담장
+
+Shale Wall=셰일 담장
+Shale Brick Wall=셰일 벽돌 담장
+Shale Block Wall=셰일 블록 담장
+Cracked Shale Brick Wall=금이 간 셰일 벽돌 담장
+Cobbled Shale Wall=셰일 조약돌 담장
+
+Slate Wall=점판암 담장
+Slate Brick Wall=점판암 벽돌 담장
+Slate Block Wall=점판암 블록 담장
+Cracked Slate Brick Wall=금이 간 점판암 벽돌 담장
+Cobbled Slate Wall=점판암 조약돌 담장
+Slate Tile Wall=점판암 타일 담장
+
+Smokey Quartz Wall=연수정 담장
+Smokey Quartz Brick Wall=연수정 벽돌 담장
+Smokey Quartz Block Wall=연수정 블록 담장
+Cracked Smokey Quartz Brick Wall=금이 간 연수정 벽돌 담장
+
+Soapstone Wall=동석 담장
+Soapstone Brick Wall=동석 벽돌 담장
+Soapstone Block Wall=동석 블록 담장
+Cracked Soapstone Brick Wall=금이 간 동석 벽돌 담장
+
+Sodalite Wall=방소다석 담장
+Cobbled Sodalite Wall=방소다석 조약돌 담장
+Sodalite Brick Wall=방소다석 벽돌 담장
+Sodalite Block Wall=방소다석 블록 담장
+Cracked Sodalite Brick Wall=금이 간 방소다석 벽돌 담장
+
+Sugilite Wall=수기라이트 담장
+Sugilite Brick Wall=수기라이트 벽돌 담장
+Sugilite Block Wall=수기라이트 블록 담장
+Cracked Sugilite Brick Wall=금이 간 수기라이트 벽돌 담장
+Cobbled Sugilite Wall=수기라이트 조약돌 담장
+
+Green Tourmaline Wall=초록색 전기석 담장
+Green Tourmaline Brick Wall=초록색 전기석 벽돌 담장
+Green Tourmaline Block Wall=초록색 전기석 블록 담장
+Cracked Green Tourmaline Brick Wall=금이 간 초록색 전기석 벽돌 담장
+
+Paraiba Tourmaline Wall=파라이바 전기석 담장
+Paraiba Tourmaline Brick Wall=파라이바 전기석 벽돌 담장
+Paraiba Tourmaline Block Wall=파라이바 전기석 블록 담장
+Cracked Paraiba Tourmaline Brick Wall=금이 간 파라이바 전기석 벽돌 담장
+
+Pink Tourmaline Wall=분홍색 전기석 담장
+Pink Tourmaline Brick Wall=분홍색 전기석 벽돌 담장
+Pink Tourmaline Block Wall=분홍색 전기석 블록 담장
+Cracked Pink Tourmaline Brick Wall=금이 간 분홍색 전기석 벽돌 담장
+
+Travertine Wall=석회화 담장
+Cobbled Travertine Wall=석회화 조약돌 담장
+Travertine Brick Wall=석회화 벽돌 담장
+Travertine Block Wall=석회화 블록 담장
+Cracked Travertine Brick Wall=금이 간 석회화 벽돌 담장
+
+Yellow Travertine Wall=노란색 석회화 담장
+Cobbled Yellow Travertine Wall=노란색 석회화 조약돌 담장
+Yellow Travertine Brick Wall=노란색 석회화 벽돌 담장
+Yellow Travertine Block Wall=노란색 석회화 블록 담장
+Cracked Yellow Travertine Brick Wall=금이 간 노란색 석회화 벽돌 담장
+
+Beige Tuff Wall=베이지색 응회암 담장
+Cobbled Beige Tuff Wall=베이지색 응회암 조약돌 담장
+Beige Tuff Block Wall=베이지색 응회암 블록 담장
+Beige Tuff Brick Wall=베이지색 응회암 벽돌 담장
+Cracked Beige Tuff Brick Wall=금이 간 베이지색 응회암 벽돌 담장
+
+Grey Tuff Wall=회색 응회암 담장
+Cobbled Grey Tuff Wall=회색 응회암 조약돌 담장
+Grey Tuff Block Wall=회색 응회암 블록 담장
+Grey Tuff Brick Wall=회색 응회암 벽돌 담장
+Cracked Grey Tuff Brick Wall=금이 간 회색 응회암 벽돌 담장
+
+Red Tuff Wall=빨간색 응회암 담장
+Cobbled Red Tuff Wall=빨간색 응회암 조약돌 담장
+Red Tuff Block Wall=빨간색 응회암 블록 담장
+Red Tuff Brick Wall=빨간색 응회암 벽돌 담장
+Cracked Red Tuff Brick Wall=금이 간 빨간색 응회암 벽돌 담장
+
+Turquoise Wall=터키석 담장
+Turquoise Brick Wall=터키석 벽돌 담장
+Turquoise Block Wall=터키석 블록 담장
+Cracked Turquoise Brick Wall=금이 간 터키석 벽돌 담장
+Cobbled Turquoise Wall=터키석 조약돌 담장
+
+Vivianite Wall=남철석 담장
+Vivianite Brick Wall=남철석 벽돌 담장
+Vivianite Block Wall=남철석 블록 담장
+Cracked Vivianite Brick Wall=금이 간 남철석 벽돌 담장
+
+### stairs.lua ###
+
+Aegirine Slab=에지린 반블록
+
+Blue Agate Slab=파란색 마노 반블록
+Gray Agate Slab=회색 마노 반블록
+Green Agate Slab=초록색 마노 반블록
+Moss Agate Slab=이끼 마노 반블록
+Orange Agate Slab=주황색 마노 반블록
+Purple Agate Slab=보라색 마노 반블록
+Red Agate Slab=빨간색 마노 반블록
+
+Amazonite Slab=천하석 반블록
+Cobbled Amazonite Slab=천하석 조약돌 반블록
+Amazonite Brick Slab=천하석 벽돌 반블록
+Amazonite Block Slab=천하석 블록 반블록
+Cracked Amazonite Brick Slab=금이 간 천하석 벽돌 반블록
+
+Amber Slab=호박 반블록
+Amber Brick Slab=호박 벽돌 반블록
+Amber Block Slab=호박 블록 반블록
+Cracked Amber Brick Slab=금이 간 호박 벽돌 반블록
+
+Amethyst Slab=자수정 반블록
+Amethyst Brick Slab=자수정 벽돌 반블록
+Amethyst Block Slab=자수정 블록 반블록
+Cracked Amethyst Brick Slab=금이 간 자수정 벽돌 반블록
+
+Andesite Slab=안산암 반블록
+Andesite Block Slab=안산암 블록 반블록
+Cobbled Andesite Slab=안산암 조약돌 반블록
+Andesite Brick Slab=안산암 벽돌 반블록
+Cracked Andesite Brick Slab=금이 간 안산암 벽돌 반블록
+
+Basalt Slab=현무암 반블록
+Basalt Block Slab=현무암 블록 반블록
+Basalt Brick Slab=현무암 벽돌 반블록
+Cracked Basalt Brick Slab=금이 간 현무암 벽돌 반블록
+Cobbled Basalt Slab=현무암 조약돌 반블록
+Basalt Tile Slab=현무암 타일 반블록
+
+Black Moonstone Slab=검은색 월장석 반블록
+Black Moonstone Brick Slab=검은색 월장석 벽돌 반블록
+Black Moonstone Block Slab=검은색 월장석 블록 반블록
+Cracked Black Moonstone Brick Slab=금이 간 검은색 월장석 벽돌 반블록
+
+Calcite Slab=방해석 반블록
+Calcite Brick Slab=방해석 벽돌 반블록
+Calcite Block Slab=방해석 블록 반블록
+Cracked Calcite Brick Slab=금이 간 방해석 벽돌 반블록
+
+Grey Calcite Slab=회색 방해석 반블록
+Grey Calcite Brick Slab=회색 방해석 벽돌 반블록
+Grey Calcite Block Slab=회색 방해석 블록 반블록
+Cracked Grey Calcite Brick Slab=금이 간 회색 방해석 벽돌 반블록
+
+Orange Calcite Slab=주황색 방해석 반블록
+Orange Calcite Brick Slab=주황색 방해석 벽돌 반블록
+Orange Calcite Block Slab=주황색 방해석 블록 반블록
+Cracked Orange Calcite Brick Slab=금이 간 주황색 방해석 벽돌 반블록
+
+Carnotite Slab=카르노타이트 반블록
+Carnotite Brick Slab=카르노타이트 벽돌 반블록
+Carnotite Block Slab=카르노타이트 블록 반블록
+Cracked Carnotite Brick Slab=금이 간 카르노타이트 벽돌 반블록
+Cobbled Carnotite Slab=카르노타이트 조약돌 반블록
+
+Celestine Slab=천청석 반블록
+Celestine Brick Slab=천청석 벽돌 반블록
+Celestine Block Slab=천청석 블록 반블록
+Cracked Celestine Brick Slab=금이 간 천청석 벽돌 반블록
+
+Chalcanthite Slab=담반 반블록
+Chalcanthite Brick Slab=담반 벽돌 반블록
+Chalcanthite Block Slab=담반 블록 반블록
+Cracked Chalcanthite Brick Slab=금이 간 담반 벽돌 반블록
+Cobbled Chalcanthite Slab=담반 조약돌 반블록
+
+Chrysoprase Slab=크리소프레이즈 반블록
+Chrysoprase Brick Slab=크리소프레이즈 벽돌 반블록
+Chrysoprase Block Slab=크리소프레이즈 블록 반블록
+Cracked Chrysoprase Brick Slab=금이 간 크리소프레이즈 벽돌 반블록
+
+Citrine Slab=황수정 반블록
+Citrine Brick Slab=황수정 벽돌 반블록
+Citrine Block Slab=황수정 블록 반블록
+Cracked Citrine Brick Slab=금이 간 황수정 벽돌 반블록
+
+Covellite Slab=코벨라이트 반블록
+Covellite Brick Slab=코벨라이트 벽돌 반블록
+Covellite Block Slab=코벨라이트 블록 반블록
+Cracked Covellite Brick Slab=금이 간 코벨라이트 벽돌 반블록
+Cobbled Covellite Slab=코벨라이트 조약돌 반블록
+
+Crocoite Slab=크로코아이트 반블록
+Crocoite Brick Slab=크로코아이트 벽돌 반블록
+Crocoite Block Slab=크로코아이트 블록 반블록
+Cracked Crocoite Brick Slab=금이 간 크로코아이트 벽돌 반블록
+
+Diorite Slab=섬록암 반블록
+Diorite Brick Slab=섬록암 벽돌 반블록
+Diorite Block Slab=섬록암 블록 반블록
+Cracked Diorite Brick Slab=금이 간 섬록암 벽돌 반블록
+Cobbled Diorite Slab=섬록암 조약돌 반블록
+
+Erythrite Slab=에리스라이트 반블록
+Erythrite Brick Slab=에리스라이트 벽돌 반블록
+Erythrite Block Slab=에리스라이트 블록 반블록
+Cracked Erythrite Brick Slab=금이 간 에리스라이트 벽돌 반블록
+
+Eudialite Slab=유디알라이트 반블록
+Eudialite Brick Slab=유디알라이트 벽돌 반블록
+Eudialite Block Slab=유디알라이트 블록 반블록
+Cracked Eudialite Brick Slab=금이 간 유디알라이트 벽돌 반블록
+
+Fluorite Slab=형석 반블록
+Fluorite Brick Slab=형석 벽돌 반블록
+Fluorite Block Slab=형석 블록 반블록
+Cracked Fluorite Brick Slab=금이 간 형석 벽돌 반블록
+
+Gabbro Slab=반려암 반블록
+Cobbled Gabbro Slab=반려암 조약돌 반블록
+Gabbro Brick Slab=반려암 벽돌 반블록
+Gabbro Block Slab=반려암 블록 반블록
+Cracked Gabbro Brick Slab=금이 간 반려암 벽돌 반블록
+
+Galena Slab=방연석 반블록
+Galena Brick Slab=방연석 벽돌 반블록
+Galena Block Slab=방연석 블록 반블록
+Cracked Galena Brick Slab=금이 간 방연석 벽돌 반블록
+
+Geyserite Slab=간헐천화 반블록
+Geyserite Block Slab=간헐천화 블록 반블록
+Cobbled Geyserite Slab=간헐천화 조약돌 반블록
+Geyserite Brick Slab=간헐천화 벽돌 반블록
+Cracked Geyserite Brick Slab=금이 간 간헐천화 벽돌 반블록
+
+Gneiss Slab=편마암 반블록
+Gneiss Block Slab=편마암 블록 반블록
+Cobbled Gneiss Slab=편마암 조약돌 반블록
+Gneiss Brick Slab=편마암 벽돌 반블록
+Cracked Gneiss Brick Slab=금이 간 편마암 벽돌 반블록
+
+Black Granite Slab=검은색 화강암 반블록
+Black Granite Brick Slab=검은색 화강암 벽돌 반블록
+Black Granite Block Slab=검은색 화강암 블록 반블록
+Cracked Black Granite Brick Slab=금이 간 검은색 화강암 벽돌 반블록
+Cobbled Black Granite Slab=검은색 화강암 조약돌 반블록
+
+Blue Granite Slab=파란색 화강암 반블록
+Blue Granite Brick Slab=파란색 화강암 벽돌 반블록
+Blue Granite Block Slab=파란색 화강암 블록 반블록
+Cracked Blue Granite Brick Slab=금이 간 파란색 화강암 벽돌 반블록
+Cobbled Blue Granite Slab=파란색 화강암 조약돌 반블록
+
+Gray Granite Slab=회색 화강암 반블록
+Gray Granite Brick Slab=회색 화강암 벽돌 반블록
+Gray Granite Block Slab=회색 화강암 블록 반블록
+Cracked Gray Granite Brick Slab=금이 간 회색 화강암 벽돌 반블록
+Cobbled Gray Granite Slab=회색 화강암 조약돌 반블록
+
+Green Granite Slab=초록색 화강암 반블록
+Green Granite Brick Slab=초록색 화강암 벽돌 반블록
+Green Granite Block Slab=초록색 화강암 블록 반블록
+Cracked Green Granite Brick Slab=금이 간 초록색 화강암 벽돌 반블록
+Cobbled Green Granite Slab=초록색 화강암 조약돌 반블록
+
+Pink Granite Slab=분홍색 화강암 반블록
+Pink Granite Brick Slab=분홍색 화강암 벽돌 반블록
+Pink Granite Block Slab=분홍색 화강암 블록 반블록
+Cracked Pink Granite Brick Slab=금이 간 분홍색 화강암 벽돌 반블록
+Cobbled Pink Granite Slab=분홍색 화강암 조약돌 반블록
+
+Red Granite Slab=빨간색 화강암 반블록
+Red Granite Brick Slab=빨간색 화강암 벽돌 반블록
+Red Granite Block Slab=빨간색 화강암 블록 반블록
+Cracked Red Granite Brick Slab=금이 간 빨간색 화강암 벽돌 반블록
+Cobbled Red Granite Slab=빨간색 화강암 조약돌 반블록
+
+White Granite Slab=흰색 화강암 반블록
+White Granite Brick Slab=흰색 화강암 벽돌 반블록
+White Granite Block Slab=흰색 화강암 블록 반블록
+Cracked White Granite Brick Slab=금이 간 흰색 화강암 벽돌 반블록
+Cobbled White Granite Slab=흰색 화강암 조약돌 반블록
+
+Yellow Granite Slab=노란색 화강암 반블록
+Yellow Granite Brick Slab=노란색 화강암 벽돌 반블록
+Yellow Granite Block Slab=노란색 화강암 블록 반블록
+Cracked Yellow Granite Brick Slab=금이 간 노란색 화강암 벽돌 반블록
+Cobbled Yellow Granite Slab=노란색 화강암 조약돌 반블록
+
+Heliodor Slab=헬리오도르 반블록
+Heliodor Brick Slab=헬리오도르 벽돌 반블록
+Heliodor Block Slab=헬리오도르 블록 반블록
+Cracked Heliodor Brick Slab=금이 간 헬리오도르 벽돌 반블록
+
+Howlite Slab=하울라이트 반블록
+Howlite Brick Slab=하울라이트 벽돌 반블록
+Howlite Block Slab=하울라이트 블록 반블록
+Cracked Howlite Brick Slab=금이 간 하울라이트 벽돌 반블록
+Cobbled Howlite Slab=하울라이트 조약돌 반블록
+
+Ilvaite Slab=일바이트 반블록
+Ilvaite Brick Slab=일바이트 벽돌 반블록
+Ilvaite Block Slab=일바이트 블록 반블록
+Cracked Ilvaite Brick Slab=금이 간 일바이트 벽돌 반블록
+Cobbled Ilvaite Slab=일바이트 조약돌 반블록
+
+Jade Slab=비취 반블록
+Jade Brick Slab=비취 벽돌 반블록
+Jade Block Slab=비취 블록 반블록
+Cracked Jade Brick Slab=금이 간 비취 벽돌 반블록
+Cobbled Jade Slab=비취 조약돌 반블록
+
+Red Jasper Slab=빨간색 벽옥 반블록
+Red Jasper Brick Slab=빨간색 벽옥 벽돌 반블록
+Red Jasper Block Slab=빨간색 벽옥 블록 반블록
+Cracked Red Jasper Brick Slab=금이 간 빨간색 벽옥 벽돌 반블록
+Cobbled Red Jasper Slab=빨간색 벽옥 조약돌 반블록
+
+Kyanite Slab=남정석 반블록
+Kyanite Brick Slab=남정석 벽돌 반블록
+Kyanite Block Slab=남정석 블록 반블록
+Cracked Kyanite Brick Slab=금이 간 남정석 벽돌 반블록
+Cobbled Kyanite Slab=남정석 조약돌 반블록
+
+Lapis Lazuli Slab=청금석 반블록
+Lapis Lazuli Brick Slab=청금석 벽돌 반블록
+Lapis Lazuli Block Slab=청금석 블록 반블록
+Cracked Lapis Lazuli Brick Slab=금이 간 청금석 벽돌 반블록
+
+Lepidolite Slab=인운모 반블록
+Lepidolite Brick Slab=인운모 벽돌 반블록
+Lepidolite Block Slab=인운모 블록 반블록
+Cracked Lepidolite Brick Slab=금이 간 인운모 벽돌 반블록
+Cobbled Lepidolite Slab=인운모 조약돌 반블록
+
+Blue Limestone Slab=파란색 석회암 반블록
+Blue Limestone Brick Slab=파란색 석회암 벽돌 반블록
+Blue Limestone Block Slab=파란색 석회암 블록 반블록
+Cracked Blue Limestone Brick Slab=금이 간 파란색 석회암 벽돌 반블록
+Cobbled Blue Limestone Slab=파란색 석회암 조약돌 반블록
+
+White Limestone Slab=흰색 석회암 반블록
+White Limestone Brick Slab=흰색 석회암 벽돌 반블록
+White Limestone Block Slab=흰색 석회암 블록 반블록
+Cracked White Limestone Brick Slab=금이 간 흰색 석회암 벽돌 반블록
+Cobbled White Limestone Slab=흰색 석회암 조약돌 반블록
+
+Marble Slab=대리석 반블록
+Marble Brick Slab=대리석 벽돌 반블록
+Marble Block Slab=대리석 블록 반블록
+Cracked Marble Brick Slab=금이 간 대리석 벽돌 반블록
+Cobbled Marble Slab=대리석 조약돌 반블록
+
+Moonstone Slab=월장석 반블록
+Moonstone Brick Slab=월장석 벽돌 반블록
+Moonstone Block Slab=월장석 블록 반블록
+Cracked Moonstone Brick Slab=금이 간 월장석 벽돌 반블록
+
+Morion Quartz Slab=흑수정 반블록
+Morion Quartz Brick Slab=흑수정 벽돌 반블록
+Morion Quartz Block Slab=흑수정 블록 반블록
+Cracked Morion Quartz Brick Slab=금이 간 흑수정 벽돌 반블록
+
+Mudstone Slab=이암 반블록
+Cobbled Mudstone Slab=이암 조약돌 반블록
+Mudstone Brick Slab=이암 벽돌 반블록
+Mudstone Block Slab=이암 블록 반블록
+Cracked Mudstone Brick Slab=금이 간 이암 벽돌 반블록
+
+Prasiolite Slab=프라지올라이트 반블록
+Prasiolite Brick Slab=프라지올라이트 벽돌 반블록
+Prasiolite Block Slab=프라지올라이트 블록 반블록
+Cracked Prasiolite Brick Slab=금이 간 프라지올라이트 벽돌 반블록
+
+Pumice Slab=부석 반블록
+Pumice Brick Slab=부석 벽돌 반블록
+Pumice Block Slab=부석 블록 반블록
+Cracked Pumice Brick Slab=금이 간 부석 벽돌 반블록
+
+Pyrite Slab=황철석 반블록
+Pyrite Brick Slab=황철석 벽돌 반블록
+Pyrite Block Slab=황철석 블록 반블록
+Cracked Pyrite Brick Slab=금이 간 황철석 벽돌 반블록
+
+Quartz Slab=석영 반블록
+Quartz Brick Slab=석영 벽돌 반블록
+Quartz Block Slab=석영 블록 반블록
+Cracked Quartz Brick Slab=금이 간 석영 벽돌 반블록
+
+Rhodonite Slab=장미휘석 반블록
+Rhodonite Brick Slab=장미휘석 벽돌 반블록
+Rhodonite Block Slab=장미휘석 블록 반블록
+Cracked Rhodonite Brick Slab=금이 간 장미휘석 벽돌 반블록
+Cobbled Rhodonite Slab=장미휘석 조약돌 반블록
+
+Rose Quartz Slab=장미석영 반블록
+Rose Quartz Brick Slab=장미석영 벽돌 반블록
+Rose Quartz Block Slab=장미석영 블록 반블록
+Cracked Rose Quartz Brick Slab=금이 간 장미석영 벽돌 반블록
+
+Scoria Slab=스코리아 반블록
+Scoria Brick Slab=스코리아 벽돌 반블록
+Scoria Block Slab=스코리아 블록 반블록
+Cracked Scoria Brick Slab=금이 간 스코리아 벽돌 반블록
+Cobbled Scoria Slab=스코리아 조약돌 반블록
+
+Serpentine Slab=사문석 반블록
+Cobbled Serpentine Slab=사문석 조약돌 반블록
+Serpentine Brick Slab=사문석 벽돌 반블록
+Serpentine Block Slab=사문석 블록 반블록
+Cracked Serpentine Brick Slab=금이 간 사문석 벽돌 반블록
+
+Shale Slab=셰일 반블록
+Shale Brick Slab=셰일 벽돌 반블록
+Shale Block Slab=셰일 블록 반블록
+Cracked Shale Brick Slab=금이 간 셰일 벽돌 반블록
+Cobbled Shale Slab=셰일 조약돌 반블록
+
+Slate Slab=점판암 반블록
+Slate Brick Slab=점판암 벽돌 반블록
+Slate Block Slab=점판암 블록 반블록
+Cracked Slate Brick Slab=금이 간 점판암 벽돌 반블록
+Cobbled Slate Slab=점판암 조약돌 반블록
+Slate Tile Slab=점판암 타일 반블록
+
+Smokey Quartz Slab=연수정 반블록
+Smokey Quartz Brick Slab=연수정 벽돌 반블록
+Smokey Quartz Block Slab=연수정 블록 반블록
+Cracked Smokey Quartz Brick Slab=금이 간 연수정 벽돌 반블록
+
+Soapstone Slab=동석 반블록
+Soapstone Brick Slab=동석 벽돌 반블록
+Soapstone Block Slab=동석 블록 반블록
+Cracked Soapstone Brick Slab=금이 간 동석 벽돌 반블록
+
+Sodalite Slab=방소다석 반블록
+Cobbled Sodalite Slab=방소다석 조약돌 반블록
+Sodalite Brick Slab=방소다석 벽돌 반블록
+Sodalite Block Slab=방소다석 블록 반블록
+Cracked Sodalite Brick Slab=금이 간 방소다석 벽돌 반블록
+
+Sugilite Slab=수기라이트 반블록
+Sugilite Brick Slab=수기라이트 벽돌 반블록
+Sugilite Block Slab=수기라이트 블록 반블록
+Cracked Sugilite Brick Slab=금이 간 수기라이트 벽돌 반블록
+Cobbled Sugilite Slab=수기라이트 조약돌 반블록
+
+Green Tourmaline Slab=초록색 전기석 반블록
+Green Tourmaline Brick Slab=초록색 전기석 벽돌 반블록
+Green Tourmaline Block Slab=초록색 전기석 블록 반블록
+Cracked Green Tourmaline Brick Slab=금이 간 초록색 전기석 벽돌 반블록
+
+Paraiba Tourmaline Slab=파라이바 전기석 반블록
+Paraiba Tourmaline Brick Slab=파라이바 전기석 벽돌 반블록
+Paraiba Tourmaline Block Slab=파라이바 전기석 블록 반블록
+Cracked Paraiba Tourmaline Brick Slab=금이 간 파라이바 전기석 벽돌 반블록
+
+Pink Tourmaline Slab=분홍색 전기석 반블록
+Pink Tourmaline Brick Slab=분홍색 전기석 벽돌 반블록
+Pink Tourmaline Block Slab=분홍색 전기석 블록 반블록
+Cracked Pink Tourmaline Brick Slab=금이 간 분홍색 전기석 벽돌 반블록
+
+Travertine Slab=석회화 반블록
+Cobbled Travertine Slab=석회화 조약돌 반블록
+Travertine Brick Slab=석회화 벽돌 반블록
+Travertine Block Slab=석회화 블록 반블록
+Cracked Travertine Brick Slab=금이 간 석회화 벽돌 반블록
+
+Yellow Travertine Slab=노란색 석회화 반블록
+Cobbled Yellow Travertine Slab=노란색 석회화 조약돌 반블록
+Yellow Travertine Brick Slab=노란색 석회화 벽돌 반블록
+Yellow Travertine Block Slab=노란색 석회화 블록 반블록
+Cracked Yellow Travertine Brick Slab=금이 간 노란색 석회화 벽돌 반블록
+
+Beige Tuff Slab=베이지색 응회암 반블록
+Cobbled Beige Tuff Slab=베이지색 응회암 조약돌 반블록
+Beige Tuff Block Slab=베이지색 응회암 블록 반블록
+Beige Tuff Brick Slab=베이지색 응회암 벽돌 반블록
+Cracked Beige Tuff Brick Slab=금이 간 베이지색 응회암 벽돌 반블록
+
+Grey Tuff Slab=회색 응회암 반블록
+Cobbled Grey Tuff Slab=회색 응회암 조약돌 반블록
+Grey Tuff Block Slab=회색 응회암 블록 반블록
+Grey Tuff Brick Slab=회색 응회암 벽돌 반블록
+Cracked Grey Tuff Brick Slab=금이 간 회색 응회암 벽돌 반블록
+
+Red Tuff Slab=빨간색 응회암 반블록
+Cobbled Red Tuff Slab=빨간색 응회암 조약돌 반블록
+Red Tuff Block Slab=빨간색 응회암 블록 반블록
+Red Tuff Brick Slab=빨간색 응회암 벽돌 반블록
+Cracked Red Tuff Brick Slab=금이 간 빨간색 응회암 벽돌 반블록
+
+Turquoise Slab=터키석 반블록
+Turquoise Brick Slab=터키석 벽돌 반블록
+Turquoise Block Slab=터키석 블록 반블록
+Cracked Turquoise Brick Slab=금이 간 터키석 벽돌 반블록
+Cobbled Turquoise Slab=터키석 조약돌 반블록
+
+Vivianite Slab=남철석 반블록
+Vivianite Brick Slab=남철석 벽돌 반블록
+Vivianite Block Slab=남철석 블록 반블록
+Cracked Vivianite Brick Slab=금이 간 남철석 벽돌 반블록
+
+
+
+Aegirine Stair=에지린 계단
+
+Blue Agate Stair=파란색 마노 계단
+Gray Agate Stair=회색 마노 계단
+Green Agate Stair=초록색 마노 계단
+Moss Agate Stair=이끼 마노 계단
+Orange Agate Stair=주황색 마노 계단
+Purple Agate Stair=보라색 마노 계단
+Red Agate Stair=빨간색 마노 계단
+
+Amazonite Stair=천하석 계단
+Cobbled Amazonite Stair=천하석 조약돌 계단
+Amazonite Brick Stair=천하석 벽돌 계단
+Amazonite Block Stair=천하석 블록 계단
+Cracked Amazonite Brick Stair=금이 간 천하석 벽돌 계단
+
+Amber Stair=호박 계단
+Amber Brick Stair=호박 벽돌 계단
+Amber Block Stair=호박 블록 계단
+Cracked Amber Brick Stair=금이 간 호박 벽돌 계단
+
+Amethyst Stair=자수정 계단
+Amethyst Brick Stair=자수정 벽돌 계단
+Amethyst Block Stair=자수정 블록 계단
+Cracked Amethyst Brick Stair=금이 간 자수정 벽돌 계단
+
+Andesite Stair=안산암 계단
+Andesite Block Stair=안산암 블록 계단
+Cobbled Andesite Stair=안산암 조약돌 계단
+Andesite Brick Stair=안산암 벽돌 계단
+Cracked Andesite Brick Stair=금이 간 안산암 벽돌 계단
+
+Basalt Stair=현무암 계단
+Basalt Block Stair=현무암 블록 계단
+Basalt Brick Stair=현무암 벽돌 계단
+Cracked Basalt Brick Stair=금이 간 현무암 벽돌 계단
+Cobbled Basalt Stair=현무암 조약돌 계단
+Basalt Tile Stair=현무암 타일 계단
+
+Black Moonstone Stair=검은색 월장석 계단
+Black Moonstone Brick Stair=검은색 월장석 벽돌 계단
+Black Moonstone Block Stair=검은색 월장석 블록 계단
+Cracked Black Moonstone Brick Stair=금이 간 검은색 월장석 벽돌 계단
+
+Calcite Stair=방해석 계단
+Calcite Brick Stair=방해석 벽돌 계단
+Calcite Block Stair=방해석 블록 계단
+Cracked Calcite Brick Stair=금이 간 방해석 벽돌 계단
+
+Grey Calcite Stair=회색 방해석 계단
+Grey Calcite Brick Stair=회색 방해석 벽돌 계단
+Grey Calcite Block Stair=회색 방해석 블록 계단
+Cracked Grey Calcite Brick Stair=금이 간 회색 방해석 벽돌 계단
+
+Orange Calcite Stair=주황색 방해석 계단
+Orange Calcite Brick Stair=주황색 방해석 벽돌 계단
+Orange Calcite Block Stair=주황색 방해석 블록 계단
+Cracked Orange Calcite Brick Stair=금이 간 주황색 방해석 벽돌 계단
+
+Carnotite Stair=카르노타이트 계단
+Carnotite Brick Stair=카르노타이트 벽돌 계단
+Carnotite Block Stair=카르노타이트 블록 계단
+Cracked Carnotite Brick Stair=금이 간 카르노타이트 벽돌 계단
+Cobbled Carnotite Stair=카르노타이트 조약돌 계단
+
+Celestine Stair=천청석 계단
+Celestine Brick Stair=천청석 벽돌 계단
+Celestine Block Stair=천청석 블록 계단
+Cracked Celestine Brick Stair=금이 간 천청석 벽돌 계단
+
+Chalcanthite Stair=담반 계단
+Chalcanthite Brick Stair=담반 벽돌 계단
+Chalcanthite Block Stair=담반 블록 계단
+Cracked Chalcanthite Brick Stair=금이 간 담반 벽돌 계단
+Cobbled Chalcanthite Stair=담반 조약돌 계단
+
+Chrysoprase Stair=크리소프레이즈 계단
+Chrysoprase Brick Stair=크리소프레이즈 벽돌 계단
+Chrysoprase Block Stair=크리소프레이즈 블록 계단
+Cracked Chrysoprase Brick Stair=금이 간 크리소프레이즈 벽돌 계단
+
+Citrine Stair=황수정 계단
+Citrine Brick Stair=황수정 벽돌 계단
+Citrine Block Stair=황수정 블록 계단
+Cracked Citrine Brick Stair=금이 간 황수정 벽돌 계단
+
+Covellite Stair=코벨라이트 계단
+Covellite Brick Stair=코벨라이트 벽돌 계단
+Covellite Block Stair=코벨라이트 블록 계단
+Cracked Covellite Brick Stair=금이 간 코벨라이트 벽돌 계단
+Cobbled Covellite Stair=코벨라이트 조약돌 계단
+
+Crocoite Stair=크로코아이트 계단
+Crocoite Brick Stair=크로코아이트 벽돌 계단
+Crocoite Block Stair=크로코아이트 블록 계단
+Cracked Crocoite Brick Stair=금이 간 크로코아이트 벽돌 계단
+
+Diorite Stair=섬록암 계단
+Diorite Brick Stair=섬록암 벽돌 계단
+Diorite Block Stair=섬록암 블록 계단
+Cracked Diorite Brick Stair=금이 간 섬록암 벽돌 계단
+Cobbled Diorite Stair=섬록암 조약돌 계단
+
+Erythrite Stair=에리스라이트 계단
+Erythrite Brick Stair=에리스라이트 벽돌 계단
+Erythrite Block Stair=에리스라이트 블록 계단
+Cracked Erythrite Brick Stair=금이 간 에리스라이트 벽돌 계단
+
+Eudialite Stair=유디알라이트 계단
+Eudialite Brick Stair=유디알라이트 벽돌 계단
+Eudialite Block Stair=유디알라이트 블록 계단
+Cracked Eudialite Brick Stair=금이 간 유디알라이트 벽돌 계단
+
+Fluorite Stair=형석 계단
+Fluorite Brick Stair=형석 벽돌 계단
+Fluorite Block Stair=형석 블록 계단
+Cracked Fluorite Brick Stair=금이 간 형석 벽돌 계단
+
+Gabbro Stair=반려암 계단
+Cobbled Gabbro Stair=반려암 조약돌 계단
+Gabbro Brick Stair=반려암 벽돌 계단
+Gabbro Block Stair=반려암 블록 계단
+Cracked Gabbro Brick Stair=금이 간 반려암 벽돌 계단
+
+Galena Stair=방연석 계단
+Galena Brick Stair=방연석 벽돌 계단
+Galena Block Stair=방연석 블록 계단
+Cracked Galena Brick Stair=금이 간 방연석 벽돌 계단
+
+Geyserite Stair=간헐천화 계단
+Geyserite Block Stair=간헐천화 블록 계단
+Cobbled Geyserite Stair=간헐천화 조약돌 계단
+Geyserite Brick Stair=간헐천화 벽돌 계단
+Cracked Geyserite Brick Stair=금이 간 간헐천화 벽돌 계단
+
+Gneiss Stair=편마암 계단
+Gneiss Block Stair=편마암 블록 계단
+Cobbled Gneiss Stair=편마암 조약돌 계단
+Gneiss Brick Stair=편마암 벽돌 계단
+Cracked Gneiss Brick Stair=금이 간 편마암 벽돌 계단
+
+Black Granite Stair=검은색 화강암 계단
+Black Granite Brick Stair=검은색 화강암 벽돌 계단
+Black Granite Block Stair=검은색 화강암 블록 계단
+Cracked Black Granite Brick Stair=금이 간 검은색 화강암 벽돌 계단
+Cobbled Black Granite Stair=검은색 화강암 조약돌 계단
+
+Blue Granite Stair=파란색 화강암 계단
+Blue Granite Brick Stair=파란색 화강암 벽돌 계단
+Blue Granite Block Stair=파란색 화강암 블록 계단
+Cracked Blue Granite Brick Stair=금이 간 파란색 화강암 벽돌 계단
+Cobbled Blue Granite Stair=파란색 화강암 조약돌 계단
+
+Gray Granite Stair=회색 화강암 계단
+Gray Granite Brick Stair=회색 화강암 벽돌 계단
+Gray Granite Block Stair=회색 화강암 블록 계단
+Cracked Gray Granite Brick Stair=금이 간 회색 화강암 벽돌 계단
+Cobbled Gray Granite Stair=회색 화강암 조약돌 계단
+
+Green Granite Stair=초록색 화강암 계단
+Green Granite Brick Stair=초록색 화강암 벽돌 계단
+Green Granite Block Stair=초록색 화강암 블록 계단
+Cracked Green Granite Brick Stair=금이 간 초록색 화강암 벽돌 계단
+Cobbled Green Granite Stair=초록색 화강암 조약돌 계단
+
+Pink Granite Stair=분홍색 화강암 계단
+Pink Granite Brick Stair=분홍색 화강암 벽돌 계단
+Pink Granite Block Stair=분홍색 화강암 블록 계단
+Cracked Pink Granite Brick Stair=금이 간 분홍색 화강암 벽돌 계단
+Cobbled Pink Granite Stair=분홍색 화강암 조약돌 계단
+
+Red Granite Stair=빨간색 화강암 계단
+Red Granite Brick Stair=빨간색 화강암 벽돌 계단
+Red Granite Block Stair=빨간색 화강암 블록 계단
+Cracked Red Granite Brick Stair=금이 간 빨간색 화강암 벽돌 계단
+Cobbled Red Granite Stair=빨간색 화강암 조약돌 계단
+
+White Granite Stair=흰색 화강암 계단
+White Granite Brick Stair=흰색 화강암 벽돌 계단
+White Granite Block Stair=흰색 화강암 블록 계단
+Cracked White Granite Brick Stair=금이 간 흰색 화강암 벽돌 계단
+Cobbled White Granite Stair=흰색 화강암 조약돌 계단
+
+Yellow Granite Stair=노란색 화강암 계단
+Yellow Granite Brick Stair=노란색 화강암 벽돌 계단
+Yellow Granite Block Stair=노란색 화강암 블록 계단
+Cracked Yellow Granite Brick Stair=금이 간 노란색 화강암 벽돌 계단
+Cobbled Yellow Granite Stair=노란색 화강암 조약돌 계단
+
+Heliodor Stair=헬리오도르 계단
+Heliodor Brick Stair=헬리오도르 벽돌 계단
+Heliodor Block Stair=헬리오도르 블록 계단
+Cracked Heliodor Brick Stair=금이 간 헬리오도르 벽돌 계단
+
+Howlite Stair=하울라이트 계단
+Howlite Brick Stair=하울라이트 벽돌 계단
+Howlite Block Stair=하울라이트 블록 계단
+Cracked Howlite Brick Stair=금이 간 하울라이트 벽돌 계단
+Cobbled Howlite Stair=하울라이트 조약돌 계단
+
+Ilvaite Stair=일바이트 계단
+Ilvaite Brick Stair=일바이트 벽돌 계단
+Ilvaite Block Stair=일바이트 블록 계단
+Cracked Ilvaite Brick Stair=금이 간 일바이트 벽돌 계단
+Cobbled Ilvaite Stair=일바이트 조약돌 계단
+
+Jade Stair=비취 계단
+Jade Brick Stair=비취 벽돌 계단
+Jade Block Stair=비취 블록 계단
+Cracked Jade Brick Stair=금이 간 비취 벽돌 계단
+Cobbled Jade Stair=비취 조약돌 계단
+
+Red Jasper Stair=빨간색 벽옥 계단
+Red Jasper Brick Stair=빨간색 벽옥 벽돌 계단
+Red Jasper Block Stair=빨간색 벽옥 블록 계단
+Cracked Red Jasper Brick Stair=금이 간 빨간색 벽옥 벽돌 계단
+Cobbled Red Jasper Stair=빨간색 벽옥 조약돌 계단
+
+Kyanite Stair=남정석 계단
+Kyanite Brick Stair=남정석 벽돌 계단
+Kyanite Block Stair=남정석 블록 계단
+Cracked Kyanite Brick Stair=금이 간 남정석 벽돌 계단
+Cobbled Kyanite Stair=남정석 조약돌 계단
+
+Lapis Lazuli Stair=청금석 계단
+Lapis Lazuli Brick Stair=청금석 벽돌 계단
+Lapis Lazuli Block Stair=청금석 블록 계단
+Cracked Lapis Lazuli Brick Stair=금이 간 청금석 벽돌 계단
+
+Lepidolite Stair=인운모 계단
+Lepidolite Brick Stair=인운모 벽돌 계단
+Lepidolite Block Stair=인운모 블록 계단
+Cracked Lepidolite Brick Stair=금이 간 인운모 벽돌 계단
+Cobbled Lepidolite Stair=인운모 조약돌 계단
+
+Blue Limestone Stair=파란색 석회암 계단
+Blue Limestone Brick Stair=파란색 석회암 벽돌 계단
+Blue Limestone Block Stair=파란색 석회암 블록 계단
+Cracked Blue Limestone Brick Stair=금이 간 파란색 석회암 벽돌 계단
+Cobbled Blue Limestone Stair=파란색 석회암 조약돌 계단
+
+White Limestone Stair=흰색 석회암 계단
+White Limestone Brick Stair=흰색 석회암 벽돌 계단
+White Limestone Block Stair=흰색 석회암 블록 계단
+Cracked White Limestone Brick Stair=금이 간 흰색 석회암 벽돌 계단
+Cobbled White Limestone Stair=흰색 석회암 조약돌 계단
+
+Marble Stair=대리석 계단
+Marble Brick Stair=대리석 벽돌 계단
+Marble Block Stair=대리석 블록 계단
+Cracked Marble Brick Stair=금이 간 대리석 벽돌 계단
+Cobbled Marble Stair=대리석 조약돌 계단
+
+Moonstone Stair=월장석 계단
+Moonstone Brick Stair=월장석 벽돌 계단
+Moonstone Block Stair=월장석 블록 계단
+Cracked Moonstone Brick Stair=금이 간 월장석 벽돌 계단
+
+Morion Quartz Stair=흑수정 계단
+Morion Quartz Brick Stair=흑수정 벽돌 계단
+Morion Quartz Block Stair=흑수정 블록 계단
+Cracked Morion Quartz Brick Stair=금이 간 흑수정 벽돌 계단
+
+Mudstone Stair=이암 계단
+Cobbled Mudstone Stair=이암 조약돌 계단
+Mudstone Brick Stair=이암 벽돌 계단
+Mudstone Block Stair=이암 블록 계단
+Cracked Mudstone Brick Stair=금이 간 이암 벽돌 계단
+
+Prasiolite Stair=프라지올라이트 계단
+Prasiolite Brick Stair=프라지올라이트 벽돌 계단
+Prasiolite Block Stair=프라지올라이트 블록 계단
+Cracked Prasiolite Brick Stair=금이 간 프라지올라이트 벽돌 계단
+
+Pumice Stair=부석 계단
+Pumice Brick Stair=부석 벽돌 계단
+Pumice Block Stair=부석 블록 계단
+Cracked Pumice Brick Stair=금이 간 부석 벽돌 계단
+
+Pyrite Stair=황철석 계단
+Pyrite Brick Stair=황철석 벽돌 계단
+Pyrite Block Stair=황철석 블록 계단
+Cracked Pyrite Brick Stair=금이 간 황철석 벽돌 계단
+
+Quartz Stair=석영 계단
+Quartz Brick Stair=석영 벽돌 계단
+Quartz Block Stair=석영 블록 계단
+Cracked Quartz Brick Stair=금이 간 석영 벽돌 계단
+
+Rhodonite Stair=장미휘석 계단
+Rhodonite Brick Stair=장미휘석 벽돌 계단
+Rhodonite Block Stair=장미휘석 블록 계단
+Cracked Rhodonite Brick Stair=금이 간 장미휘석 벽돌 계단
+Cobbled Rhodonite Stair=장미휘석 조약돌 계단
+
+Rose Quartz Stair=장미석영 계단
+Rose Quartz Brick Stair=장미석영 벽돌 계단
+Rose Quartz Block Stair=장미석영 블록 계단
+Cracked Rose Quartz Brick Stair=금이 간 장미석영 벽돌 계단
+
+Scoria Stair=스코리아 계단
+Scoria Brick Stair=스코리아 벽돌 계단
+Scoria Block Stair=스코리아 블록 계단
+Cracked Scoria Brick Stair=금이 간 스코리아 벽돌 계단
+Cobbled Scoria Stair=스코리아 조약돌 계단
+
+Serpentine Stair=사문석 계단
+Cobbled Serpentine Stair=사문석 조약돌 계단
+Serpentine Brick Stair=사문석 벽돌 계단
+Serpentine Block Stair=사문석 블록 계단
+Cracked Serpentine Brick Stair=금이 간 사문석 벽돌 계단
+
+Shale Stair=셰일 계단
+Shale Brick Stair=셰일 벽돌 계단
+Shale Block Stair=셰일 블록 계단
+Cracked Shale Brick Stair=금이 간 셰일 벽돌 계단
+Cobbled Shale Stair=셰일 조약돌 계단
+
+Slate Stair=점판암 계단
+Slate Brick Stair=점판암 벽돌 계단
+Slate Block Stair=점판암 블록 계단
+Cracked Slate Brick Stair=금이 간 점판암 벽돌 계단
+Cobbled Slate Stair=점판암 조약돌 계단
+Slate Tile Stair=점판암 타일 계단
+
+Smokey Quartz Stair=연수정 계단
+Smokey Quartz Brick Stair=연수정 벽돌 계단
+Smokey Quartz Block Stair=연수정 블록 계단
+Cracked Smokey Quartz Brick Stair=금이 간 연수정 벽돌 계단
+
+Soapstone Stair=동석 계단
+Soapstone Brick Stair=동석 벽돌 계단
+Soapstone Block Stair=동석 블록 계단
+Cracked Soapstone Brick Stair=금이 간 동석 벽돌 계단
+
+Sodalite Stair=방소다석 계단
+Cobbled Sodalite Stair=방소다석 조약돌 계단
+Sodalite Brick Stair=방소다석 벽돌 계단
+Sodalite Block Stair=방소다석 블록 계단
+Cracked Sodalite Brick Stair=금이 간 방소다석 벽돌 계단
+
+Sugilite Stair=수기라이트 계단
+Sugilite Brick Stair=수기라이트 벽돌 계단
+Sugilite Block Stair=수기라이트 블록 계단
+Cracked Sugilite Brick Stair=금이 간 수기라이트 벽돌 계단
+Cobbled Sugilite Stair=수기라이트 조약돌 계단
+
+Green Tourmaline Stair=초록색 전기석 계단
+Green Tourmaline Brick Stair=초록색 전기석 벽돌 계단
+Green Tourmaline Block Stair=초록색 전기석 블록 계단
+Cracked Green Tourmaline Brick Stair=금이 간 초록색 전기석 벽돌 계단
+
+Paraiba Tourmaline Stair=파라이바 전기석 계단
+Paraiba Tourmaline Brick Stair=파라이바 전기석 벽돌 계단
+Paraiba Tourmaline Block Stair=파라이바 전기석 블록 계단
+Cracked Paraiba Tourmaline Brick Stair=금이 간 파라이바 전기석 벽돌 계단
+
+Pink Tourmaline Stair=분홍색 전기석 계단
+Pink Tourmaline Brick Stair=분홍색 전기석 벽돌 계단
+Pink Tourmaline Block Stair=분홍색 전기석 블록 계단
+Cracked Pink Tourmaline Brick Stair=금이 간 분홍색 전기석 벽돌 계단
+
+Travertine Stair=석회화 계단
+Cobbled Travertine Stair=석회화 조약돌 계단
+Travertine Brick Stair=석회화 벽돌 계단
+Travertine Block Stair=석회화 블록 계단
+Cracked Travertine Brick Stair=금이 간 석회화 벽돌 계단
+
+Yellow Travertine Stair=노란색 석회화 계단
+Cobbled Yellow Travertine Stair=노란색 석회화 조약돌 계단
+Yellow Travertine Brick Stair=노란색 석회화 벽돌 계단
+Yellow Travertine Block Stair=노란색 석회화 블록 계단
+Cracked Yellow Travertine Brick Stair=금이 간 노란색 석회화 벽돌 계단
+
+Beige Tuff Stair=베이지색 응회암 계단
+Beige Tuff Brick Stair=베이지색 응회암 벽돌 계단
+Beige Tuff Block Stair=베이지색 응회암 블록 계단
+Cracked Beige Tuff Brick Stair=금이 간 베이지색 응회암 벽돌 계단
+Cobbled Beige Tuff Stair=베이지색 응회암 조약돌 계단
+
+Grey Tuff Stair=회색 응회암 계단
+Grey Tuff Brick Stair=회색 응회암 벽돌 계단
+Grey Tuff Block Stair=회색 응회암 블록 계단
+Cracked Grey Tuff Brick Stair=금이 간 회색 응회암 벽돌 계단
+Cobbled Grey Tuff Stair=회색 응회암 조약돌 계단
+
+Red Tuff Stair=빨간색 응회암 계단
+Red Tuff Brick Stair=빨간색 응회암 벽돌 계단
+Red Tuff Block Stair=빨간색 응회암 블록 계단
+Cracked Red Tuff Brick Stair=금이 간 빨간색 응회암 벽돌 계단
+Cobbled Red Tuff Stair=빨간색 응회암 조약돌 계단
+
+Turquoise Stair=터키석 계단
+Turquoise Brick Stair=터키석 벽돌 계단
+Turquoise Block Stair=터키석 블록 계단
+Cracked Turquoise Brick Stair=금이 간 터키석 벽돌 계단
+Cobbled Turquoise Stair=터키석 조약돌 계단
+
+Vivianite Stair=남철석 계단
+Vivianite Brick Stair=남철석 벽돌 계단
+Vivianite Block Stair=남철석 블록 계단
+Cracked Vivianite Brick Stair=금이 간 남철석 벽돌 계단
+
+
+
+Inner Aegirine Stair=안쪽 에지린 계단
+
+Inner Blue Agate Stair=안쪽 파란색 마노 계단
+Inner Gray Agate Stair=안쪽 회색 마노 계단
+Inner Green Agate Stair=안쪽 초록색 마노 계단
+Inner Moss Agate Stair=안쪽 이끼 마노 계단
+Inner Orange Agate Stair=안쪽 주황색 마노 계단
+Inner Purple Agate Stair=안쪽 보라색 마노 계단
+Inner Red Agate Stair=안쪽 빨간색 마노 계단
+
+Inner Amazonite Stair=안쪽 천하석 계단
+Inner Cobbled Amazonite Stair=안쪽 천하석 조약돌 계단
+Inner Amazonite Brick Stair=안쪽 천하석 벽돌 계단
+Inner Amazonite Block Stair=안쪽 천하석 블록 계단
+Inner Cracked Amazonite Brick Stair=안쪽 금이 간 천하석 벽돌 계단
+
+Inner Amber Stair=안쪽 호박 계단
+Inner Amber Brick Stair=안쪽 호박 벽돌 계단
+Inner Amber Block Stair=안쪽 호박 블록 계단
+Inner Cracked Amber Brick Stair=안쪽 금이 간 호박 벽돌 계단
+
+Inner Amethyst Stair=안쪽 자수정 계단
+Inner Amethyst Brick Stair=안쪽 자수정 벽돌 계단
+Inner Amethyst Block Stair=안쪽 자수정 블록 계단
+Inner Cracked Amethyst Brick Stair=안쪽 금이 간 자수정 벽돌 계단
+
+Inner Andesite Stair=안쪽 안산암 계단
+Inner Andesite Block Stair=안쪽 안산암 블록 계단
+Inner Andesite Brick Stair=안쪽 안산암 벽돌 계단
+Inner Cracked Andesite Brick Stair=안쪽 금이 간 안산암 벽돌 계단
+Inner Cobbled Andesite Stair=안쪽 안산암 조약돌 계단
+
+Inner Basalt Stair=안쪽 현무암 계단
+Inner Basalt Block Stair=안쪽 현무암 블록 계단
+Inner Basalt Brick Stair=안쪽 현무암 벽돌 계단
+Inner Cracked Basalt Brick Stair=안쪽 금이 간 현무암 벽돌 계단
+Inner Cobbled Basalt Stair=안쪽 현무암 조약돌 계단
+Inner Basalt Tile Stair=안쪽 현무암 타일 계단
+
+Inner Black Moonstone Stair=안쪽 검은색 월장석 계단
+Inner Black Moonstone Brick Stair=안쪽 검은색 월장석 벽돌 계단
+Inner Black Moonstone Block Stair=안쪽 검은색 월장석 블록 계단
+Inner Cracked Black Moonstone Brick Stair=안쪽 금이 간 검은색 월장석 벽돌 계단
+
+Inner Calcite Stair=안쪽 방해석 계단
+Inner Calcite Brick Stair=안쪽 방해석 벽돌 계단
+Inner Calcite Block Stair=안쪽 방해석 블록 계단
+Inner Cracked Calcite Brick Stair=안쪽 금이 간 방해석 벽돌 계단
+
+Inner Grey Calcite Stair=안쪽 회색 방해석 계단
+Inner Grey Calcite Brick Stair=안쪽 회색 방해석 벽돌 계단
+Inner Grey Calcite Block Stair=안쪽 회색 방해석 블록 계단
+Inner Cracked Grey Calcite Brick Stair=안쪽 금이 간 회색 방해석 벽돌 계단
+
+Inner Orange Calcite Stair=안쪽 주황색 방해석 계단
+Inner Orange Calcite Brick Stair=안쪽 주황색 방해석 벽돌 계단
+Inner Orange Calcite Block Stair=안쪽 주황색 방해석 블록 계단
+Inner Cracked Orange Calcite Brick Stair=안쪽 금이 간 주황색 방해석 벽돌 계단
+
+Inner Carnotite Stair=안쪽 카르노타이트 계단
+Inner Carnotite Brick Stair=안쪽 카르노타이트 벽돌 계단
+Inner Carnotite Block Stair=안쪽 카르노타이트 블록 계단
+Inner Cracked Carnotite Brick Stair=안쪽 금이 간 카르노타이트 벽돌 계단
+Inner Cobbled Carnotite Stair=안쪽 카르노타이트 조약돌 계단
+
+Inner Celestine Stair=안쪽 천청석 계단
+Inner Celestine Brick Stair=안쪽 천청석 벽돌 계단
+Inner Celestine Block Stair=안쪽 천청석 블록 계단
+Inner Cracked Celestine Brick Stair=안쪽 금이 간 천청석 벽돌 계단
+
+Inner Chalcanthite Stair=안쪽 담반 계단
+Inner Chalcanthite Brick Stair=안쪽 담반 벽돌 계단
+Inner Chalcanthite Block Stair=안쪽 담반 블록 계단
+Inner Cracked Chalcanthite Brick Stair=안쪽 금이 간 담반 벽돌 계단
+Inner Cobbled Chalcanthite Stair=안쪽 담반 조약돌 계단
+
+Inner Chrysoprase Stair=안쪽 크리소프레이즈 계단
+Inner Chrysoprase Brick Stair=안쪽 크리소프레이즈 벽돌 계단
+Inner Chrysoprase Block Stair=안쪽 크리소프레이즈 블록 계단
+Inner Cracked Chrysoprase Brick Stair=안쪽 금이 간 크리소프레이즈 벽돌 계단
+
+Inner Citrine Stair=안쪽 황수정 계단
+Inner Citrine Brick Stair=안쪽 황수정 벽돌 계단
+Inner Citrine Block Stair=안쪽 황수정 블록 계단
+Inner Cracked Citrine Brick Stair=안쪽 금이 간 황수정 벽돌 계단
+
+Inner Covellite Stair=안쪽 코벨라이트 계단
+Inner Covellite Brick Stair=안쪽 코벨라이트 벽돌 계단
+Inner Covellite Block Stair=안쪽 코벨라이트 블록 계단
+Inner Cracked Covellite Brick Stair=안쪽 금이 간 코벨라이트 벽돌 계단
+Inner Cobbled Covellite Stair=안쪽 코벨라이트 조약돌 계단
+
+Inner Crocoite Stair=안쪽 크로코아이트 계단
+Inner Crocoite Brick Stair=안쪽 크로코아이트 벽돌 계단
+Inner Crocoite Block Stair=안쪽 크로코아이트 블록 계단
+Inner Cracked Crocoite Brick Stair=안쪽 금이 간 크로코아이트 벽돌 계단
+
+Inner Diorite Stair=안쪽 섬록암 계단
+Inner Diorite Brick Stair=안쪽 섬록암 벽돌 계단
+Inner Diorite Block Stair=안쪽 섬록암 블록 계단
+Inner Cracked Diorite Brick Stair=안쪽 금이 간 섬록암 벽돌 계단
+Inner Cobbled Diorite Stair=안쪽 섬록암 조약돌 계단
+
+Inner Erythrite Stair=안쪽 에리스라이트 계단
+Inner Erythrite Brick Stair=안쪽 에리스라이트 벽돌 계단
+Inner Erythrite Block Stair=안쪽 에리스라이트 블록 계단
+Inner Cracked Erythrite Brick Stair=안쪽 금이 간 에리스라이트 벽돌 계단
+
+Inner Eudialite Stair=안쪽 유디알라이트 계단
+Inner Eudialite Brick Stair=안쪽 유디알라이트 벽돌 계단
+Inner Eudialite Block Stair=안쪽 유디알라이트 블록 계단
+Inner Cracked Eudialite Brick Stair=안쪽 금이 간 유디알라이트 벽돌 계단
+
+Inner Fluorite Stair=안쪽 형석 계단
+Inner Fluorite Brick Stair=안쪽 형석 벽돌 계단
+Inner Fluorite Block Stair=안쪽 형석 블록 계단
+Inner Cracked Fluorite Brick Stair=안쪽 금이 간 형석 벽돌 계단
+
+Inner Gabbro Stair=안쪽 반려암 계단
+Inner Cobbled Gabbro Stair=안쪽 반려암 조약돌 계단
+Inner Gabbro Brick Stair=안쪽 반려암 벽돌 계단
+Inner Gabbro Block Stair=안쪽 반려암 블록 계단
+Inner Cracked Gabbro Brick Stair=안쪽 금이 간 반려암 벽돌 계단
+
+Inner Galena Stair=안쪽 방연석 계단
+Inner Galena Brick Stair=안쪽 방연석 벽돌 계단
+Inner Galena Block Stair=안쪽 방연석 블록 계단
+Inner Cracked Galena Brick Stair=안쪽 금이 간 방연석 벽돌 계단
+
+Inner Geyserite Stair=안쪽 간헐천화 계단
+Inner Geyserite Block Stair=안쪽 간헐천화 블록 계단
+Inner Cobbled Geyserite Stair=안쪽 간헐천화 조약돌 계단
+Inner Geyserite Brick Stair=안쪽 간헐천화 벽돌 계단
+Inner Cracked Geyserite Brick Stair=안쪽 금이 간 간헐천화 벽돌 계단
+
+Inner Gneiss Stair=안쪽 편마암 계단
+Inner Gneiss Block Stair=안쪽 편마암 블록 계단
+Inner Cobbled Gneiss Stair=안쪽 편마암 조약돌 계단
+Inner Gneiss Brick Stair=안쪽 편마암 벽돌 계단
+Inner Cracked Gneiss Brick Stair=안쪽 금이 간 편마암 벽돌 계단
+
+Inner Black Granite Stair=안쪽 검은색 화강암 계단
+Inner Black Granite Brick Stair=안쪽 검은색 화강암 벽돌 계단
+Inner Black Granite Block Stair=안쪽 검은색 화강암 블록 계단
+Inner Cracked Black Granite Brick Stair=안쪽 금이 간 검은색 화강암 벽돌 계단
+Inner Cobbled Black Granite Stair=안쪽 검은색 화강암 조약돌 계단
+
+Inner Blue Granite Stair=안쪽 파란색 화강암 계단
+Inner Blue Granite Brick Stair=안쪽 파란색 화강암 벽돌 계단
+Inner Blue Granite Block Stair=안쪽 파란색 화강암 블록 계단
+Inner Cracked Blue Granite Brick Stair=안쪽 금이 간 파란색 화강암 벽돌 계단
+Inner Cobbled Blue Granite Stair=안쪽 파란색 화강암 조약돌 계단
+
+Inner Gray Granite Stair=안쪽 회색 화강암 계단
+Inner Gray Granite Brick Stair=안쪽 회색 화강암 벽돌 계단
+Inner Gray Granite Block Stair=안쪽 회색 화강암 블록 계단
+Inner Cracked Gray Granite Brick Stair=안쪽 금이 간 회색 화강암 벽돌 계단
+Inner Cobbled Gray Granite Stair=안쪽 회색 화강암 조약돌 계단
+
+Inner Green Granite Stair=안쪽 초록색 화강암 계단
+Inner Green Granite Brick Stair=안쪽 초록색 화강암 벽돌 계단
+Inner Green Granite Block Stair=안쪽 초록색 화강암 블록 계단
+Inner Cracked Green Granite Brick Stair=안쪽 금이 간 초록색 화강암 벽돌 계단
+Inner Cobbled Green Granite Stair=안쪽 초록색 화강암 조약돌 계단
+
+Inner Pink Granite Stair=안쪽 분홍색 화강암 계단
+Inner Pink Granite Brick Stair=안쪽 분홍색 화강암 벽돌 계단
+Inner Pink Granite Block Stair=안쪽 분홍색 화강암 블록 계단
+Inner Cracked Pink Granite Brick Stair=안쪽 금이 간 분홍색 화강암 벽돌 계단
+Inner Cobbled Pink Granite Stair=안쪽 분홍색 화강암 조약돌 계단
+
+Inner Red Granite Stair=안쪽 빨간색 화강암 계단
+Inner Red Granite Brick Stair=안쪽 빨간색 화강암 벽돌 계단
+Inner Red Granite Block Stair=안쪽 빨간색 화강암 블록 계단
+Inner Cracked Red Granite Brick Stair=안쪽 금이 간 빨간색 화강암 벽돌 계단
+Inner Cobbled Red Granite Stair=안쪽 빨간색 화강암 조약돌 계단
+
+Inner White Granite Stair=안쪽 흰색 화강암 계단
+Inner White Granite Brick Stair=안쪽 흰색 화강암 벽돌 계단
+Inner White Granite Block Stair=안쪽 흰색 화강암 블록 계단
+Inner Cracked White Granite Brick Stair=안쪽 금이 간 흰색 화강암 벽돌 계단
+Inner Cobbled White Granite Stair=안쪽 흰색 화강암 조약돌 계단
+
+Inner Yellow Granite Stair=안쪽 노란색 화강암 계단
+Inner Yellow Granite Brick Stair=안쪽 노란색 화강암 벽돌 계단
+Inner Yellow Granite Block Stair=안쪽 노란색 화강암 블록 계단
+Inner Cracked Yellow Granite Brick Stair=안쪽 금이 간 노란색 화강암 벽돌 계단
+Inner Cobbled Yellow Granite Stair=안쪽 노란색 화강암 조약돌 계단
+
+Inner Heliodor Stair=안쪽 헬리오도르 계단
+Inner Heliodor Brick Stair=안쪽 헬리오도르 벽돌 계단
+Inner Heliodor Block Stair=안쪽 헬리오도르 블록 계단
+Inner Cracked Heliodor Brick Stair=안쪽 금이 간 헬리오도르 벽돌 계단
+
+Inner Howlite Stair=안쪽 하울라이트 계단
+Inner Howlite Brick Stair=안쪽 하울라이트 벽돌 계단
+Inner Howlite Block Stair=안쪽 하울라이트 블록 계단
+Inner Cracked Howlite Brick Stair=안쪽 금이 간 하울라이트 벽돌 계단
+Inner Cobbled Howlite Stair=안쪽 하울라이트 조약돌 계단
+
+Inner Ilvaite Stair=안쪽 일바이트 계단
+Inner Ilvaite Brick Stair=안쪽 일바이트 벽돌 계단
+Inner Ilvaite Block Stair=안쪽 일바이트 블록 계단
+Inner Cracked Ilvaite Brick Stair=안쪽 금이 간 일바이트 벽돌 계단
+Inner Cobbled Ilvaite Stair=안쪽 일바이트 조약돌 계단
+
+Inner Jade Stair=안쪽 비취 계단
+Inner Jade Brick Stair=안쪽 비취 벽돌 계단
+Inner Jade Block Stair=안쪽 비취 블록 계단
+Inner Cracked Jade Brick Stair=안쪽 금이 간 비취 벽돌 계단
+Inner Cobbled Jade Stair=안쪽 비취 조약돌 계단
+
+Inner Red Jasper Stair=안쪽 빨간색 벽옥 계단
+Inner Red Jasper Brick Stair=안쪽 빨간색 벽옥 벽돌 계단
+Inner Red Jasper Block Stair=안쪽 빨간색 벽옥 블록 계단
+Inner Cracked Red Jasper Brick Stair=안쪽 금이 간 빨간색 벽옥 벽돌 계단
+Inner Cobbled Red Jasper Stair=안쪽 빨간색 벽옥 조약돌 계단
+
+Inner Kyanite Stair=안쪽 남정석 계단
+Inner Kyanite Brick Stair=안쪽 남정석 벽돌 계단
+Inner Kyanite Block Stair=안쪽 남정석 블록 계단
+Inner Cracked Kyanite Brick Stair=안쪽 금이 간 남정석 벽돌 계단
+Inner Cobbled Kyanite Stair=안쪽 남정석 조약돌 계단
+
+Inner Lapis Lazuli Stair=안쪽 청금석 계단
+Inner Lapis Lazuli Brick Stair=안쪽 청금석 벽돌 계단
+Inner Lapis Lazuli Block Stair=안쪽 청금석 블록 계단
+Inner Cracked Lapis Lazuli Brick Stair=안쪽 금이 간 청금석 벽돌 계단
+
+Inner Lepidolite Stair=안쪽 인운모 계단
+Inner Lepidolite Brick Stair=안쪽 인운모 벽돌 계단
+Inner Lepidolite Block Stair=안쪽 인운모 블록 계단
+Inner Cracked Lepidolite Brick Stair=안쪽 금이 간 인운모 벽돌 계단
+Inner Cobbled Lepidolite Stair=안쪽 인운모 조약돌 계단
+
+Inner Blue Limestone Stair=안쪽 파란색 석회암 계단
+Inner Blue Limestone Brick Stair=안쪽 파란색 석회암 벽돌 계단
+Inner Blue Limestone Block Stair=안쪽 파란색 석회암 블록 계단
+Inner Cracked Blue Limestone Brick Stair=안쪽 금이 간 파란색 석회암 벽돌 계단
+Inner Cobbled Blue Limestone Stair=안쪽 파란색 석회암 조약돌 계단
+
+Inner White Limestone Stair=안쪽 흰색 석회암 계단
+Inner White Limestone Brick Stair=안쪽 흰색 석회암 벽돌 계단
+Inner White Limestone Block Stair=안쪽 흰색 석회암 블록 계단
+Inner Cracked White Limestone Brick Stair=안쪽 금이 간 흰색 석회암 벽돌 계단
+Inner Cobbled White Limestone Stair=안쪽 흰색 석회암 조약돌 계단
+
+Inner Marble Stair=안쪽 대리석 계단
+Inner Marble Brick Stair=안쪽 대리석 벽돌 계단
+Inner Marble Block Stair=안쪽 대리석 블록 계단
+Inner Cracked Marble Brick Stair=안쪽 금이 간 대리석 벽돌 계단
+Inner Cobbled Marble Stair=안쪽 대리석 조약돌 계단
+
+Inner Moonstone Stair=안쪽 월장석 계단
+Inner Moonstone Brick Stair=안쪽 월장석 벽돌 계단
+Inner Moonstone Block Stair=안쪽 월장석 블록 계단
+Inner Cracked Moonstone Brick Stair=안쪽 금이 간 월장석 벽돌 계단
+
+Inner Morion Quartz Stair=안쪽 흑수정 계단
+Inner Morion Quartz Brick Stair=안쪽 흑수정 벽돌 계단
+Inner Morion Quartz Block Stair=안쪽 흑수정 블록 계단
+Inner Cracked Morion Quartz Brick Stair=안쪽 금이 간 흑수정 벽돌 계단
+
+Inner Mudstone Stair=안쪽 이암 계단
+Inner Cobbled Mudstone Stair=안쪽 이암 조약돌 계단
+Inner Mudstone Brick Stair=안쪽 이암 벽돌 계단
+Inner Mudstone Block Stair=안쪽 이암 블록 계단
+Inner Cracked Mudstone Brick Stair=안쪽 금이 간 이암 벽돌 계단
+
+Inner Prasiolite Stair=안쪽 프라지올라이트 계단
+Inner Prasiolite Brick Stair=안쪽 프라지올라이트 벽돌 계단
+Inner Prasiolite Block Stair=안쪽 프라지올라이트 블록 계단
+Inner Cracked Prasiolite Brick Stair=안쪽 금이 간 프라지올라이트 벽돌 계단
+
+Inner Pumice Stair=안쪽 부석 계단
+Inner Pumice Brick Stair=안쪽 부석 벽돌 계단
+Inner Pumice Block Stair=안쪽 부석 블록 계단
+Inner Cracked Pumice Brick Stair=안쪽 금이 간 부석 벽돌 계단
+
+Inner Pyrite Stair=안쪽 황철석 계단
+Inner Pyrite Brick Stair=안쪽 황철석 벽돌 계단
+Inner Pyrite Block Stair=안쪽 황철석 블록 계단
+Inner Cracked Pyrite Brick Stair=안쪽 금이 간 황철석 벽돌 계단
+
+Inner Quartz Stair=안쪽 석영 계단
+Inner Quartz Brick Stair=안쪽 석영 벽돌 계단
+Inner Quartz Block Stair=안쪽 석영 블록 계단
+Inner Cracked Quartz Brick Stair=안쪽 금이 간 석영 벽돌 계단
+
+Inner Rhodonite Stair=안쪽 장미휘석 계단
+Inner Rhodonite Brick Stair=안쪽 장미휘석 벽돌 계단
+Inner Rhodonite Block Stair=안쪽 장미휘석 블록 계단
+Inner Cracked Rhodonite Brick Stair=안쪽 금이 간 장미휘석 벽돌 계단
+Inner Cobbled Rhodonite Stair=안쪽 장미휘석 조약돌 계단
+
+Inner Rose Quartz Stair=안쪽 장미석영 계단
+Inner Rose Quartz Brick Stair=안쪽 장미석영 벽돌 계단
+Inner Rose Quartz Block Stair=안쪽 장미석영 블록 계단
+Inner Cracked Rose Quartz Brick Stair=안쪽 금이 간 장미석영 벽돌 계단
+
+Inner Scoria Stair=안쪽 스코리아 계단
+Inner Scoria Brick Stair=안쪽 스코리아 벽돌 계단
+Inner Scoria Block Stair=안쪽 스코리아 블록 계단
+Inner Cracked Scoria Brick Stair=안쪽 금이 간 스코리아 벽돌 계단
+Inner Cobbled Scoria Stair=안쪽 스코리아 조약돌 계단
+
+Inner Serpentine Stair=안쪽 사문석 계단
+Inner Cobbled Serpentine Stair=안쪽 사문석 조약돌 계단
+Inner Serpentine Brick Stair=안쪽 사문석 벽돌 계단
+Inner Serpentine Block Stair=안쪽 사문석 블록 계단
+Inner Cracked Serpentine Brick Stair=안쪽 금이 간 사문석 벽돌 계단
+
+Inner Shale Stair=안쪽 셰일 계단
+Inner Shale Brick Stair=안쪽 셰일 벽돌 계단
+Inner Shale Block Stair=안쪽 셰일 블록 계단
+Inner Cracked Shale Brick Stair=안쪽 금이 간 셰일 벽돌 계단
+Inner Cobbled Shale Stair=안쪽 셰일 조약돌 계단
+
+Inner Slate Stair=안쪽 점판암 계단
+Inner Slate Brick Stair=안쪽 점판암 벽돌 계단
+Inner Slate Block Stair=안쪽 점판암 블록 계단
+Inner Cracked Slate Brick Stair=안쪽 금이 간 점판암 벽돌 계단
+Inner Cobbled Slate Stair=안쪽 점판암 조약돌 계단
+Inner Slate Tile Stair=안쪽 점판암 타일 계단
+
+Inner Smokey Quartz Stair=안쪽 연수정 계단
+Inner Smokey Quartz Brick Stair=안쪽 연수정 벽돌 계단
+Inner Smokey Quartz Block Stair=안쪽 연수정 블록 계단
+Inner Cracked Smokey Quartz Brick Stair=안쪽 금이 간 연수정 벽돌 계단
+
+Inner Soapstone Stair=안쪽 동석 계단
+Inner Soapstone Brick Stair=안쪽 동석 벽돌 계단
+Inner Soapstone Block Stair=안쪽 동석 블록 계단
+Inner Cracked Soapstone Brick Stair=안쪽 금이 간 동석 벽돌 계단
+
+Inner Sodalite Stair=안쪽 방소다석 계단
+Inner Cobbled Sodalite Stair=안쪽 방소다석 조약돌 계단
+Inner Sodalite Brick Stair=안쪽 방소다석 벽돌 계단
+Inner Sodalite Block Stair=안쪽 방소다석 블록 계단
+Inner Cracked Sodalite Brick Stair=안쪽 금이 간 방소다석 벽돌 계단
+
+Inner Sugilite Stair=안쪽 수기라이트 계단
+Inner Sugilite Brick Stair=안쪽 수기라이트 벽돌 계단
+Inner Sugilite Block Stair=안쪽 수기라이트 블록 계단
+Inner Cracked Sugilite Brick Stair=안쪽 금이 간 수기라이트 벽돌 계단
+Inner Cobbled Sugilite Stair=안쪽 수기라이트 조약돌 계단
+
+Inner Green Tourmaline Stair=안쪽 초록색 전기석 계단
+Inner Green Tourmaline Brick Stair=안쪽 초록색 전기석 벽돌 계단
+Inner Green Tourmaline Block Stair=안쪽 초록색 전기석 블록 계단
+Inner Cracked Green Tourmaline Brick Stair=안쪽 금이 간 초록색 전기석 벽돌 계단
+
+Inner Paraiba Tourmaline Stair=안쪽 파라이바 전기석 계단
+Inner Paraiba Tourmaline Brick Stair=안쪽 파라이바 전기석 벽돌 계단
+Inner Paraiba Tourmaline Block Stair=안쪽 파라이바 전기석 블록 계단
+Inner Cracked Paraiba Tourmaline Brick Stair=안쪽 금이 간 파라이바 전기석 벽돌 계단
+
+Inner Pink Tourmaline Stair=안쪽 분홍색 전기석 계단
+Inner Pink Tourmaline Brick Stair=안쪽 분홍색 전기석 벽돌 계단
+Inner Pink Tourmaline Block Stair=안쪽 분홍색 전기석 블록 계단
+Inner Cracked Pink Tourmaline Brick Stair=안쪽 금이 간 분홍색 전기석 벽돌 계단
+
+Inner Travertine Stair=안쪽 석회화 계단
+Inner Cobbled Travertine Stair=안쪽 석회화 조약돌 계단
+Inner Travertine Brick Stair=안쪽 석회화 벽돌 계단
+Inner Travertine Block Stair=안쪽 석회화 블록 계단
+Inner Cracked Travertine Brick Stair=안쪽 금이 간 석회화 벽돌 계단
+
+Inner Yellow Travertine Stair=안쪽 노란색 석회화 계단
+Inner Cobbled Yellow Travertine Stair=안쪽 노란색 석회화 조약돌 계단
+Inner Yellow Travertine Brick Stair=안쪽 노란색 석회화 벽돌 계단
+Inner Yellow Travertine Block Stair=안쪽 노란색 석회화 블록 계단
+Inner Cracked Yellow Travertine Brick Stair=안쪽 금이 간 노란색 석회화 벽돌 계단
+
+Inner Beige Tuff Stair=안쪽 베이지색 응회암 계단
+Inner Cobbled Beige Tuff Stair=안쪽 베이지색 응회암 조약돌 계단
+Inner Beige Tuff Brick Stair=안쪽 베이지색 응회암 벽돌 계단
+Inner Beige Tuff Block Stair=안쪽 베이지색 응회암 블록 계단
+Inner Cracked Beige Tuff Brick Stair=안쪽 금이 간 베이지색 응회암 벽돌 계단
+
+Inner Grey Tuff Stair=안쪽 회색 응회암 계단
+Inner Cobbled Grey Tuff Stair=안쪽 회색 응회암 조약돌 계단
+Inner Grey Tuff Brick Stair=안쪽 회색 응회암 벽돌 계단
+Inner Grey Tuff Block Stair=안쪽 회색 응회암 블록 계단
+Inner Cracked Grey Tuff Brick Stair=안쪽 금이 간 회색 응회암 벽돌 계단
+
+Inner Red Tuff Stair=안쪽 빨간색 응회암 계단
+Inner Cobbled Red Tuff Stair=안쪽 빨간색 응회암 조약돌 계단
+Inner Red Tuff Brick Stair=안쪽 빨간색 응회암 벽돌 계단
+Inner Red Tuff Block Stair=안쪽 빨간색 응회암 블록 계단
+Inner Cracked Red Tuff Brick Stair=안쪽 금이 간 빨간색 응회암 벽돌 계단
+
+Inner Turquoise Stair=안쪽 터키석 계단
+Inner Turquoise Brick Stair=안쪽 터키석 벽돌 계단
+Inner Turquoise Block Stair=안쪽 터키석 블록 계단
+Inner Cracked Turquoise Brick Stair=안쪽 금이 간 터키석 벽돌 계단
+Inner Cobbled Turquoise Stair=안쪽 터키석 조약돌 계단
+
+Inner Vivianite Stair=안쪽 남철석 계단
+Inner Vivianite Brick Stair=안쪽 남철석 벽돌 계단
+Inner Vivianite Block Stair=안쪽 남철석 블록 계단
+Inner Cracked Vivianite Brick Stair=안쪽 금이 간 남철석 벽돌 계단
+
+
+
+Outer Aegirine Stair=바깥쪽 에지린 계단
+
+Outer Blue Agate Stair=바깥쪽 파란색 마노 계단
+Outer Gray Agate Stair=바깥쪽 회색 마노 계단
+Outer Green Agate Stair=바깥쪽 초록색 마노 계단
+Outer Moss Agate Stair=바깥쪽 이끼 마노 계단
+Outer Orange Agate Stair=바깥쪽 주황색 마노 계단
+Outer Purple Agate Stair=바깥쪽 보라색 마노 계단
+Outer Red Agate Stair=바깥쪽 빨간색 마노 계단
+
+Outer Amazonite Stair=바깥쪽 천하석 계단
+Outer Cobbled Amazonite Stair=바깥쪽 천하석 조약돌 계단
+Outer Amazonite Brick Stair=바깥쪽 천하석 벽돌 계단
+Outer Amazonite Block Stair=바깥쪽 천하석 블록 계단
+Outer Cracked Amazonite Brick Stair=바깥쪽 금이 간 천하석 벽돌 계단
+
+Outer Amber Stair=바깥쪽 호박 계단
+Outer Amber Brick Stair=바깥쪽 호박 벽돌 계단
+Outer Amber Block Stair=바깥쪽 호박 블록 계단
+Outer Cracked Amber Brick Stair=바깥쪽 금이 간 호박 벽돌 계단
+
+Outer Amethyst Stair=바깥쪽 자수정 계단
+Outer Amethyst Brick Stair=바깥쪽 자수정 벽돌 계단
+Outer Amethyst Block Stair=바깥쪽 자수정 블록 계단
+Outer Cracked Amethyst Brick Stair=바깥쪽 금이 간 자수정 벽돌 계단
+
+Outer Andesite Stair=바깥쪽 안산암 계단
+Outer Andesite Block Stair=바깥쪽 안산암 블록 계단
+Outer Andesite Brick Stair=바깥쪽 안산암 벽돌 계단
+Outer Cracked Andesite Brick Stair=바깥쪽 금이 간 안산암 벽돌 계단
+Outer Cobbled Andesite Stair=바깥쪽 안산암 조약돌 계단
+
+Outer Basalt Stair=바깥쪽 현무암 계단
+Outer Basalt Block Stair=바깥쪽 현무암 블록 계단
+Outer Basalt Brick Stair=바깥쪽 현무암 벽돌 계단
+Outer Cracked Basalt Brick Stair=바깥쪽 금이 간 현무암 벽돌 계단
+Outer Cobbled Basalt Stair=바깥쪽 현무암 조약돌 계단
+Outer Basalt Tile Stair=바깥쪽 현무암 타일 계단
+
+Outer Black Moonstone Stair=바깥쪽 검은색 월장석 계단
+Outer Black Moonstone Brick Stair=바깥쪽 검은색 월장석 벽돌 계단
+Outer Black Moonstone Block Stair=바깥쪽 검은색 월장석 블록 계단
+Outer Cracked Black Moonstone Brick Stair=바깥쪽 금이 간 검은색 월장석 벽돌 계단
+
+Outer Calcite Stair=바깥쪽 방해석 계단
+Outer Calcite Brick Stair=바깥쪽 방해석 벽돌 계단
+Outer Calcite Block Stair=바깥쪽 방해석 블록 계단
+Outer Cracked Calcite Brick Stair=바깥쪽 금이 간 방해석 벽돌 계단
+
+Outer Grey Calcite Stair=바깥쪽 회색 방해석 계단
+Outer Grey Calcite Brick Stair=바깥쪽 회색 방해석 벽돌 계단
+Outer Grey Calcite Block Stair=바깥쪽 회색 방해석 블록 계단
+Outer Cracked Grey Calcite Brick Stair=바깥쪽 금이 간 회색 방해석 벽돌 계단
+
+Outer Orange Calcite Stair=바깥쪽 주황색 방해석 계단
+Outer Orange Calcite Brick Stair=바깥쪽 주황색 방해석 벽돌 계단
+Outer Orange Calcite Block Stair=바깥쪽 주황색 방해석 블록 계단
+Outer Cracked Orange Calcite Brick Stair=바깥쪽 금이 간 주황색 방해석 벽돌 계단
+
+Outer Carnotite Stair=바깥쪽 카르노타이트 계단
+Outer Carnotite Brick Stair=바깥쪽 카르노타이트 벽돌 계단
+Outer Carnotite Block Stair=바깥쪽 카르노타이트 블록 계단
+Outer Cracked Carnotite Brick Stair=바깥쪽 금이 간 카르노타이트 벽돌 계단
+Outer Cobbled Carnotite Stair=바깥쪽 카르노타이트 조약돌 계단
+
+Outer Celestine Stair=바깥쪽 천청석 계단
+Outer Celestine Brick Stair=바깥쪽 천청석 벽돌 계단
+Outer Celestine Block Stair=바깥쪽 천청석 블록 계단
+Outer Cracked Celestine Brick Stair=바깥쪽 금이 간 천청석 벽돌 계단
+
+Outer Chalcanthite Stair=바깥쪽 담반 계단
+Outer Chalcanthite Brick Stair=바깥쪽 담반 벽돌 계단
+Outer Chalcanthite Block Stair=바깥쪽 담반 블록 계단
+Outer Cracked Chalcanthite Brick Stair=바깥쪽 금이 간 담반 벽돌 계단
+Outer Cobbled Chalcanthite Stair=바깥쪽 담반 조약돌 계단
+
+Outer Chrysoprase Stair=바깥쪽 크리소프레이즈 계단
+Outer Chrysoprase Brick Stair=바깥쪽 크리소프레이즈 벽돌 계단
+Outer Chrysoprase Block Stair=바깥쪽 크리소프레이즈 블록 계단
+Outer Cracked Chrysoprase Brick Stair=바깥쪽 금이 간 크리소프레이즈 벽돌 계단
+
+Outer Citrine Stair=바깥쪽 황수정 계단
+Outer Citrine Brick Stair=바깥쪽 황수정 벽돌 계단
+Outer Citrine Block Stair=바깥쪽 황수정 블록 계단
+Outer Cracked Citrine Brick Stair=바깥쪽 금이 간 황수정 벽돌 계단
+
+Outer Covellite Stair=바깥쪽 코벨라이트 계단
+Outer Covellite Brick Stair=바깥쪽 코벨라이트 벽돌 계단
+Outer Covellite Block Stair=바깥쪽 코벨라이트 블록 계단
+Outer Cracked Covellite Brick Stair=바깥쪽 금이 간 코벨라이트 벽돌 계단
+Outer Cobbled Covellite Stair=바깥쪽 코벨라이트 조약돌 계단
+
+Outer Crocoite Stair=바깥쪽 크로코아이트 계단
+Outer Crocoite Brick Stair=바깥쪽 크로코아이트 벽돌 계단
+Outer Crocoite Block Stair=바깥쪽 크로코아이트 블록 계단
+Outer Cracked Crocoite Brick Stair=바깥쪽 금이 간 크로코아이트 벽돌 계단
+
+Outer Diorite Stair=바깥쪽 섬록암 계단
+Outer Diorite Brick Stair=바깥쪽 섬록암 벽돌 계단
+Outer Diorite Block Stair=바깥쪽 섬록암 블록 계단
+Outer Cracked Diorite Brick Stair=바깥쪽 금이 간 섬록암 벽돌 계단
+Outer Cobbled Diorite Stair=바깥쪽 섬록암 조약돌 계단
+
+Outer Erythrite Stair=바깥쪽 에리스라이트 계단
+Outer Erythrite Brick Stair=바깥쪽 에리스라이트 벽돌 계단
+Outer Erythrite Block Stair=바깥쪽 에리스라이트 블록 계단
+Outer Cracked Erythrite Brick Stair=바깥쪽 금이 간 에리스라이트 벽돌 계단
+
+Outer Eudialite Stair=바깥쪽 유디알라이트 계단
+Outer Eudialite Brick Stair=바깥쪽 유디알라이트 벽돌 계단
+Outer Eudialite Block Stair=바깥쪽 유디알라이트 블록 계단
+Outer Cracked Eudialite Brick Stair=바깥쪽 금이 간 유디알라이트 벽돌 계단
+
+Outer Fluorite Stair=바깥쪽 형석 계단
+Outer Fluorite Brick Stair=바깥쪽 형석 벽돌 계단
+Outer Fluorite Block Stair=바깥쪽 형석 블록 계단
+Outer Cracked Fluorite Brick Stair=바깥쪽 금이 간 형석 벽돌 계단
+
+Outer Gabbro Stair=바깥쪽 반려암 계단
+Outer Cobbled Gabbro Stair=바깥쪽 반려암 조약돌 계단
+Outer Gabbro Brick Stair=바깥쪽 반려암 벽돌 계단
+Outer Gabbro Block Stair=바깥쪽 반려암 블록 계단
+Outer Cracked Gabbro Brick Stair=바깥쪽 금이 간 반려암 벽돌 계단
+
+Outer Galena Stair=바깥쪽 방연석 계단
+Outer Galena Brick Stair=바깥쪽 방연석 벽돌 계단
+Outer Galena Block Stair=바깥쪽 방연석 블록 계단
+Outer Cracked Galena Brick Stair=바깥쪽 금이 간 방연석 벽돌 계단
+
+Outer Geyserite Stair=바깥쪽 간헐천화 계단
+Outer Geyserite Block Stair=바깥쪽 간헐천화 블록 계단
+Outer Cobbled Geyserite Stair=바깥쪽 간헐천화 조약돌 계단
+Outer Geyserite Brick Stair=바깥쪽 간헐천화 벽돌 계단
+Outer Cracked Geyserite Brick Stair=바깥쪽 금이 간 간헐천화 벽돌 계단
+
+Outer Gneiss Stair=바깥쪽 편마암 계단
+Outer Gneiss Block Stair=바깥쪽 편마암 블록 계단
+Outer Cobbled Gneiss Stair=바깥쪽 편마암 조약돌 계단
+Outer Gneiss Brick Stair=바깥쪽 편마암 벽돌 계단
+Outer Cracked Gneiss Brick Stair=바깥쪽 금이 간 편마암 벽돌 계단
+
+Outer Black Granite Stair=바깥쪽 검은색 화강암 계단
+Outer Black Granite Brick Stair=바깥쪽 검은색 화강암 벽돌 계단
+Outer Black Granite Block Stair=바깥쪽 검은색 화강암 블록 계단
+Outer Cracked Black Granite Brick Stair=바깥쪽 금이 간 검은색 화강암 벽돌 계단
+Outer Cobbled Black Granite Stair=바깥쪽 검은색 화강암 조약돌 계단
+
+Outer Blue Granite Stair=바깥쪽 파란색 화강암 계단
+Outer Blue Granite Brick Stair=바깥쪽 파란색 화강암 벽돌 계단
+Outer Blue Granite Block Stair=바깥쪽 파란색 화강암 블록 계단
+Outer Cracked Blue Granite Brick Stair=바깥쪽 금이 간 파란색 화강암 벽돌 계단
+Outer Cobbled Blue Granite Stair=바깥쪽 파란색 화강암 조약돌 계단
+
+Outer Gray Granite Stair=바깥쪽 회색 화강암 계단
+Outer Gray Granite Brick Stair=바깥쪽 회색 화강암 벽돌 계단
+Outer Gray Granite Block Stair=바깥쪽 회색 화강암 블록 계단
+Outer Cracked Gray Granite Brick Stair=바깥쪽 금이 간 회색 화강암 벽돌 계단
+Outer Cobbled Gray Granite Stair=바깥쪽 회색 화강암 조약돌 계단
+
+Outer Green Granite Stair=바깥쪽 초록색 화강암 계단
+Outer Green Granite Brick Stair=바깥쪽 초록색 화강암 벽돌 계단
+Outer Green Granite Block Stair=바깥쪽 초록색 화강암 블록 계단
+Outer Cracked Green Granite Brick Stair=바깥쪽 금이 간 초록색 화강암 벽돌 계단
+Outer Cobbled Green Granite Stair=바깥쪽 초록색 화강암 조약돌 계단
+
+Outer Pink Granite Stair=바깥쪽 분홍색 화강암 계단
+Outer Pink Granite Brick Stair=바깥쪽 분홍색 화강암 벽돌 계단
+Outer Pink Granite Block Stair=바깥쪽 분홍색 화강암 블록 계단
+Outer Cracked Pink Granite Brick Stair=바깥쪽 금이 간 분홍색 화강암 벽돌 계단
+Outer Cobbled Pink Granite Stair=바깥쪽 분홍색 화강암 조약돌 계단
+
+Outer Red Granite Stair=바깥쪽 빨간색 화강암 계단
+Outer Red Granite Brick Stair=바깥쪽 빨간색 화강암 벽돌 계단
+Outer Red Granite Block Stair=바깥쪽 빨간색 화강암 블록 계단
+Outer Cracked Red Granite Brick Stair=바깥쪽 금이 간 빨간색 화강암 벽돌 계단
+Outer Cobbled Red Granite Stair=바깥쪽 빨간색 화강암 조약돌 계단
+
+Outer White Granite Stair=바깥쪽 흰색 화강암 계단
+Outer White Granite Brick Stair=바깥쪽 흰색 화강암 벽돌 계단
+Outer White Granite Block Stair=바깥쪽 흰색 화강암 블록 계단
+Outer Cracked White Granite Brick Stair=바깥쪽 금이 간 흰색 화강암 벽돌 계단
+Outer Cobbled White Granite Stair=바깥쪽 흰색 화강암 조약돌 계단
+
+Outer Yellow Granite Stair=바깥쪽 노란색 화강암 계단
+Outer Yellow Granite Brick Stair=바깥쪽 노란색 화강암 벽돌 계단
+Outer Yellow Granite Block Stair=바깥쪽 노란색 화강암 블록 계단
+Outer Cracked Yellow Granite Brick Stair=바깥쪽 금이 간 노란색 화강암 벽돌 계단
+Outer Cobbled Yellow Granite Stair=바깥쪽 노란색 화강암 조약돌 계단
+
+Outer Heliodor Stair=바깥쪽 헬리오도르 계단
+Outer Heliodor Brick Stair=바깥쪽 헬리오도르 벽돌 계단
+Outer Heliodor Block Stair=바깥쪽 헬리오도르 블록 계단
+Outer Cracked Heliodor Brick Stair=바깥쪽 금이 간 헬리오도르 벽돌 계단
+
+Outer Howlite Stair=바깥쪽 하울라이트 계단
+Outer Howlite Brick Stair=바깥쪽 하울라이트 벽돌 계단
+Outer Howlite Block Stair=바깥쪽 하울라이트 블록 계단
+Outer Cracked Howlite Brick Stair=바깥쪽 금이 간 하울라이트 벽돌 계단
+Outer Cobbled Howlite Stair=바깥쪽 하울라이트 조약돌 계단
+
+Outer Ilvaite Stair=바깥쪽 일바이트 계단
+Outer Ilvaite Brick Stair=바깥쪽 일바이트 벽돌 계단
+Outer Ilvaite Block Stair=바깥쪽 일바이트 블록 계단
+Outer Cracked Ilvaite Brick Stair=바깥쪽 금이 간 일바이트 벽돌 계단
+Outer Cobbled Ilvaite Stair=바깥쪽 일바이트 조약돌 계단
+
+Outer Jade Stair=바깥쪽 비취 계단
+Outer Jade Brick Stair=바깥쪽 비취 벽돌 계단
+Outer Jade Block Stair=바깥쪽 비취 블록 계단
+Outer Cracked Jade Brick Stair=바깥쪽 금이 간 비취 벽돌 계단
+Outer Cobbled Jade Stair=바깥쪽 비취 조약돌 계단
+
+Outer Red Jasper Stair=바깥쪽 빨간색 벽옥 계단
+Outer Red Jasper Brick Stair=바깥쪽 빨간색 벽옥 벽돌 계단
+Outer Red Jasper Block Stair=바깥쪽 빨간색 벽옥 블록 계단
+Outer Cracked Red Jasper Brick Stair=바깥쪽 금이 간 빨간색 벽옥 벽돌 계단
+Outer Cobbled Red Jasper Stair=바깥쪽 빨간색 벽옥 조약돌 계단
+
+Outer Kyanite Stair=바깥쪽 남정석 계단
+Outer Kyanite Brick Stair=바깥쪽 남정석 벽돌 계단
+Outer Kyanite Block Stair=바깥쪽 남정석 블록 계단
+Outer Cracked Kyanite Brick Stair=바깥쪽 금이 간 남정석 벽돌 계단
+Outer Cobbled Kyanite Stair=바깥쪽 남정석 조약돌 계단
+
+Outer Lapis Lazuli Stair=바깥쪽 청금석 계단
+Outer Lapis Lazuli Brick Stair=바깥쪽 청금석 벽돌 계단
+Outer Lapis Lazuli Block Stair=바깥쪽 청금석 블록 계단
+Outer Cracked Lapis Lazuli Brick Stair=바깥쪽 금이 간 청금석 벽돌 계단
+
+Outer Lepidolite Stair=바깥쪽 인운모 계단
+Outer Lepidolite Brick Stair=바깥쪽 인운모 벽돌 계단
+Outer Lepidolite Block Stair=바깥쪽 인운모 블록 계단
+Outer Cracked Lepidolite Brick Stair=바깥쪽 금이 간 인운모 벽돌 계단
+Outer Cobbled Lepidolite Stair=바깥쪽 인운모 조약돌 계단
+
+Outer Blue Limestone Stair=바깥쪽 파란색 석회암 계단
+Outer Blue Limestone Brick Stair=바깥쪽 파란색 석회암 벽돌 계단
+Outer Blue Limestone Block Stair=바깥쪽 파란색 석회암 블록 계단
+Outer Cracked Blue Limestone Brick Stair=바깥쪽 금이 간 파란색 석회암 벽돌 계단
+Outer Cobbled Blue Limestone Stair=바깥쪽 파란색 석회암 조약돌 계단
+
+Outer White Limestone Stair=바깥쪽 흰색 석회암 계단
+Outer White Limestone Brick Stair=바깥쪽 흰색 석회암 벽돌 계단
+Outer White Limestone Block Stair=바깥쪽 흰색 석회암 블록 계단
+Outer Cracked White Limestone Brick Stair=바깥쪽 금이 간 흰색 석회암 벽돌 계단
+Outer Cobbled White Limestone Stair=바깥쪽 흰색 석회암 조약돌 계단
+
+Outer Marble Stair=바깥쪽 대리석 계단
+Outer Marble Brick Stair=바깥쪽 대리석 벽돌 계단
+Outer Marble Block Stair=바깥쪽 대리석 블록 계단
+Outer Cracked Marble Brick Stair=바깥쪽 금이 간 대리석 벽돌 계단
+Outer Cobbled Marble Stair=바깥쪽 대리석 조약돌 계단
+
+Outer Moonstone Stair=바깥쪽 월장석 계단
+Outer Moonstone Brick Stair=바깥쪽 월장석 벽돌 계단
+Outer Moonstone Block Stair=바깥쪽 월장석 블록 계단
+Outer Cracked Moonstone Brick Stair=바깥쪽 금이 간 월장석 벽돌 계단
+
+Outer Morion Quartz Stair=바깥쪽 흑수정 계단
+Outer Morion Quartz Brick Stair=바깥쪽 흑수정 벽돌 계단
+Outer Morion Quartz Block Stair=바깥쪽 흑수정 블록 계단
+Outer Cracked Morion Quartz Brick Stair=바깥쪽 금이 간 흑수정 벽돌 계단
+
+Outer Mudstone Stair=바깥쪽 이암 계단
+Outer Cobbled Mudstone Stair=바깥쪽 이암 조약돌 계단
+Outer Mudstone Brick Stair=바깥쪽 이암 벽돌 계단
+Outer Mudstone Block Stair=바깥쪽 이암 블록 계단
+Outer Cracked Mudstone Brick Stair=바깥쪽 금이 간 이암 벽돌 계단
+
+Outer Prasiolite Stair=바깥쪽 프라지올라이트 계단
+Outer Prasiolite Brick Stair=바깥쪽 프라지올라이트 벽돌 계단
+Outer Prasiolite Block Stair=바깥쪽 프라지올라이트 블록 계단
+Outer Cracked Prasiolite Brick Stair=바깥쪽 금이 간 프라지올라이트 벽돌 계단
+
+Outer Pumice Stair=바깥쪽 부석 계단
+Outer Pumice Brick Stair=바깥쪽 부석 벽돌 계단
+Outer Pumice Block Stair=바깥쪽 부석 블록 계단
+Outer Cracked Pumice Brick Stair=바깥쪽 금이 간 부석 벽돌 계단
+
+Outer Pyrite Stair=바깥쪽 황철석 계단
+Outer Pyrite Brick Stair=바깥쪽 황철석 벽돌 계단
+Outer Pyrite Block Stair=바깥쪽 황철석 블록 계단
+Outer Cracked Pyrite Brick Stair=바깥쪽 금이 간 황철석 벽돌 계단
+
+Outer Quartz Stair=바깥쪽 석영 계단
+Outer Quartz Brick Stair=바깥쪽 석영 벽돌 계단
+Outer Quartz Block Stair=바깥쪽 석영 블록 계단
+Outer Cracked Quartz Brick Stair=바깥쪽 금이 간 석영 벽돌 계단
+
+Outer Rhodonite Stair=바깥쪽 장미휘석 계단
+Outer Rhodonite Brick Stair=바깥쪽 장미휘석 벽돌 계단
+Outer Rhodonite Block Stair=바깥쪽 장미휘석 블록 계단
+Outer Cracked Rhodonite Brick Stair=바깥쪽 금이 간 장미휘석 벽돌 계단
+Outer Cobbled Rhodonite Stair=바깥쪽 장미휘석 조약돌 계단
+
+Outer Rose Quartz Stair=바깥쪽 장미석영 계단
+Outer Rose Quartz Brick Stair=바깥쪽 장미석영 벽돌 계단
+Outer Rose Quartz Block Stair=바깥쪽 장미석영 블록 계단
+Outer Cracked Rose Quartz Brick Stair=바깥쪽 금이 간 장미석영 벽돌 계단
+
+Outer Scoria Stair=바깥쪽 스코리아 계단
+Outer Scoria Brick Stair=바깥쪽 스코리아 벽돌 계단
+Outer Scoria Block Stair=바깥쪽 스코리아 블록 계단
+Outer Cracked Scoria Brick Stair=바깥쪽 금이 간 스코리아 벽돌 계단
+Outer Cobbled Scoria Stair=바깥쪽 스코리아 조약돌 계단
+
+Outer Serpentine Stair=바깥쪽 사문석 계단
+Outer Cobbled Serpentine Stair=바깥쪽 사문석 조약돌 계단
+Outer Serpentine Brick Stair=바깥쪽 사문석 벽돌 계단
+Outer Serpentine Block Stair=바깥쪽 사문석 블록 계단
+Outer Cracked Serpentine Brick Stair=바깥쪽 금이 간 사문석 벽돌 계단
+
+Outer Shale Stair=바깥쪽 셰일 계단
+Outer Shale Brick Stair=바깥쪽 셰일 벽돌 계단
+Outer Shale Block Stair=바깥쪽 셰일 블록 계단
+Outer Cracked Shale Brick Stair=바깥쪽 금이 간 셰일 벽돌 계단
+Outer Cobbled Shale Stair=바깥쪽 셰일 조약돌 계단
+
+Outer Slate Stair=바깥쪽 점판암 계단
+Outer Slate Brick Stair=바깥쪽 점판암 벽돌 계단
+Outer Slate Block Stair=바깥쪽 점판암 블록 계단
+Outer Cracked Slate Brick Stair=바깥쪽 금이 간 점판암 벽돌 계단
+Outer Cobbled Slate Stair=바깥쪽 점판암 조약돌 계단
+Outer Slate Tile Stair=바깥쪽 점판암 타일 계단
+
+Outer Smokey Quartz Stair=바깥쪽 연수정 계단
+Outer Smokey Quartz Brick Stair=바깥쪽 연수정 벽돌 계단
+Outer Smokey Quartz Block Stair=바깥쪽 연수정 블록 계단
+Outer Cracked Smokey Quartz Brick Stair=바깥쪽 금이 간 연수정 벽돌 계단
+
+Outer Soapstone Stair=바깥쪽 동석 계단
+Outer Soapstone Brick Stair=바깥쪽 동석 벽돌 계단
+Outer Soapstone Block Stair=바깥쪽 동석 블록 계단
+Outer Cracked Soapstone Brick Stair=바깥쪽 금이 간 동석 벽돌 계단
+
+Outer Sodalite Stair=바깥쪽 방소다석 계단
+Outer Cobbled Sodalite Stair=바깥쪽 방소다석 조약돌 계단
+Outer Sodalite Brick Stair=바깥쪽 방소다석 벽돌 계단
+Outer Sodalite Block Stair=바깥쪽 방소다석 블록 계단
+Outer Cracked Sodalite Brick Stair=바깥쪽 금이 간 방소다석 벽돌 계단
+
+Outer Sugilite Stair=바깥쪽 수기라이트 계단
+Outer Sugilite Brick Stair=바깥쪽 수기라이트 벽돌 계단
+Outer Sugilite Block Stair=바깥쪽 수기라이트 블록 계단
+Outer Cracked Sugilite Brick Stair=바깥쪽 금이 간 수기라이트 벽돌 계단
+Outer Cobbled Sugilite Stair=바깥쪽 수기라이트 조약돌 계단
+
+Outer Green Tourmaline Stair=바깥쪽 초록색 전기석 계단
+Outer Green Tourmaline Brick Stair=바깥쪽 초록색 전기석 벽돌 계단
+Outer Green Tourmaline Block Stair=바깥쪽 초록색 전기석 블록 계단
+Outer Cracked Green Tourmaline Brick Stair=바깥쪽 금이 간 초록색 전기석 벽돌 계단
+
+Outer Paraiba Tourmaline Stair=바깥쪽 파라이바 전기석 계단
+Outer Paraiba Tourmaline Brick Stair=바깥쪽 파라이바 전기석 벽돌 계단
+Outer Paraiba Tourmaline Block Stair=바깥쪽 파라이바 전기석 블록 계단
+Outer Cracked Paraiba Tourmaline Brick Stair=바깥쪽 금이 간 파라이바 전기석 벽돌 계단
+
+Outer Pink Tourmaline Stair=바깥쪽 분홍색 전기석 계단
+Outer Pink Tourmaline Brick Stair=바깥쪽 분홍색 전기석 벽돌 계단
+Outer Pink Tourmaline Block Stair=바깥쪽 분홍색 전기석 블록 계단
+Outer Cracked Pink Tourmaline Brick Stair=바깥쪽 금이 간 분홍색 전기석 벽돌 계단
+
+Outer Travertine Stair=바깥쪽 석회화 계단
+Outer Cobbled Travertine Stair=바깥쪽 석회화 조약돌 계단
+Outer Travertine Brick Stair=바깥쪽 석회화 벽돌 계단
+Outer Travertine Block Stair=바깥쪽 석회화 블록 계단
+Outer Cracked Travertine Brick Stair=바깥쪽 금이 간 석회화 벽돌 계단
+
+Outer Yellow Travertine Stair=바깥쪽 노란색 석회화 계단
+Outer Cobbled Yellow Travertine Stair=바깥쪽 노란색 석회화 조약돌 계단
+Outer Yellow Travertine Brick Stair=바깥쪽 노란색 석회화 벽돌 계단
+Outer Yellow Travertine Block Stair=바깥쪽 노란색 석회화 블록 계단
+Outer Cracked Yellow Travertine Brick Stair=바깥쪽 금이 간 노란색 석회화 벽돌 계단
+
+Outer Beige Tuff Stair=바깥쪽 베이지색 응회암 계단
+Outer Cobbled Beige Tuff Stair=바깥쪽 베이지색 응회암 조약돌 계단
+Outer Beige Tuff Brick Stair=바깥쪽 베이지색 응회암 벽돌 계단
+Outer Beige Tuff Block Stair=바깥쪽 베이지색 응회암 블록 계단
+Outer Cracked Beige Tuff Brick Stair=바깥쪽 금이 간 베이지색 응회암 벽돌 계단
+
+Outer Grey Tuff Stair=바깥쪽 회색 응회암 계단
+Outer Cobbled Grey Tuff Stair=바깥쪽 회색 응회암 조약돌 계단
+Outer Grey Tuff Brick Stair=바깥쪽 회색 응회암 벽돌 계단
+Outer Grey Tuff Block Stair=바깥쪽 회색 응회암 블록 계단
+Outer Cracked Grey Tuff Brick Stair=바깥쪽 금이 간 회색 응회암 벽돌 계단
+
+Outer Red Tuff Stair=바깥쪽 빨간색 응회암 계단
+Outer Cobbled Red Tuff Stair=바깥쪽 빨간색 응회암 조약돌 계단
+Outer Red Tuff Brick Stair=바깥쪽 빨간색 응회암 벽돌 계단
+Outer Red Tuff Block Stair=바깥쪽 빨간색 응회암 블록 계단
+Outer Cracked Red Tuff Brick Stair=바깥쪽 금이 간 빨간색 응회암 벽돌 계단
+
+Outer Turquoise Stair=바깥쪽 터키석 계단
+Outer Turquoise Brick Stair=바깥쪽 터키석 벽돌 계단
+Outer Turquoise Block Stair=바깥쪽 터키석 블록 계단
+Outer Cracked Turquoise Brick Stair=바깥쪽 금이 간 터키석 벽돌 계단
+Outer Cobbled Turquoise Stair=바깥쪽 터키석 조약돌 계단
+
+Outer Vivianite Stair=바깥쪽 남철석 계단
+Outer Vivianite Brick Stair=바깥쪽 남철석 벽돌 계단
+Outer Vivianite Block Stair=바깥쪽 남철석 블록 계단
+Outer Cracked Vivianite Brick Stair=바깥쪽 금이 간 남철석 벽돌 계단
+
+### nodes_glowing.lua ###
+
+Glowing Apatite=빛나는 인회석
+Glowing Apatite Block=빛나는 인회석 블록
+Cobbled Glowing Apatite=빛나는 인회석 조약돌
+Glowing Apatite Brick=빛나는 인회석 벽돌
+Cracked Glowing Apatite Brick=금이 간 빛나는 인회석 벽돌
+
+Glowing Calcite=빛나는 방해석
+Glowing Calcite Block=빛나는 방해석 블록
+Cobbled Glowing Calcite=빛나는 방해석 조약돌
+Glowing Calcite Brick=빛나는 방해석 벽돌
+Cracked Glowing Calcite Brick=금이 간 빛나는 방해석 벽돌
+
+Glowing Esperite=빛나는 에스페라이트
+Glowing Esperite Block=빛나는 에스페라이트 블록
+Cobbled Glowing Esperite=빛나는 에스페라이트 조약돌
+Glowing Esperite Brick=빛나는 에스페라이트 벽돌
+Cracked Glowing Esperite Brick=금이 간 빛나는 에스페라이트 벽돌
+
+Glowing Fluorite=빛나는 형석
+Glowing Fluorite Block=빛나는 형석 블록
+Cobbled Glowing Fluorite=빛나는 형석 조약돌
+Glowing Fluorite Brick=빛나는 형석 벽돌
+Cracked Glowing Fluorite Brick=금이 간 빛나는 형석 벽돌
+
+Glowing Selenite=빛나는 투석고
+Glowing Selenite Block=빛나는 투석고 블록
+Cobbled Glowing Selenite=빛나는 투석고 조약돌
+Glowing Selenite Brick=빛나는 투석고 벽돌
+Cracked Glowing Selenite Brick=금이 간 빛나는 투석고 벽돌
+
+Glowing Sodalite=빛나는 방소다석
+Glowing Sodalite Block=빛나는 방소다석 블록
+Cobbled Glowing Sodalite=빛나는 방소다석 조약돌
+Glowing Sodalite Brick=빛나는 방소다석 벽돌
+Cracked Glowing Sodalite Brick=금이 간 빛나는 방소다석 벽돌
+
+Glowing Willemite=빛나는 규산아연석
+Glowing Willemite Block=빛나는 규산아연석 블록
+Cobbled Glowing Willemite=빛나는 규산아연석 조약돌
+Glowing Willemite Brick=빛나는 규산아연석 벽돌
+Cracked Glowing Willemite Brick=금이 간 빛나는 규산아연석 벽돌
+
+### nodes_crystal.lua ###
+
+Budding Aegirine=싹트는 에지린
+Aegirine Crystal=에지린 결정
+
+Budding Amazonite=싹트는 천하석
+Amazonite Crystal=천하석 결정
+
+Budding Amber=싹트는 호박
+Amber Crystal=호박 결정
+
+Budding Amethyst=싹트는 자수정
+Amethyst Crystal=자수정 결정
+
+Budding Celestine=싹트는 천청석
+Celestine Crystal=천청석 결정
+
+Budding Chalcanthite=싹트는 담반
+Chalcanthite Crystal=담반 결정
+
+Budding Citrine=싹트는 황수정
+Citrine Crystal=황수정 결정
+
+Budding Crocoite=싹트는 크로코아이트
+Crocoite Crystal=크로코아이트 결정
+
+Budding Eudialite=싹트는 유디알라이트
+Eudialite Crystal=유디알라이트 결정
+
+Budding Heliodor=싹트는 헬리오도르
+Heliodor Crystal=헬리오도르 결정
+
+Budding Kyanite=싹트는 남정석
+Kyanite Crystal=남정석 결정
+
+Budding Moonstone=싹트는 월장석
+Moonstone Crystal=월장석 결정
+
+Budding Morion Quartz=싹트는 흑수정
+Morion Quartz Crystal=흑수정 결정
+
+Budding Prasiolite=싹트는 프라지올라이트
+Prasiolite Crystal=프라지올라이트 결정
+
+Budding Quartz=싹트는 석영
+Quartz Crystal=석영 결정
+
+Budding Rose Quartz=싹트는 장미석영
+Rose Quartz Crystal=장미석영 결정
+
+Budding Smokey Quartz=싹트는 연수정
+Smokey Quartz Crystal=연수정 결정
+
+Budding Green Tourmaline=싹트는 초록색 전기석
+Green Tourmaline Crystal=초록색 전기석 결정
+
+Budding Paraiba Tourmaline=싹트는 파라이바 전기석
+Paraiba Tourmaline Crystal=파라이바 전기석 결정
+
+Budding Pink Tourmaline=싹트는 분홍색 전기석
+Pink Tourmaline Crystal=분홍색 전기석 결정
+
+Budding Vivianite=싹트는 남철석
+Vivianite Crystal=남철석 결정
+
+# Added in 1.5.0: Pyroxene and Hematite
+Budding Pyroxene=싹트는 휘석
+Cracked Hematite Brick=금이 간 적철석 벽돌
+Cracked Hematite Brick Slab=금이 간 적철석 벽돌 반블록
+Cracked Hematite Brick Stair=금이 간 적철석 벽돌 계단
+Cracked Hematite Brick Wall=금이 간 적철석 벽돌 담장
+Cracked Pyroxene Brick=금이 간 휘석 벽돌
+Hematite=적철석
+Hematite Block=적철석 블록
+Hematite Block Slab=적철석 블록 반블록
+Hematite Block Stair=적철석 블록 계단
+Hematite Block Wall=적철석 블록 담장
+Hematite Brick=적철석 벽돌
+Hematite Brick Slab=적철석 벽돌 반블록
+Hematite Brick Stair=적철석 벽돌 계단
+Hematite Brick Wall=적철석 벽돌 담장
+Hematite Slab=적철석 반블록
+Hematite Stair=적철석 계단
+Hematite Wall=적철석 담장
+Inner Cracked Hematite Brick Stair=안쪽 금이 간 적철석 벽돌 계단
+Inner Hematite Block Stair=안쪽 적철석 블록 계단
+Inner Hematite Brick Stair=안쪽 적철석 벽돌 계단
+Inner Hematite Stair=안쪽 적철석 계단
+Inner Pyroxene Stair=안쪽 휘석 계단
+Outer Cracked Hematite Brick Stair=바깥쪽 금이 간 적철석 벽돌 계단
+Outer Hematite Block Stair=바깥쪽 적철석 블록 계단
+Outer Hematite Brick Stair=바깥쪽 적철석 벽돌 계단
+Outer Hematite Stair=바깥쪽 적철석 계단
+Outer Pyroxene Stair=바깥쪽 휘석 계단
+Pyroxene=휘석
+Pyroxene Block=휘석 블록
+Pyroxene Brick=휘석 벽돌
+Pyroxene Brick Wall=휘석 벽돌 담장
+Pyroxene Crystal=휘석 결정
+Pyroxene Slab=휘석 반블록
+Pyroxene Stair=휘석 계단
+Pyroxene Wall=휘석 담장
+
+# Added in 1.6.0: Flowstones
+Calcite Stalactite=방해석 종유석
+Calcite Stalagmite=방해석 석순
+Grey Calcite Stalactite=회색 방해석 종유석
+Grey Calcite Stalagmite=회색 방해석 석순
+Orange Calcite Stalactite=주황색 방해석 종유석
+Orange Calcite Stalagmite=주황색 방해석 석순
+Geyserite Stalactite=간헐천화 종유석
+Geyserite Stalagmite=간헐천화 석순
+Blue Limestone Stalactite=파란색 석회암 종유석
+Blue Limestone Stalagmite=파란색 석회암 석순
+White Limestone Stalactite=흰색 석회암 종유석
+White Limestone Stalagmite=흰색 석회암 석순
+Travertine Stalactite=석회화 종유석
+Travertine Stalagmite=석회화 석순
+Yellow Travertine Stalactite=노란색 석회화 종유석
+Yellow Travertine Stalagmite=노란색 석회화 석순
+
+# Added in 1.6.0: the missing stairs, slabs and walls
+Aegirine Block Slab=에지린 블록 반블록
+Aegirine Block Stair=에지린 블록 계단
+Aegirine Block Wall=에지린 블록 담장
+Aegirine Brick Slab=에지린 벽돌 반블록
+Aegirine Brick Stair=에지린 벽돌 계단
+Cracked Aegirine Brick Slab=금이 간 에지린 벽돌 반블록
+Cracked Aegirine Brick Stair=금이 간 에지린 벽돌 계단
+Cracked Aegirine Brick Wall=금이 간 에지린 벽돌 담장
+Cracked Pyroxene Brick Slab=금이 간 휘석 벽돌 반블록
+Cracked Pyroxene Brick Stair=금이 간 휘석 벽돌 계단
+Cracked Pyroxene Brick Wall=금이 간 휘석 벽돌 담장
+Inner Aegirine Block Stair=안쪽 에지린 블록 계단
+Inner Aegirine Brick Stair=안쪽 에지린 벽돌 계단
+Inner Cracked Aegirine Brick Stair=안쪽 금이 간 에지린 벽돌 계단
+Inner Cracked Pyroxene Brick Stair=안쪽 금이 간 휘석 벽돌 계단
+Inner Pyroxene Block Stair=안쪽 휘석 블록 계단
+Inner Pyroxene Brick Stair=안쪽 휘석 벽돌 계단
+Outer Aegirine Block Stair=바깥쪽 에지린 블록 계단
+Outer Aegirine Brick Stair=바깥쪽 에지린 벽돌 계단
+Outer Cracked Aegirine Brick Stair=바깥쪽 금이 간 에지린 벽돌 계단
+Outer Cracked Pyroxene Brick Stair=바깥쪽 금이 간 휘석 벽돌 계단
+Outer Pyroxene Block Stair=바깥쪽 휘석 블록 계단
+Outer Pyroxene Brick Stair=바깥쪽 휘석 벽돌 계단
+Pyroxene Block Slab=휘석 블록 반블록
+Pyroxene Block Stair=휘석 블록 계단
+Pyroxene Block Wall=휘석 블록 담장
+Pyroxene Brick Slab=휘석 벽돌 반블록
+Pyroxene Brick Stair=휘석 벽돌 계단

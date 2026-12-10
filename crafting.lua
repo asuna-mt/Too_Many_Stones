@@ -1,3 +1,8 @@
+-- Dye item names for the running game (Minetest Game, Mineclonia, VoxeLibre...)
+local function dye(colour)
+	return too_many_stones.material("dye_" .. colour)
+end
+
 -- mods/too_many_stones/crafting.lua
 
 --[[
@@ -99,6 +104,34 @@ minetest.register_craft({
 		{"too_many_stones:amber", "too_many_stones:amber", "too_many_stones:amber"},
 		{"too_many_stones:amber", "too_many_stones:amber", "too_many_stones:amber"},
 		{"too_many_stones:amber", "too_many_stones:amber", "too_many_stones:amber"},
+	}
+})
+-- Aegirine
+
+minetest.register_craft({
+	output = "too_many_stones:aegirine",
+	recipe = {
+		{"too_many_stones:aegirine_crystal", "too_many_stones:aegirine_crystal", "too_many_stones:aegirine_crystal"},
+		{"too_many_stones:aegirine_crystal", "too_many_stones:aegirine_crystal", "too_many_stones:aegirine_crystal"},
+		{"too_many_stones:aegirine_crystal", "too_many_stones:aegirine_crystal", "too_many_stones:aegirine_crystal"},
+	}
+})
+
+
+minetest.register_craft({
+	output = "too_many_stones:aegirine_brick 4",
+	recipe = {
+		{"too_many_stones:aegirine", "too_many_stones:aegirine"},
+		{"too_many_stones:aegirine", "too_many_stones:aegirine"},
+	}
+})
+
+minetest.register_craft({
+	output = "too_many_stones:aegirine_block 9",
+	recipe = {
+		{"too_many_stones:aegirine", "too_many_stones:aegirine", "too_many_stones:aegirine"},
+		{"too_many_stones:aegirine", "too_many_stones:aegirine", "too_many_stones:aegirine"},
+		{"too_many_stones:aegirine", "too_many_stones:aegirine", "too_many_stones:aegirine"},
 	}
 })
 -- Amethyst
@@ -505,6 +538,40 @@ minetest.register_craft({
 		{"too_many_stones:galena", "too_many_stones:galena", "too_many_stones:galena"},
 	}
 })
+-- Geyserite
+minetest.register_craft({
+	output = "too_many_stones:geyserite_brick 4",
+	recipe = {
+		{"too_many_stones:geyserite", "too_many_stones:geyserite"},
+		{"too_many_stones:geyserite", "too_many_stones:geyserite"},
+	}
+})
+
+minetest.register_craft({
+	output = "too_many_stones:geyserite_block 9",
+	recipe = {
+		{"too_many_stones:geyserite", "too_many_stones:geyserite", "too_many_stones:geyserite"},
+		{"too_many_stones:geyserite", "too_many_stones:geyserite", "too_many_stones:geyserite"},
+		{"too_many_stones:geyserite", "too_many_stones:geyserite", "too_many_stones:geyserite"},
+	}
+})
+-- Gneiss
+minetest.register_craft({
+	output = "too_many_stones:gneiss_brick 4",
+	recipe = {
+		{"too_many_stones:gneiss", "too_many_stones:gneiss"},
+		{"too_many_stones:gneiss", "too_many_stones:gneiss"},
+	}
+})
+
+minetest.register_craft({
+	output = "too_many_stones:gneiss_block 9",
+	recipe = {
+		{"too_many_stones:gneiss", "too_many_stones:gneiss", "too_many_stones:gneiss"},
+		{"too_many_stones:gneiss", "too_many_stones:gneiss", "too_many_stones:gneiss"},
+		{"too_many_stones:gneiss", "too_many_stones:gneiss", "too_many_stones:gneiss"},
+	}
+})
 -- Black Granite
 minetest.register_craft({
 	output = "too_many_stones:granite_black_brick 4",
@@ -665,6 +732,23 @@ minetest.register_craft({
 		{"too_many_stones:heliodor", "too_many_stones:heliodor", "too_many_stones:heliodor"},
 		{"too_many_stones:heliodor", "too_many_stones:heliodor", "too_many_stones:heliodor"},
 		{"too_many_stones:heliodor", "too_many_stones:heliodor", "too_many_stones:heliodor"},
+	}
+})
+-- Hematite
+minetest.register_craft({
+	output = "too_many_stones:hematite_brick 4",
+	recipe = {
+		{"too_many_stones:hematite", "too_many_stones:hematite"},
+		{"too_many_stones:hematite", "too_many_stones:hematite"},
+	}
+})
+
+minetest.register_craft({
+	output = "too_many_stones:hematite_block 9",
+	recipe = {
+		{"too_many_stones:hematite", "too_many_stones:hematite", "too_many_stones:hematite"},
+		{"too_many_stones:hematite", "too_many_stones:hematite", "too_many_stones:hematite"},
+		{"too_many_stones:hematite", "too_many_stones:hematite", "too_many_stones:hematite"},
 	}
 })
 -- Howlite
@@ -974,6 +1058,34 @@ minetest.register_craft({
 		{"too_many_stones:pyrite", "too_many_stones:pyrite", "too_many_stones:pyrite"},
 		{"too_many_stones:pyrite", "too_many_stones:pyrite", "too_many_stones:pyrite"},
 		{"too_many_stones:pyrite", "too_many_stones:pyrite", "too_many_stones:pyrite"},
+	}
+})
+-- Pyroxene
+
+minetest.register_craft({
+	output = "too_many_stones:pyroxene",
+	recipe = {
+		{"too_many_stones:pyroxene_crystal", "too_many_stones:pyroxene_crystal", "too_many_stones:pyroxene_crystal"},
+		{"too_many_stones:pyroxene_crystal", "too_many_stones:pyroxene_crystal", "too_many_stones:pyroxene_crystal"},
+		{"too_many_stones:pyroxene_crystal", "too_many_stones:pyroxene_crystal", "too_many_stones:pyroxene_crystal"},
+	}
+})
+
+
+minetest.register_craft({
+	output = "too_many_stones:pyroxene_brick 4",
+	recipe = {
+		{"too_many_stones:pyroxene", "too_many_stones:pyroxene"},
+		{"too_many_stones:pyroxene", "too_many_stones:pyroxene"},
+	}
+})
+
+minetest.register_craft({
+	output = "too_many_stones:pyroxene_block 9",
+	recipe = {
+		{"too_many_stones:pyroxene", "too_many_stones:pyroxene", "too_many_stones:pyroxene"},
+		{"too_many_stones:pyroxene", "too_many_stones:pyroxene", "too_many_stones:pyroxene"},
+		{"too_many_stones:pyroxene", "too_many_stones:pyroxene", "too_many_stones:pyroxene"},
 	}
 })
 -- Quartz
@@ -1455,6 +1567,18 @@ minetest.register_craft({
 	type = "cooking",
 	output = "too_many_stones:amazonite_budding",
 	recipe = "too_many_stones:amazonite",
+})
+
+minetest.register_craft({
+	type = "cooking",
+	output = "too_many_stones:aegirine_budding",
+	recipe = "too_many_stones:aegirine",
+})
+
+minetest.register_craft({
+	type = "cooking",
+	output = "too_many_stones:pyroxene_budding",
+	recipe = "too_many_stones:pyroxene",
 })
 
 minetest.register_craft({
@@ -2221,108 +2345,109 @@ minetest.register_craft({
 	}
 })
 
-if minetest.get_modpath("dye") ~= nil then
+-- Dyes come from whichever game is running, through xcompat
+if dye("white") ~= nil then
 
 minetest.register_craft({
-	output = "dye:black 9",
+	output = dye("black") .. " 9",
 	recipe = {
 		{"group:black_stone"},
 	}
 })
 
 minetest.register_craft({
-	output = "dye:blue 9",
+	output = dye("blue") .. " 9",
 	recipe = {
 		{"group:blue_stone"},
 	}
 })
 
 minetest.register_craft({
-	output = "dye:brown 9",
+	output = dye("brown") .. " 9",
 	recipe = {
 		{"group:brown_stone"},
 	}
 })
 
 minetest.register_craft({
-	output = "dye:cyan 9",
+	output = dye("cyan") .. " 9",
 	recipe = {
 		{"group:cyan_stone"},
 	}
 })
 
 minetest.register_craft({
-	output = "dye:dark_green 9",
+	output = dye("dark_green") .. " 9",
 	recipe = {
 		{"group:dark_green_stone"},
 	}
 })
 
 minetest.register_craft({
-	output = "dye:dark_grey 9",
+	output = dye("dark_grey") .. " 9",
 	recipe = {
 		{"group:dark_grey_stone"},
 	}
 })
 
 minetest.register_craft({
-	output = "dye:green 9",
+	output = dye("green") .. " 9",
 	recipe = {
 		{"group:green_stone"},
 	}
 })
 
 minetest.register_craft({
-	output = "dye:grey 9",
+	output = dye("grey") .. " 9",
 	recipe = {
 		{"group:grey_stone"},
 	}
 })
 
 minetest.register_craft({
-	output = "dye:magenta 9",
+	output = dye("magenta") .. " 9",
 	recipe = {
 		{"group:magenta_stone"},
 	}
 })
 
 minetest.register_craft({
-	output = "dye:orange 9",
+	output = dye("orange") .. " 9",
 	recipe = {
 		{"group:orange_stone"},
 	}
 })
 
 minetest.register_craft({
-	output = "dye:pink 9",
+	output = dye("pink") .. " 9",
 	recipe = {
 		{"group:pink_stone"},
 	}
 })
 
 minetest.register_craft({
-	output = "dye:red 9",
+	output = dye("red") .. " 9",
 	recipe = {
 		{"group:red_stone"},
 	}
 })
 
 minetest.register_craft({
-	output = "dye:violet 9",
+	output = dye("violet") .. " 9",
 	recipe = {
 		{"group:violet_stone"},
 	}
 })
 
 minetest.register_craft({
-	output = "dye:white 9",
+	output = dye("white") .. " 9",
 	recipe = {
 		{"group:white_stone"},
 	}
 })
 
 minetest.register_craft({
-	output = "dye:yellow 9",
+	output = dye("yellow") .. " 9",
 	recipe = {
 		{"group:yellow_stone"},
 	}
@@ -2334,7 +2459,7 @@ minetest.register_craft({
 	output = "too_many_stones:agate_blue 8",
 	recipe = {
 		{"group:agate", "group:agate", "group:agate"},
-		{"group:agate", "dye:blue", "group:agate"},
+		{"group:agate", dye("blue"), "group:agate"},
 		{"group:agate", "group:agate", "group:agate"},
 	}
 })
@@ -2343,7 +2468,7 @@ minetest.register_craft({
 	output = "too_many_stones:agate_gray 8",
 	recipe = {
 		{"group:agate", "group:agate", "group:agate"},
-		{"group:agate", "dye:grey", "group:agate"},
+		{"group:agate", dye("grey"), "group:agate"},
 		{"group:agate", "group:agate", "group:agate"},
 	}
 })
@@ -2352,7 +2477,7 @@ minetest.register_craft({
 	output = "too_many_stones:agate_green 8",
 	recipe = {
 		{"group:agate", "group:agate", "group:agate"},
-		{"group:agate", "dye:green", "group:agate"},
+		{"group:agate", dye("green"), "group:agate"},
 		{"group:agate", "group:agate", "group:agate"},
 	}
 })
@@ -2361,7 +2486,7 @@ minetest.register_craft({
 	output = "too_many_stones:agate_moss 8",
 	recipe = {
 		{"group:agate", "group:agate", "group:agate"},
-		{"group:agate", "dye:dark_green", "group:agate"},
+		{"group:agate", dye("dark_green"), "group:agate"},
 		{"group:agate", "group:agate", "group:agate"},
 	}
 })
@@ -2370,7 +2495,7 @@ minetest.register_craft({
 	output = "too_many_stones:agate_orange 8",
 	recipe = {
 		{"group:agate", "group:agate", "group:agate"},
-		{"group:agate", "dye:orange", "group:agate"},
+		{"group:agate", dye("orange"), "group:agate"},
 		{"group:agate", "group:agate", "group:agate"},
 	}
 })
@@ -2379,7 +2504,7 @@ minetest.register_craft({
 	output = "too_many_stones:agate_purple 8",
 	recipe = {
 		{"group:agate", "group:agate", "group:agate"},
-		{"group:agate", "dye:violet", "group:agate"},
+		{"group:agate", dye("violet"), "group:agate"},
 		{"group:agate", "group:agate", "group:agate"},
 	}
 })
@@ -2388,7 +2513,7 @@ minetest.register_craft({
 	output = "too_many_stones:agate_red 8",
 	recipe = {
 		{"group:agate", "group:agate", "group:agate"},
-		{"group:agate", "dye:red", "group:agate"},
+		{"group:agate", dye("red"), "group:agate"},
 		{"group:agate", "group:agate", "group:agate"},
 	}
 })
@@ -2399,7 +2524,7 @@ minetest.register_craft({
 	output = "too_many_stones:amethyst 8",
 	recipe = {
 		{"group:quartz", "group:quartz", "group:quartz"},
-		{"group:quartz", "dye:violet", "group:quartz"},
+		{"group:quartz", dye("violet"), "group:quartz"},
 		{"group:quartz", "group:quartz", "group:quartz"},
 	}
 })
@@ -2408,7 +2533,7 @@ minetest.register_craft({
 	output = "too_many_stones:citrine 8",
 	recipe = {
 		{"group:quartz", "group:quartz", "group:quartz"},
-		{"group:quartz", "dye:yellow", "group:quartz"},
+		{"group:quartz", dye("yellow"), "group:quartz"},
 		{"group:quartz", "group:quartz", "group:quartz"},
 	}
 })
@@ -2417,7 +2542,7 @@ minetest.register_craft({
 	output = "too_many_stones:morion_quartz 8",
 	recipe = {
 		{"group:quartz", "group:quartz", "group:quartz"},
-		{"group:quartz", "dye:black", "group:quartz"},
+		{"group:quartz", dye("black"), "group:quartz"},
 		{"group:quartz", "group:quartz", "group:quartz"},
 	}
 })
@@ -2426,7 +2551,7 @@ minetest.register_craft({
 	output = "too_many_stones:prasiolite 8",
 	recipe = {
 		{"group:quartz", "group:quartz", "group:quartz"},
-		{"group:quartz", "dye:dark_green", "group:quartz"},
+		{"group:quartz", dye("dark_green"), "group:quartz"},
 		{"group:quartz", "group:quartz", "group:quartz"},
 	}
 })
@@ -2435,7 +2560,7 @@ minetest.register_craft({
 	output = "too_many_stones:quartz 8",
 	recipe = {
 		{"group:quartz", "group:quartz", "group:quartz"},
-		{"group:quartz", "dye:white", "group:quartz"},
+		{"group:quartz", dye("white"), "group:quartz"},
 		{"group:quartz", "group:quartz", "group:quartz"},
 	}
 })
@@ -2444,7 +2569,7 @@ minetest.register_craft({
 	output = "too_many_stones:rose_quartz 8",
 	recipe = {
 		{"group:quartz", "group:quartz", "group:quartz"},
-		{"group:quartz", "dye:pink", "group:quartz"},
+		{"group:quartz", dye("pink"), "group:quartz"},
 		{"group:quartz", "group:quartz", "group:quartz"},
 	}
 })
@@ -2453,7 +2578,7 @@ minetest.register_craft({
 	output = "too_many_stones:smokey_quartz 8",
 	recipe = {
 		{"group:quartz", "group:quartz", "group:quartz"},
-		{"group:quartz", "dye:brown", "group:quartz"},
+		{"group:quartz", dye("brown"), "group:quartz"},
 		{"group:quartz", "group:quartz", "group:quartz"},
 	}
 })
@@ -2464,7 +2589,7 @@ minetest.register_craft({
 	output = "too_many_stones:black_opal 8",
 	recipe = {
 		{"group:opal", "group:opal", "group:opal"},
-		{"group:opal", "dye:green", "group:opal"},
+		{"group:opal", dye("green"), "group:opal"},
 		{"group:opal", "group:opal", "group:opal"},
 	}
 })
@@ -2473,7 +2598,7 @@ minetest.register_craft({
 	output = "too_many_stones:fire_opal 8",
 	recipe = {
 		{"group:opal", "group:opal", "group:opal"},
-		{"group:opal", "dye:orange", "group:opal"},
+		{"group:opal", dye("orange"), "group:opal"},
 		{"group:opal", "group:opal", "group:opal"},
 	}
 })
@@ -2482,7 +2607,7 @@ minetest.register_craft({
 	output = "too_many_stones:opal 8",
 	recipe = {
 		{"group:opal", "group:opal", "group:opal"},
-		{"group:opal", "dye:cyan", "group:opal"},
+		{"group:opal", dye("cyan"), "group:opal"},
 		{"group:opal", "group:opal", "group:opal"},
 	}
 })
@@ -2493,7 +2618,7 @@ minetest.register_craft({
 	output = "too_many_stones:granite_black 8",
 	recipe = {
 		{"group:granite", "group:granite", "group:granite"},
-		{"group:granite", "dye:black", "group:granite"},
+		{"group:granite", dye("black"), "group:granite"},
 		{"group:granite", "group:granite", "group:granite"},
 	}
 })
@@ -2502,7 +2627,7 @@ minetest.register_craft({
 	output = "too_many_stones:granite_blue 8",
 	recipe = {
 		{"group:granite", "group:granite", "group:granite"},
-		{"group:granite", "dye:blue", "group:granite"},
+		{"group:granite", dye("blue"), "group:granite"},
 		{"group:granite", "group:granite", "group:granite"},
 	}
 })
@@ -2511,7 +2636,7 @@ minetest.register_craft({
 	output = "too_many_stones:granite_gray 8",
 	recipe = {
 		{"group:granite", "group:granite", "group:granite"},
-		{"group:granite", "dye:grey", "group:granite"},
+		{"group:granite", dye("grey"), "group:granite"},
 		{"group:granite", "group:granite", "group:granite"},
 	}
 })
@@ -2520,7 +2645,7 @@ minetest.register_craft({
 	output = "too_many_stones:granite_green 8",
 	recipe = {
 		{"group:granite", "group:granite", "group:granite"},
-		{"group:granite", "dye:dark_green", "group:granite"},
+		{"group:granite", dye("dark_green"), "group:granite"},
 		{"group:granite", "group:granite", "group:granite"},
 	}
 })
@@ -2529,7 +2654,7 @@ minetest.register_craft({
 	output = "too_many_stones:granite_pink 8",
 	recipe = {
 		{"group:granite", "group:granite", "group:granite"},
-		{"group:granite", "dye:pink", "group:granite"},
+		{"group:granite", dye("pink"), "group:granite"},
 		{"group:granite", "group:granite", "group:granite"},
 	}
 })
@@ -2538,7 +2663,7 @@ minetest.register_craft({
 	output = "too_many_stones:granite_red 8",
 	recipe = {
 		{"group:granite", "group:granite", "group:granite"},
-		{"group:granite", "dye:red", "group:granite"},
+		{"group:granite", dye("red"), "group:granite"},
 		{"group:granite", "group:granite", "group:granite"},
 	}
 })
@@ -2547,7 +2672,7 @@ minetest.register_craft({
 	output = "too_many_stones:granite_white 8",
 	recipe = {
 		{"group:granite", "group:granite", "group:granite"},
-		{"group:granite", "dye:white", "group:granite"},
+		{"group:granite", dye("white"), "group:granite"},
 		{"group:granite", "group:granite", "group:granite"},
 	}
 })
@@ -2556,7 +2681,7 @@ minetest.register_craft({
 	output = "too_many_stones:granite_yellow 8",
 	recipe = {
 		{"group:granite", "group:granite", "group:granite"},
-		{"group:granite", "dye:yellow", "group:granite"},
+		{"group:granite", dye("yellow"), "group:granite"},
 		{"group:granite", "group:granite", "group:granite"},
 	}
 })
@@ -2567,7 +2692,7 @@ minetest.register_craft({
 	output = "too_many_stones:glow_apatite 8",
 	recipe = {
 		{"group:glow_stone", "group:glow_stone", "group:glow_stone"},
-		{"group:glow_stone", "dye:violet", "group:glow_stone"},
+		{"group:glow_stone", dye("violet"), "group:glow_stone"},
 		{"group:glow_stone", "group:glow_stone", "group:glow_stone"},
 	}
 })
@@ -2576,7 +2701,7 @@ minetest.register_craft({
 	output = "too_many_stones:glow_calcite 8",
 	recipe = {
 		{"group:glow_stone", "group:glow_stone", "group:glow_stone"},
-		{"group:glow_stone", "dye:red", "group:glow_stone"},
+		{"group:glow_stone", dye("red"), "group:glow_stone"},
 		{"group:glow_stone", "group:glow_stone", "group:glow_stone"},
 	}
 })
@@ -2585,7 +2710,7 @@ minetest.register_craft({
 	output = "too_many_stones:glow_esperite 8",
 	recipe = {
 		{"group:glow_stone", "group:glow_stone", "group:glow_stone"},
-		{"group:glow_stone", "dye:yellow", "group:glow_stone"},
+		{"group:glow_stone", dye("yellow"), "group:glow_stone"},
 		{"group:glow_stone", "group:glow_stone", "group:glow_stone"},
 	}
 })
@@ -2594,7 +2719,7 @@ minetest.register_craft({
 	output = "too_many_stones:glow_fluorite 8",
 	recipe = {
 		{"group:glow_stone", "group:glow_stone", "group:glow_stone"},
-		{"group:glow_stone", "dye:blue", "group:glow_stone"},
+		{"group:glow_stone", dye("blue"), "group:glow_stone"},
 		{"group:glow_stone", "group:glow_stone", "group:glow_stone"},
 	}
 })
@@ -2603,7 +2728,7 @@ minetest.register_craft({
 	output = "too_many_stones:glow_selenite 8",
 	recipe = {
 		{"group:glow_stone", "group:glow_stone", "group:glow_stone"},
-		{"group:glow_stone", "dye:cyan", "group:glow_stone"},
+		{"group:glow_stone", dye("cyan"), "group:glow_stone"},
 		{"group:glow_stone", "group:glow_stone", "group:glow_stone"},
 	}
 })
@@ -2612,7 +2737,7 @@ minetest.register_craft({
 	output = "too_many_stones:glow_sodalite 8",
 	recipe = {
 		{"group:glow_stone", "group:glow_stone", "group:glow_stone"},
-		{"group:glow_stone", "dye:orange", "group:glow_stone"},
+		{"group:glow_stone", dye("orange"), "group:glow_stone"},
 		{"group:glow_stone", "group:glow_stone", "group:glow_stone"},
 	}
 })
@@ -2621,7 +2746,7 @@ minetest.register_craft({
 	output = "too_many_stones:glow_willemite 8",
 	recipe = {
 		{"group:glow_stone", "group:glow_stone", "group:glow_stone"},
-		{"group:glow_stone", "dye:green", "group:glow_stone"},
+		{"group:glow_stone", dye("green"), "group:glow_stone"},
 		{"group:glow_stone", "group:glow_stone", "group:glow_stone"},
 	}
 })
@@ -2632,7 +2757,7 @@ minetest.register_craft({
 	output = "too_many_stones:turquoise 8",
 	recipe = {
 		{"too_many_stones:howlite", "too_many_stones:howlite", "too_many_stones:howlite"},
-		{"too_many_stones:howlite", "dye:cyan", "too_many_stones:howlite"},
+		{"too_many_stones:howlite", dye("cyan"), "too_many_stones:howlite"},
 		{"too_many_stones:howlite", "too_many_stones:howlite", "too_many_stones:howlite"},
 	}
 })
@@ -2641,7 +2766,7 @@ minetest.register_craft({
 	output = "too_many_stones:sugilite 8",
 	recipe = {
 		{"too_many_stones:serpentine", "too_many_stones:serpentine", "too_many_stones:serpentine"},
-		{"too_many_stones:serpentine", "dye:violet", "too_many_stones:serpentine"},
+		{"too_many_stones:serpentine", dye("violet"), "too_many_stones:serpentine"},
 		{"too_many_stones:serpentine", "too_many_stones:serpentine", "too_many_stones:serpentine"},
 	}
 })
@@ -2650,26 +2775,28 @@ minetest.register_craft({
 	output = "too_many_stones:travertine_yellow 8",
 	recipe = {
 		{"too_many_stones:travertine", "too_many_stones:travertine", "too_many_stones:travertine"},
-		{"too_many_stones:travertine", "dye:yellow", "too_many_stones:travertine"},
+		{"too_many_stones:travertine", dye("yellow"), "too_many_stones:travertine"},
 		{"too_many_stones:travertine", "too_many_stones:travertine", "too_many_stones:travertine"},
 	}
 })
 
 end
 
-if minetest.get_modpath("default") ~= nil then
-
+if minetest.registered_items["default:glass"] then
 minetest.register_craft({
 	type = "cooking",
 	output = "default:glass",
 	recipe = "too_many_stones:batch",
 })
+end
+
+if minetest.registered_items["default:mese_crystal_fragment"] then
 
 minetest.register_craft({
 	output = "too_many_stones:glow_calcite 8",
 	recipe = {
 		{"group:calcite", "group:calcite", "group:calcite"},
-		{"group:calcite", "default:mese_shard", "group:calcite"},
+		{"group:calcite", "default:mese_crystal_fragment", "group:calcite"},
 		{"group:calcite", "group:calcite", "group:calcite"},
 	}
 })
@@ -2678,7 +2805,7 @@ minetest.register_craft({
 	output = "too_many_stones:glow_fluorite 8",
 	recipe = {
 		{"too_many_stones:fluorite", "too_many_stones:fluorite", "too_many_stones:fluorite"},
-		{"too_many_stones:fluorite", "default:mese_shard", "too_many_stones:fluorite"},
+		{"too_many_stones:fluorite", "default:mese_crystal_fragment", "too_many_stones:fluorite"},
 		{"too_many_stones:fluorite", "too_many_stones:fluorite", "too_many_stones:fluorite"},
 	}
 })
@@ -2687,9 +2814,114 @@ minetest.register_craft({
 	output = "too_many_stones:glow_sodalite 8",
 	recipe = {
 		{"too_many_stones:sodalite", "too_many_stones:sodalite", "too_many_stones:sodalite"},
-		{"too_many_stones:sodalite", "default:mese_shard", "too_many_stones:sodalite"},
+		{"too_many_stones:sodalite", "default:mese_crystal_fragment", "too_many_stones:sodalite"},
 		{"too_many_stones:sodalite", "too_many_stones:sodalite", "too_many_stones:sodalite"},
 	}
 })
 
 end
+
+------------------------------------------------------------------------
+-- MINECLONIA-SPECIFIC CRAFTING RECIPES
+-- "Polish" opaque MCL crystals with glass to get transparent TMS versions
+------------------------------------------------------------------------
+
+if minetest.get_modpath("mcl_amethyst") ~= nil then
+	minetest.register_craft({
+		type = "shapeless",
+		output = "too_many_stones:amethyst",
+		recipe = {"mcl_amethyst:amethyst_block", "group:material_glass"}
+	})
+end
+
+-- Mineclonia and VoxeLibre generate their own diorite, andesite, granite and
+-- tuff, so the TMS versions are made from those, one for one
+for mcl, tms in pairs({
+	["mcl_core:diorite"] = "too_many_stones:diorite",
+	["mcl_core:andesite"] = "too_many_stones:andesite",
+	["mcl_core:granite"] = "too_many_stones:granite_pink",
+	["mcl_deepslate:tuff"] = "too_many_stones:tuff_grey",
+}) do
+	if minetest.get_modpath(mcl:match("^([^:]+)")) then
+		minetest.register_craft({
+			type = "shapeless",
+			output = tms,
+			recipe = {mcl},
+		})
+	end
+end
+
+if minetest.get_modpath("mcl_amethyst") ~= nil then
+	minetest.register_craft({
+		type = "shapeless",
+		output = "too_many_stones:calcite",
+		recipe = {"mcl_amethyst:calcite", "group:material_glass"}
+	})
+end
+
+-- Recipes that were missing before 1.5.0 (bricks, blocks, cracked bricks and cobble smelting)
+
+minetest.register_craft({
+	type = "cooking",
+	output = "too_many_stones:aegirine_cracked_brick",
+	recipe = "too_many_stones:aegirine_brick",
+})
+
+minetest.register_craft({
+	type = "cooking",
+	output = "too_many_stones:chalcanthite",
+	recipe = "too_many_stones:chalcanthite_cobble",
+})
+
+minetest.register_craft({
+	type = "cooking",
+	output = "too_many_stones:geyserite_cracked_brick",
+	recipe = "too_many_stones:geyserite_brick",
+})
+
+minetest.register_craft({
+	type = "cooking",
+	output = "too_many_stones:geyserite",
+	recipe = "too_many_stones:geyserite_cobble",
+})
+
+minetest.register_craft({
+	type = "cooking",
+	output = "too_many_stones:gneiss_cracked_brick",
+	recipe = "too_many_stones:gneiss_brick",
+})
+
+minetest.register_craft({
+	type = "cooking",
+	output = "too_many_stones:gneiss",
+	recipe = "too_many_stones:gneiss_cobble",
+})
+
+minetest.register_craft({
+	type = "cooking",
+	output = "too_many_stones:hematite_cracked_brick",
+	recipe = "too_many_stones:hematite_brick",
+})
+
+minetest.register_craft({
+	type = "cooking",
+	output = "too_many_stones:pyroxene_cracked_brick",
+	recipe = "too_many_stones:pyroxene_brick",
+})
+
+minetest.register_craft({
+	output = "too_many_stones:travertine_yellow_brick 4",
+	recipe = {
+		{"too_many_stones:travertine_yellow", "too_many_stones:travertine_yellow"},
+		{"too_many_stones:travertine_yellow", "too_many_stones:travertine_yellow"},
+	}
+})
+
+minetest.register_craft({
+	output = "too_many_stones:travertine_yellow_block 9",
+	recipe = {
+		{"too_many_stones:travertine_yellow", "too_many_stones:travertine_yellow", "too_many_stones:travertine_yellow"},
+		{"too_many_stones:travertine_yellow", "too_many_stones:travertine_yellow", "too_many_stones:travertine_yellow"},
+		{"too_many_stones:travertine_yellow", "too_many_stones:travertine_yellow", "too_many_stones:travertine_yellow"},
+	}
+})

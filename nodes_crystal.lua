@@ -12,6 +12,57 @@ local all_directions = {
     vector.new(0, 0, -1),
 }
 
+-- Aegirine
+
+minetest.register_abm({
+    label = "TMS Aegirine Crystal growth",
+    nodenames = "too_many_stones:aegirine_budding",
+    interval = 10,
+    chance = 1,
+    neighbors = {"air"},
+    action = function(pos)
+        local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
+        local check_node = minetest.get_node(check_pos)
+        local check_node_name = check_node.name
+        local param2 = minetest.dir_to_wallmounted(vector.subtract(pos, check_pos))
+        local new_node
+        if check_node_name == "air" then
+            new_node = "too_many_stones:aegirine_crystal"
+        else return end
+        minetest.swap_node(check_pos, {name = new_node, param2 = param2})
+    end,
+})
+
+minetest.register_node("too_many_stones:aegirine_crystal", {
+    description = S("Aegirine Crystal"),
+    use_texture_alpha = "blend",
+    tiles = {"tms_aegirine_crystal.png"},
+    drawtype = "plantlike",
+    sunlight_propagates = true,
+    light_source = 6,
+    paramtype = "light",
+    paramtype2 = "wallmounted",
+    walkable = false,
+    selection_box = {
+        type = "fixed",
+        fixed = {-5/16, -8/16, -5/16, 5/16, 4/16, 5/16},
+    },
+    groups = {cracky = 3, attached_node = 1},
+	sounds = too_many_stones.node_sound_glass_defaults(),
+})
+
+minetest.register_node("too_many_stones:aegirine_budding", {
+	description = S("Budding Aegirine"),
+    use_texture_alpha = "blend",
+	drawtype = "glasslike",
+	tiles = {"tms_aegirine_budding.png"},
+	sunlight_propagates = true,
+	is_ground_content = false,
+	groups = {cracky = 3, stone = 1},
+	sounds = too_many_stones.node_sound_glass_defaults(),
+    paramtype = "light",
+})
+
 -- Amazonite
 
 minetest.register_abm({
@@ -19,6 +70,7 @@ minetest.register_abm({
     nodenames = "too_many_stones:amazonite_budding",
     interval = 10,
     chance = 1,
+    neighbors = {"air"},
     action = function(pos)
         local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
         local check_node = minetest.get_node(check_pos)
@@ -69,6 +121,7 @@ minetest.register_abm({
     nodenames = "too_many_stones:amber_budding",
     interval = 10,
     chance = 1,
+    neighbors = {"air"},
     action = function(pos)
         local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
         local check_node = minetest.get_node(check_pos)
@@ -119,6 +172,7 @@ minetest.register_abm({
     nodenames = "too_many_stones:amethyst_budding",
     interval = 10,
     chance = 1,
+    neighbors = {"air"},
     action = function(pos)
         local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
         local check_node = minetest.get_node(check_pos)
@@ -169,6 +223,7 @@ minetest.register_abm({
     nodenames = "too_many_stones:celestine_budding",
     interval = 10,
     chance = 1,
+    neighbors = {"air"},
     action = function(pos)
         local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
         local check_node = minetest.get_node(check_pos)
@@ -219,6 +274,7 @@ minetest.register_abm({
     nodenames = "too_many_stones:chalcanthite_budding",
     interval = 10,
     chance = 1,
+    neighbors = {"air"},
     action = function(pos)
         local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
         local check_node = minetest.get_node(check_pos)
@@ -264,6 +320,7 @@ minetest.register_abm({
     nodenames = "too_many_stones:citrine_budding",
     interval = 10,
     chance = 1,
+    neighbors = {"air"},
     action = function(pos)
         local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
         local check_node = minetest.get_node(check_pos)
@@ -314,6 +371,7 @@ minetest.register_abm({
     nodenames = "too_many_stones:crocoite_budding",
     interval = 10,
     chance = 1,
+    neighbors = {"air"},
     action = function(pos)
         local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
         local check_node = minetest.get_node(check_pos)
@@ -363,6 +421,7 @@ minetest.register_abm({
     nodenames = "too_many_stones:eudialite_budding",
     interval = 10,
     chance = 1,
+    neighbors = {"air"},
     action = function(pos)
         local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
         local check_node = minetest.get_node(check_pos)
@@ -411,6 +470,7 @@ minetest.register_abm({
     nodenames = "too_many_stones:heliodor_budding",
     interval = 10,
     chance = 1,
+    neighbors = {"air"},
     action = function(pos)
         local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
         local check_node = minetest.get_node(check_pos)
@@ -461,6 +521,7 @@ minetest.register_abm({
     nodenames = "too_many_stones:kyanite_budding",
     interval = 10,
     chance = 1,
+    neighbors = {"air"},
     action = function(pos)
         local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
         local check_node = minetest.get_node(check_pos)
@@ -511,6 +572,7 @@ minetest.register_abm({
     nodenames = "too_many_stones:prasiolite_budding",
     interval = 10,
     chance = 1,
+    neighbors = {"air"},
     action = function(pos)
         local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
         local check_node = minetest.get_node(check_pos)
@@ -561,6 +623,7 @@ minetest.register_abm({
     nodenames = "too_many_stones:moonstone_budding",
     interval = 10,
     chance = 1,
+    neighbors = {"air"},
     action = function(pos)
         local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
         local check_node = minetest.get_node(check_pos)
@@ -611,6 +674,7 @@ minetest.register_abm({
     nodenames = "too_many_stones:morion_quartz_budding",
     interval = 10,
     chance = 1,
+    neighbors = {"air"},
     action = function(pos)
         local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
         local check_node = minetest.get_node(check_pos)
@@ -654,6 +718,57 @@ minetest.register_node("too_many_stones:morion_quartz_budding", {
     paramtype = "light",
 })
 
+-- Pyroxene
+
+minetest.register_abm({
+    label = "TMS Pyroxene Crystal growth",
+    nodenames = "too_many_stones:pyroxene_budding",
+    interval = 10,
+    chance = 1,
+    neighbors = {"air"},
+    action = function(pos)
+        local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
+        local check_node = minetest.get_node(check_pos)
+        local check_node_name = check_node.name
+        local param2 = minetest.dir_to_wallmounted(vector.subtract(pos, check_pos))
+        local new_node
+        if check_node_name == "air" then
+            new_node = "too_many_stones:pyroxene_crystal"
+        else return end
+        minetest.swap_node(check_pos, {name = new_node, param2 = param2})
+    end,
+})
+
+minetest.register_node("too_many_stones:pyroxene_crystal", {
+    description = S("Pyroxene Crystal"),
+    use_texture_alpha = "blend",
+    tiles = {"tms_pyroxene_crystal.png"},
+    drawtype = "plantlike",
+    sunlight_propagates = true,
+    light_source = 6,
+    paramtype = "light",
+    paramtype2 = "wallmounted",
+    walkable = false,
+    selection_box = {
+        type = "fixed",
+        fixed = {-5/16, -8/16, -5/16, 5/16, 4/16, 5/16},
+    },
+    groups = {cracky = 3, attached_node = 1},
+	sounds = too_many_stones.node_sound_glass_defaults(),
+})
+
+minetest.register_node("too_many_stones:pyroxene_budding", {
+	description = S("Budding Pyroxene"),
+    use_texture_alpha = "blend",
+	drawtype = "glasslike",
+	tiles = {"tms_pyroxene_budding.png"},
+	sunlight_propagates = true,
+	is_ground_content = false,
+	groups = {cracky = 3, stone = 1},
+	sounds = too_many_stones.node_sound_glass_defaults(),
+    paramtype = "light",
+})
+
 -- Quartz
 
 minetest.register_abm({
@@ -661,6 +776,7 @@ minetest.register_abm({
     nodenames = "too_many_stones:quartz_budding",
     interval = 10,
     chance = 1,
+    neighbors = {"air"},
     action = function(pos)
         local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
         local check_node = minetest.get_node(check_pos)
@@ -711,6 +827,7 @@ minetest.register_abm({
     nodenames = "too_many_stones:rose_quartz_budding",
     interval = 10,
     chance = 1,
+    neighbors = {"air"},
     action = function(pos)
         local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
         local check_node = minetest.get_node(check_pos)
@@ -761,6 +878,7 @@ minetest.register_abm({
     nodenames = "too_many_stones:smokey_quartz_budding",
     interval = 10,
     chance = 1,
+    neighbors = {"air"},
     action = function(pos)
         local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
         local check_node = minetest.get_node(check_pos)
@@ -811,6 +929,7 @@ minetest.register_abm({
     nodenames = "too_many_stones:tourmaline_green_budding",
     interval = 10,
     chance = 1,
+    neighbors = {"air"},
     action = function(pos)
         local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
         local check_node = minetest.get_node(check_pos)
@@ -861,6 +980,7 @@ minetest.register_abm({
     nodenames = "too_many_stones:tourmaline_paraiba_budding",
     interval = 10,
     chance = 1,
+    neighbors = {"air"},
     action = function(pos)
         local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
         local check_node = minetest.get_node(check_pos)
@@ -911,6 +1031,7 @@ minetest.register_abm({
     nodenames = "too_many_stones:tourmaline_pink_budding",
     interval = 10,
     chance = 1,
+    neighbors = {"air"},
     action = function(pos)
         local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
         local check_node = minetest.get_node(check_pos)
@@ -961,6 +1082,7 @@ minetest.register_abm({
     nodenames = "too_many_stones:vivianite_budding",
     interval = 10,
     chance = 1,
+    neighbors = {"air"},
     action = function(pos)
         local check_pos = vector.add(all_directions[math.random(1, #all_directions)], pos)
         local check_node = minetest.get_node(check_pos)

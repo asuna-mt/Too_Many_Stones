@@ -1,0 +1,15 @@
+TMS is finished as of 1.6.0. Nothing below is planned anymore; it's kept as a record.
+
+Blacklist Comboblock as the game quite literally cannot load both this mod and it. Done in 1.6.0: Comboblock loads first, so it never sees TMS slabs.
+
+Consider switching audio library to Xcompat? Done in 1.6.0.
+
+Flowstones? Done in 1.6.0, inside TMS: mapgen decorations, Voxpana's section rules and junctions, and growth under water.
+
+Fix geodes_lib compat: core, core_alt, core_alt_chance replaced with inner, inner_alt, inner_alt_chance. Done in 1.4.0.
+
+Add Mineclonia's weird Mapgen? Done in 1.4.0.
+
+Add settings to disable every feature of the mod in the launcher enabling TMS to become a mere library if someone wishes. Done in 1.5.0.
+
+Cross recipes so every stone can be made from the game's own stone (Skyblock). Done in 1.6.0.

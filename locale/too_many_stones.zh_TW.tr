@@ -1,0 +1,2650 @@
+# textdomain: too_many_stones
+
+Too Many Stones=石頭太多了
+90 stones that will spawn in most games. Supports English, Español, Français, Deutsch, Pусский, Português, 日本語, Kiswahili, 简体中文, 繁體中文, Italiano, Nederlands, 한국어=90種會在大多數遊戲中生成的石頭。支持 English, Español, Français, Deutsch, Pусский, Português, 日本語, Kiswahili, 簡體中文, 繁體中文, Italiano, Nederlands, 한국어
+
+### nodes.lua ###
+
+Aegirine=霓石
+Aegirine Block=霓石塊
+Aegirine Brick=霓石磚
+Cracked Aegirine Brick=裂紋霓石磚
+
+Blue Agate=藍瑪瑙
+Gray Agate=灰瑪瑙
+Green Agate=綠瑪瑙
+Moss Agate=苔蘚瑪瑙
+Orange Agate=橙瑪瑙
+Purple Agate=紫瑪瑙
+Red Agate=紅瑪瑙
+
+Amazonite=天河石
+Amazonite Block=天河石塊
+Cobbled Amazonite=天河石碎石
+Amazonite Brick=天河石磚
+Cracked Amazonite Brick=裂紋天河石磚
+
+Amber=琥珀
+Amber Block=琥珀塊
+Amber Brick=琥珀磚
+Cracked Amber Brick=裂紋琥珀磚
+
+Amethyst=紫水晶
+Amethyst Block=紫水晶塊
+Amethyst Brick=紫水晶磚
+Cracked Amethyst Brick=裂紋紫水晶磚
+
+Andesite=安山岩
+Andesite Block=安山岩塊
+Andesite Brick=安山岩磚
+Cracked Andesite Brick=裂紋安山岩磚
+Cobbled Andesite=安山岩碎石
+
+Basalt=玄武岩
+Basalt Block=玄武岩塊
+Basalt Brick=玄武岩磚
+Cracked Basalt Brick=裂紋玄武岩磚
+Cobbled Basalt=玄武岩碎石
+Basalt Tile=玄武岩瓦片
+
+Columnar Basalt=柱狀玄武岩
+
+Batch=玻璃配料
+
+Black Moonstone=黑月光石
+Black Moonstone Block=黑月光石塊
+Black Moonstone Brick=黑月光石磚
+Cracked Black Moonstone Brick=裂紋黑月光石磚
+
+Black Opal=黑歐泊
+
+Calcite=方解石
+Calcite Block=方解石塊
+Calcite Brick=方解石磚
+Cracked Calcite Brick=裂紋方解石磚
+
+Grey Calcite=灰方解石
+Grey Calcite Block=灰方解石塊
+Grey Calcite Brick=灰方解石磚
+Cracked Grey Calcite Brick=裂紋灰方解石磚
+
+Orange Calcite=橙方解石
+Orange Calcite Block=橙方解石塊
+Orange Calcite Brick=橙方解石磚
+Cracked Orange Calcite Brick=裂紋橙方解石磚
+
+Carnotite=釩鉀鈾礦
+Carnotite Block=釩鉀鈾礦塊
+Carnotite Brick=釩鉀鈾礦磚
+Cracked Carnotite Brick=裂紋釩鉀鈾礦磚
+Cobbled Carnotite=釩鉀鈾礦碎石
+
+Celestine=天青石
+Celestine Block=天青石塊
+Celestine Brick=天青石磚
+Cracked Celestine Brick=裂紋天青石磚
+
+Chalcanthite=膽礬
+Chalcanthite Block=膽礬塊
+Chalcanthite Brick=膽礬磚
+Cracked Chalcanthite Brick=裂紋膽礬磚
+Cobbled Chalcanthite=膽礬碎石
+
+Chrysoprase=綠玉髓
+Chrysoprase Block=綠玉髓塊
+Chrysoprase Brick=綠玉髓磚
+Cracked Chrysoprase Brick=裂紋綠玉髓磚
+
+Citrine=黃水晶
+Citrine Block=黃水晶塊
+Citrine Brick=黃水晶磚
+Cracked Citrine Brick=裂紋黃水晶磚
+
+Covellite=銅藍
+Covellite Block=銅藍塊
+Covellite Brick=銅藍磚
+Cracked Covellite Brick=裂紋銅藍磚
+Cobbled Covellite=銅藍碎石
+
+Crocoite=紅鉛礦
+Crocoite Block=紅鉛礦塊
+Crocoite Brick=紅鉛礦磚
+Cracked Crocoite Brick=裂紋紅鉛礦磚
+
+Diorite=閃長岩
+Diorite Block=閃長岩塊
+Diorite Brick=閃長岩磚
+Cracked Diorite Brick=裂紋閃長岩磚
+Cobbled Diorite=閃長岩碎石
+
+Erythrite=鈷華
+Erythrite Block=鈷華塊
+Erythrite Brick=鈷華磚
+Cracked Erythrite Brick=裂紋鈷華磚
+
+Eudialite=異性石
+Eudialite Block=異性石塊
+Eudialite Brick=異性石磚
+Cracked Eudialite Brick=裂紋異性石磚
+
+Fluorite=螢石
+Fluorite Block=螢石塊
+Fluorite Brick=螢石磚
+Cracked Fluorite Brick=裂紋螢石磚
+
+Fire Opal=火歐泊
+
+Gabbro=輝長岩
+Gabbro Block=輝長岩塊
+Cobbled Gabbro=輝長岩碎石
+Gabbro Brick=輝長岩磚
+Cracked Gabbro Brick=裂紋輝長岩磚
+
+Galena=方鉛礦
+Galena Block=方鉛礦塊
+Galena Brick=方鉛礦磚
+Cracked Galena Brick=裂紋方鉛礦磚
+
+Geyserite=矽華
+Geyserite Block=矽華塊
+Cobbled Geyserite=矽華碎石
+Geyserite Brick=矽華磚
+Cracked Geyserite Brick=裂紋矽華磚
+
+Gneiss=片麻岩
+Gneiss Block=片麻岩塊
+Cobbled Gneiss=片麻岩碎石
+Gneiss Brick=片麻岩磚
+Cracked Gneiss Brick=裂紋片麻岩磚
+
+Black Granite=黑花崗岩
+Black Granite Block=黑花崗岩塊
+Black Granite Brick=黑花崗岩磚
+Cracked Black Granite Brick=裂紋黑花崗岩磚
+Cobbled Black Granite=黑花崗岩碎石
+
+Blue Granite=藍花崗岩
+Blue Granite Block=藍花崗岩塊
+Blue Granite Brick=藍花崗岩磚
+Cracked Blue Granite Brick=裂紋藍花崗岩磚
+Cobbled Blue Granite=藍花崗岩碎石
+
+Gray Granite=灰花崗岩
+Gray Granite Block=灰花崗岩塊
+Gray Granite Brick=灰花崗岩磚
+Cracked Gray Granite Brick=裂紋灰花崗岩磚
+Cobbled Gray Granite=灰花崗岩碎石
+
+Green Granite=綠花崗岩
+Green Granite Block=綠花崗岩塊
+Green Granite Brick=綠花崗岩磚
+Cracked Green Granite Brick=裂紋綠花崗岩磚
+Cobbled Green Granite=綠花崗岩碎石
+
+Pink Granite=粉花崗岩
+Pink Granite Block=粉花崗岩塊
+Pink Granite Brick=粉花崗岩磚
+Cracked Pink Granite Brick=裂紋粉花崗岩磚
+Cobbled Pink Granite=粉花崗岩碎石
+
+Red Granite=紅花崗岩
+Red Granite Block=紅花崗岩塊
+Red Granite Brick=紅花崗岩磚
+Cracked Red Granite Brick=裂紋紅花崗岩磚
+Cobbled Red Granite=紅花崗岩碎石
+
+White Granite=白花崗岩
+White Granite Block=白花崗岩塊
+White Granite Brick=白花崗岩磚
+Cracked White Granite Brick=裂紋白花崗岩磚
+Cobbled White Granite=白花崗岩碎石
+
+Yellow Granite=黃花崗岩
+Yellow Granite Block=黃花崗岩塊
+Yellow Granite Brick=黃花崗岩磚
+Cracked Yellow Granite Brick=裂紋黃花崗岩磚
+Cobbled Yellow Granite=黃花崗岩碎石
+
+Heliodor=金綠柱石
+Heliodor Block=金綠柱石塊
+Heliodor Brick=金綠柱石磚
+Cracked Heliodor Brick=裂紋金綠柱石磚
+
+Howlite=矽硼鈣石
+Howlite Block=矽硼鈣石塊
+Howlite Brick=矽硼鈣石磚
+Cracked Howlite Brick=裂紋矽硼鈣石磚
+Cobbled Howlite=矽硼鈣石碎石
+
+Ilvaite=黑柱石
+Ilvaite Block=黑柱石塊
+Ilvaite Brick=黑柱石磚
+Cracked Ilvaite Brick=裂紋黑柱石磚
+Cobbled Ilvaite=黑柱石碎石
+
+Jade=玉石
+Jade Block=玉石塊
+Jade Brick=玉石磚
+Cracked Jade Brick=裂紋玉石磚
+Cobbled Jade=玉石碎石
+
+Red Jasper=紅碧玉
+Picture Jasper=風景碧玉
+Red Jasper Block=紅碧玉塊
+Red Jasper Brick=紅碧玉磚
+Cracked Red Jasper Brick=裂紋紅碧玉磚
+Cobbled Red Jasper=紅碧玉碎石
+
+Kyanite=藍晶石
+Kyanite Block=藍晶石塊
+Kyanite Brick=藍晶石磚
+Cracked Kyanite Brick=裂紋藍晶石磚
+Cobbled Kyanite=藍晶石碎石
+
+Lapis Lazuli=青金石
+Lapis Lazuli Block=青金石塊
+Lapis Lazuli Brick=青金石磚
+Cracked Lapis Lazuli Brick=裂紋青金石磚
+
+Lepidolite=鋰雲母
+Lepidolite Block=鋰雲母塊
+Lepidolite Brick=鋰雲母磚
+Cracked Lepidolite Brick=裂紋鋰雲母磚
+Cobbled Lepidolite=鋰雲母碎石
+
+Blue Limestone=藍石灰岩
+Blue Limestone Block=藍石灰岩塊
+Blue Limestone Brick=藍石灰岩磚
+Cracked Blue Limestone Brick=裂紋藍石灰岩磚
+Cobbled Blue Limestone=藍石灰岩碎石
+
+White Limestone=白石灰岩
+White Limestone Block=白石灰岩塊
+White Limestone Brick=白石灰岩磚
+Cracked White Limestone Brick=裂紋白石灰岩磚
+Cobbled White Limestone=白石灰岩碎石
+
+Marble=大理石
+Marble Block=大理石塊
+Marble Brick=大理石磚
+Cracked Marble Brick=裂紋大理石磚
+Cobbled Marble=大理石碎石
+
+Moonstone=月光石
+Moonstone Block=月光石塊
+Moonstone Brick=月光石磚
+Cracked Moonstone Brick=裂紋月光石磚
+
+Morion Quartz=煙晶
+Morion Quartz Block=煙晶塊
+Morion Quartz Brick=煙晶磚
+Cracked Morion Quartz Brick=裂紋煙晶磚
+
+Mudstone=泥岩
+Mudstone Block=泥岩塊
+Cobbled Mudstone=泥岩碎石
+Mudstone Brick=泥岩磚
+Cracked Mudstone Brick=裂紋泥岩磚
+
+Opal=歐泊
+
+Prasiolite=綠水晶
+Prasiolite Block=綠水晶塊
+Prasiolite Brick=綠水晶磚
+Cracked Prasiolite Brick=裂紋綠水晶磚
+
+Pumice=浮石
+Pumice Block=浮石塊
+Pumice Brick=浮石磚
+Cracked Pumice Brick=裂紋浮石磚
+
+Pyrite=黃鐵礦
+Pyrite Block=黃鐵礦塊
+Pyrite Brick=黃鐵礦磚
+Cracked Pyrite Brick=裂紋黃鐵礦磚
+
+Quartz=石英
+Quartz Block=石英塊
+Quartz Brick=石英磚
+Cracked Quartz Brick=裂紋石英磚
+
+Rhodonite=薔薇輝石
+Rhodonite Block=薔薇輝石塊
+Rhodonite Brick=薔薇輝石磚
+Cracked Rhodonite Brick=裂紋薔薇輝石磚
+Cobbled Rhodonite=薔薇輝石碎石
+
+Rose Quartz=粉水晶
+Rose Quartz Block=粉水晶塊
+Rose Quartz Brick=粉水晶磚
+Cracked Rose Quartz Brick=裂紋粉水晶磚
+
+Scoria=火山渣
+Scoria Block=火山渣塊
+Scoria Brick=火山渣磚
+Cracked Scoria Brick=裂紋火山渣磚
+Cobbled Scoria=火山渣碎石
+
+Serpentine=蛇紋石
+Serpentine Block=蛇紋石塊
+Cobbled Serpentine=蛇紋石碎石
+Serpentine Brick=蛇紋石磚
+Cracked Serpentine Brick=裂紋蛇紋石磚
+
+Shale=頁岩
+Shale Block=頁岩塊
+Shale Brick=頁岩磚
+Cracked Shale Brick=裂紋頁岩磚
+Cobbled Shale=頁岩碎石
+
+Slate=板岩
+Slate Block=板岩塊
+Slate Brick=板岩磚
+Cracked Slate Brick=裂紋板岩磚
+Cobbled Slate=板岩碎石
+Slate Tile=板岩瓦片
+
+Smokey Quartz=茶晶
+Smokey Quartz Block=茶晶塊
+Smokey Quartz Brick=茶晶磚
+Cracked Smokey Quartz Brick=裂紋茶晶磚
+
+Soapstone=皂石
+Soapstone Block=皂石塊
+Soapstone Brick=皂石磚
+Cracked Soapstone Brick=裂紋皂石磚
+
+Sodalite=方鈉石
+Sodalite Block=方鈉石塊
+Cobbled Sodalite=方鈉石碎石
+Sodalite Brick=方鈉石磚
+Cracked Sodalite Brick=裂紋方鈉石磚
+
+Sugilite=舒俱來石
+Sugilite Block=舒俱來石塊
+Sugilite Brick=舒俱來石磚
+Cracked Sugilite Brick=裂紋舒俱來石磚
+Cobbled Sugilite=舒俱來石碎石
+
+Green Tourmaline=綠碧璽
+Green Tourmaline Block=綠碧璽塊
+Green Tourmaline Brick=綠碧璽磚
+Cracked Green Tourmaline Brick=裂紋綠碧璽磚
+
+Paraiba Tourmaline=帕拉伊巴碧璽
+Paraiba Tourmaline Block=帕拉伊巴碧璽塊
+Paraiba Tourmaline Brick=帕拉伊巴碧璽磚
+Cracked Paraiba Tourmaline Brick=裂紋帕拉伊巴碧璽磚
+
+Pink Tourmaline=粉碧璽
+Pink Tourmaline Block=粉碧璽塊
+Pink Tourmaline Brick=粉碧璽磚
+Cracked Pink Tourmaline Brick=裂紋粉碧璽磚
+
+Travertine=石灰華
+Travertine Block=石灰華塊
+Cobbled Travertine=石灰華碎石
+Travertine Brick=石灰華磚
+Cracked Travertine Brick=裂紋石灰華磚
+
+Yellow Travertine=黃石灰華
+Yellow Travertine Block=黃石灰華塊
+Cobbled Yellow Travertine=黃石灰華碎石
+Yellow Travertine Brick=黃石灰華磚
+Cracked Yellow Travertine Brick=裂紋黃石灰華磚
+
+Beige Tuff=米色凝灰岩
+Beige Tuff Block=米色凝灰岩塊
+Cobbled Beige Tuff=米色凝灰岩碎石
+Beige Tuff Brick=米色凝灰岩磚
+Cracked Beige Tuff Brick=裂紋米色凝灰岩磚
+
+Grey Tuff=灰凝灰岩
+Grey Tuff Block=灰凝灰岩塊
+Cobbled Grey Tuff=灰凝灰岩碎石
+Grey Tuff Brick=灰凝灰岩磚
+Cracked Grey Tuff Brick=裂紋灰凝灰岩磚
+
+Red Tuff=紅凝灰岩
+Red Tuff Block=紅凝灰岩塊
+Cobbled Red Tuff=紅凝灰岩碎石
+Red Tuff Brick=紅凝灰岩磚
+Cracked Red Tuff Brick=裂紋紅凝灰岩磚
+
+Turquoise=綠松石
+Sandstone Turquoise Ore=砂岩綠松石礦
+Desert Sandstone Turquoise Ore=沙漠砂岩綠松石礦
+Silver Sandstone Turquoise Ore=銀砂岩綠松石礦
+Turquoise Block=綠松石塊
+Turquoise Brick=綠松石磚
+Cracked Turquoise Brick=裂紋綠松石磚
+Cobbled Turquoise=綠松石碎石
+Turquoise Pebble=綠松石卵石
+
+Vivianite=藍鐵礦
+Vivianite Block=藍鐵礦塊
+Vivianite Brick=藍鐵礦磚
+Cracked Vivianite Brick=裂紋藍鐵礦磚
+
+### wall.lua ###
+
+Aegirine Wall=霓石牆
+Aegirine Brick Wall=霓石磚牆
+
+Blue Agate Wall=藍瑪瑙牆
+Gray Agate Wall=灰瑪瑙牆
+Green Agate Wall=綠瑪瑙牆
+Moss Agate Wall=苔蘚瑪瑙牆
+Orange Agate Wall=橙瑪瑙牆
+Purple Agate Wall=紫瑪瑙牆
+Red Agate Wall=紅瑪瑙牆
+
+Amazonite Wall=天河石牆
+Cobbled Amazonite Wall=天河石碎石牆
+Amazonite Brick Wall=天河石磚牆
+Amazonite Block Wall=天河石塊牆
+Cracked Amazonite Brick Wall=裂紋天河石磚牆
+
+Amber Wall=琥珀牆
+Amber Brick Wall=琥珀磚牆
+Amber Block Wall=琥珀塊牆
+Cracked Amber Brick Wall=裂紋琥珀磚牆
+
+Amethyst Wall=紫水晶牆
+Amethyst Brick Wall=紫水晶磚牆
+Amethyst Block Wall=紫水晶塊牆
+Cracked Amethyst Brick Wall=裂紋紫水晶磚牆
+
+Ammolite=斑彩石
+
+Andesite Wall=安山岩牆
+Andesite Block Wall=安山岩塊牆
+Andesite Brick Wall=安山岩磚牆
+Cracked Andesite Brick Wall=裂紋安山岩磚牆
+Cobbled Andesite Wall=安山岩碎石牆
+
+Basalt Wall=玄武岩牆
+Basalt Block Wall=玄武岩塊牆
+Basalt Brick Wall=玄武岩磚牆
+Cracked Basalt Brick Wall=裂紋玄武岩磚牆
+Cobbled Basalt Wall=玄武岩碎石牆
+Basalt Tile Wall=玄武岩瓦片牆
+
+Black Moonstone Wall=黑月光石牆
+Black Moonstone Brick Wall=黑月光石磚牆
+Black Moonstone Block Wall=黑月光石塊牆
+Cracked Black Moonstone Brick Wall=裂紋黑月光石磚牆
+
+Calcite Wall=方解石牆
+Calcite Brick Wall=方解石磚牆
+Calcite Block Wall=方解石塊牆
+Cracked Calcite Brick Wall=裂紋方解石磚牆
+
+Grey Calcite Wall=灰方解石牆
+Grey Calcite Brick Wall=灰方解石磚牆
+Grey Calcite Block Wall=灰方解石塊牆
+Cracked Grey Calcite Brick Wall=裂紋灰方解石磚牆
+
+Orange Calcite Wall=橙方解石牆
+Orange Calcite Brick Wall=橙方解石磚牆
+Orange Calcite Block Wall=橙方解石塊牆
+Cracked Orange Calcite Brick Wall=裂紋橙方解石磚牆
+
+Carnotite Wall=釩鉀鈾礦牆
+Carnotite Brick Wall=釩鉀鈾礦磚牆
+Carnotite Block Wall=釩鉀鈾礦塊牆
+Cracked Carnotite Brick Wall=裂紋釩鉀鈾礦磚牆
+Cobbled Carnotite Wall=釩鉀鈾礦碎石牆
+
+Celestine Wall=天青石牆
+Celestine Brick Wall=天青石磚牆
+Celestine Block Wall=天青石塊牆
+Cracked Celestine Brick Wall=裂紋天青石磚牆
+
+Chalcanthite Wall=膽礬牆
+Chalcanthite Brick Wall=膽礬磚牆
+Chalcanthite Block Wall=膽礬塊牆
+Cracked Chalcanthite Brick Wall=裂紋膽礬磚牆
+Cobbled Chalcanthite Wall=膽礬碎石牆
+
+Chrysoprase Wall=綠玉髓牆
+Chrysoprase Brick Wall=綠玉髓磚牆
+Chrysoprase Block Wall=綠玉髓塊牆
+Cracked Chrysoprase Brick Wall=裂紋綠玉髓磚牆
+
+Citrine Wall=黃水晶牆
+Citrine Brick Wall=黃水晶磚牆
+Citrine Block Wall=黃水晶塊牆
+Cracked Citrine Brick Wall=裂紋黃水晶磚牆
+
+Covellite Wall=銅藍牆
+Covellite Brick Wall=銅藍磚牆
+Covellite Block Wall=銅藍塊牆
+Cracked Covellite Brick Wall=裂紋銅藍磚牆
+Cobbled Covellite Wall=銅藍碎石牆
+
+Crocoite Wall=紅鉛礦牆
+Crocoite Brick Wall=紅鉛礦磚牆
+Crocoite Block Wall=紅鉛礦塊牆
+Cracked Crocoite Brick Wall=裂紋紅鉛礦磚牆
+
+Diorite Wall=閃長岩牆
+Diorite Brick Wall=閃長岩磚牆
+Diorite Block Wall=閃長岩塊牆
+Cracked Diorite Brick Wall=裂紋閃長岩磚牆
+Cobbled Diorite Wall=閃長岩碎石牆
+
+Erythrite Wall=鈷華牆
+Erythrite Brick Wall=鈷華磚牆
+Erythrite Block Wall=鈷華塊牆
+Cracked Erythrite Brick Wall=裂紋鈷華磚牆
+
+Eudialite Wall=異性石牆
+Eudialite Brick Wall=異性石磚牆
+Eudialite Block Wall=異性石塊牆
+Cracked Eudialite Brick Wall=裂紋異性石磚牆
+
+Fluorite Wall=螢石牆
+Fluorite Brick Wall=螢石磚牆
+Fluorite Block Wall=螢石塊牆
+Cracked Fluorite Brick Wall=裂紋螢石磚牆
+
+Gabbro Wall=輝長岩牆
+Cobbled Gabbro Wall=輝長岩碎石牆
+Gabbro Brick Wall=輝長岩磚牆
+Gabbro Block Wall=輝長岩塊牆
+Cracked Gabbro Brick Wall=裂紋輝長岩磚牆
+
+Galena Wall=方鉛礦牆
+Galena Brick Wall=方鉛礦磚牆
+Galena Block Wall=方鉛礦塊牆
+Cracked Galena Brick Wall=裂紋方鉛礦磚牆
+
+Geyserite Wall=矽華牆
+Geyserite Block Wall=矽華塊牆
+Cobbled Geyserite Wall=矽華碎石牆
+Geyserite Brick Wall=矽華磚牆
+Cracked Geyserite Brick Wall=裂紋矽華磚牆
+
+Gneiss Wall=片麻岩牆
+Gneiss Block Wall=片麻岩塊牆
+Cobbled Gneiss Wall=片麻岩碎石牆
+Gneiss Brick Wall=片麻岩磚牆
+Cracked Gneiss Brick Wall=裂紋片麻岩磚牆
+
+Black Granite Wall=黑花崗岩牆
+Black Granite Brick Wall=黑花崗岩磚牆
+Black Granite Block Wall=黑花崗岩塊牆
+Cracked Black Granite Brick Wall=裂紋黑花崗岩磚牆
+Cobbled Black Granite Wall=黑花崗岩碎石牆
+
+Blue Granite Wall=藍花崗岩牆
+Blue Granite Brick Wall=藍花崗岩磚牆
+Blue Granite Block Wall=藍花崗岩塊牆
+Cracked Blue Granite Brick Wall=裂紋藍花崗岩磚牆
+Cobbled Blue Granite Wall=藍花崗岩碎石牆
+
+Gray Granite Wall=灰花崗岩牆
+Gray Granite Brick Wall=灰花崗岩磚牆
+Gray Granite Block Wall=灰花崗岩塊牆
+Cracked Gray Granite Brick Wall=裂紋灰花崗岩磚牆
+Cobbled Gray Granite Wall=灰花崗岩碎石牆
+
+Green Granite Wall=綠花崗岩牆
+Green Granite Brick Wall=綠花崗岩磚牆
+Green Granite Block Wall=綠花崗岩塊牆
+Cracked Green Granite Brick Wall=裂紋綠花崗岩磚牆
+Cobbled Green Granite Wall=綠花崗岩碎石牆
+
+Pink Granite Wall=粉花崗岩牆
+Pink Granite Brick Wall=粉花崗岩磚牆
+Pink Granite Block Wall=粉花崗岩塊牆
+Cracked Pink Granite Brick Wall=裂紋粉花崗岩磚牆
+Cobbled Pink Granite Wall=粉花崗岩碎石牆
+
+Red Granite Wall=紅花崗岩牆
+Red Granite Brick Wall=紅花崗岩磚牆
+Red Granite Block Wall=紅花崗岩塊牆
+Cracked Red Granite Brick Wall=裂紋紅花崗岩磚牆
+Cobbled Red Granite Wall=紅花崗岩碎石牆
+
+White Granite Wall=白花崗岩牆
+White Granite Brick Wall=白花崗岩磚牆
+White Granite Block Wall=白花崗岩塊牆
+Cracked White Granite Brick Wall=裂紋白花崗岩磚牆
+Cobbled White Granite Wall=白花崗岩碎石牆
+
+Yellow Granite Wall=黃花崗岩牆
+Yellow Granite Brick Wall=黃花崗岩磚牆
+Yellow Granite Block Wall=黃花崗岩塊牆
+Cracked Yellow Granite Brick Wall=裂紋黃花崗岩磚牆
+Cobbled Yellow Granite Wall=黃花崗岩碎石牆
+
+Heliodor Wall=金綠柱石牆
+Heliodor Brick Wall=金綠柱石磚牆
+Heliodor Block Wall=金綠柱石塊牆
+Cracked Heliodor Brick Wall=裂紋金綠柱石磚牆
+
+Howlite Wall=矽硼鈣石牆
+Howlite Brick Wall=矽硼鈣石磚牆
+Howlite Block Wall=矽硼鈣石塊牆
+Cracked Howlite Brick Wall=裂紋矽硼鈣石磚牆
+Cobbled Howlite Wall=矽硼鈣石碎石牆
+
+Ilvaite Wall=黑柱石牆
+Ilvaite Brick Wall=黑柱石磚牆
+Ilvaite Block Wall=黑柱石塊牆
+Cracked Ilvaite Brick Wall=裂紋黑柱石磚牆
+Cobbled Ilvaite Wall=黑柱石碎石牆
+
+Jade Wall=玉石牆
+Jade Brick Wall=玉石磚牆
+Jade Block Wall=玉石塊牆
+Cracked Jade Brick Wall=裂紋玉石磚牆
+Cobbled Jade Wall=玉石碎石牆
+
+Red Jasper Wall=紅碧玉牆
+Red Jasper Brick Wall=紅碧玉磚牆
+Red Jasper Block Wall=紅碧玉塊牆
+Cracked Red Jasper Brick Wall=裂紋紅碧玉磚牆
+Cobbled Red Jasper Wall=紅碧玉碎石牆
+
+Kyanite Wall=藍晶石牆
+Kyanite Brick Wall=藍晶石磚牆
+Kyanite Block Wall=藍晶石塊牆
+Cracked Kyanite Brick Wall=裂紋藍晶石磚牆
+Cobbled Kyanite Wall=藍晶石碎石牆
+
+Lapis Lazuli Wall=青金石牆
+Lapis Lazuli Brick Wall=青金石磚牆
+Lapis Lazuli Block Wall=青金石塊牆
+Cracked Lapis Lazuli Brick Wall=裂紋青金石磚牆
+
+Lepidolite Wall=鋰雲母牆
+Lepidolite Brick Wall=鋰雲母磚牆
+Lepidolite Block Wall=鋰雲母塊牆
+Cracked Lepidolite Brick Wall=裂紋鋰雲母磚牆
+Cobbled Lepidolite Wall=鋰雲母碎石牆
+
+Blue Limestone Wall=藍石灰岩牆
+Blue Limestone Brick Wall=藍石灰岩磚牆
+Blue Limestone Block Wall=藍石灰岩塊牆
+Cracked Blue Limestone Brick Wall=裂紋藍石灰岩磚牆
+Cobbled Blue Limestone Wall=藍石灰岩碎石牆
+
+White Limestone Wall=白石灰岩牆
+White Limestone Brick Wall=白石灰岩磚牆
+White Limestone Block Wall=白石灰岩塊牆
+Cracked White Limestone Brick Wall=裂紋白石灰岩磚牆
+Cobbled White Limestone Wall=白石灰岩碎石牆
+
+Marble Wall=大理石牆
+Marble Brick Wall=大理石磚牆
+Marble Block Wall=大理石塊牆
+Cracked Marble Brick Wall=裂紋大理石磚牆
+Cobbled Marble Wall=大理石碎石牆
+
+Moonstone Wall=月光石牆
+Moonstone Brick Wall=月光石磚牆
+Moonstone Block Wall=月光石塊牆
+Cracked Moonstone Brick Wall=裂紋月光石磚牆
+
+Morion Quartz Wall=煙晶牆
+Morion Quartz Brick Wall=煙晶磚牆
+Morion Quartz Block Wall=煙晶塊牆
+Cracked Morion Quartz Brick Wall=裂紋煙晶磚牆
+
+Mudstone Wall=泥岩牆
+Cobbled Mudstone Wall=泥岩碎石牆
+Mudstone Brick Wall=泥岩磚牆
+Mudstone Block Wall=泥岩塊牆
+Cracked Mudstone Brick Wall=裂紋泥岩磚牆
+
+Prasiolite Wall=綠水晶牆
+Prasiolite Brick Wall=綠水晶磚牆
+Prasiolite Block Wall=綠水晶塊牆
+Cracked Prasiolite Brick Wall=裂紋綠水晶磚牆
+
+Pumice Wall=浮石牆
+Pumice Brick Wall=浮石磚牆
+Pumice Block Wall=浮石塊牆
+Cracked Pumice Brick Wall=裂紋浮石磚牆
+
+Pyrite Wall=黃鐵礦牆
+Pyrite Brick Wall=黃鐵礦磚牆
+Pyrite Block Wall=黃鐵礦塊牆
+Cracked Pyrite Brick Wall=裂紋黃鐵礦磚牆
+
+Quartz Wall=石英牆
+Quartz Brick Wall=石英磚牆
+Quartz Block Wall=石英塊牆
+Cracked Quartz Brick Wall=裂紋石英磚牆
+
+Rhodonite Wall=薔薇輝石牆
+Rhodonite Brick Wall=薔薇輝石磚牆
+Rhodonite Block Wall=薔薇輝石塊牆
+Cracked Rhodonite Brick Wall=裂紋薔薇輝石磚牆
+Cobbled Rhodonite Wall=薔薇輝石碎石牆
+
+Rose Quartz Wall=粉水晶牆
+Rose Quartz Brick Wall=粉水晶磚牆
+Rose Quartz Block Wall=粉水晶塊牆
+Cracked Rose Quartz Brick Wall=裂紋粉水晶磚牆
+
+Scoria Wall=火山渣牆
+Scoria Brick Wall=火山渣磚牆
+Scoria Block Wall=火山渣塊牆
+Cracked Scoria Brick Wall=裂紋火山渣磚牆
+Cobbled Scoria Wall=火山渣碎石牆
+
+Serpentine Wall=蛇紋石牆
+Cobbled Serpentine Wall=蛇紋石碎石牆
+Serpentine Brick Wall=蛇紋石磚牆
+Serpentine Block Wall=蛇紋石塊牆
+Cracked Serpentine Brick Wall=裂紋蛇紋石磚牆
+
+Shale Wall=頁岩牆
+Shale Brick Wall=頁岩磚牆
+Shale Block Wall=頁岩塊牆
+Cracked Shale Brick Wall=裂紋頁岩磚牆
+Cobbled Shale Wall=頁岩碎石牆
+
+Slate Wall=板岩牆
+Slate Brick Wall=板岩磚牆
+Slate Block Wall=板岩塊牆
+Cracked Slate Brick Wall=裂紋板岩磚牆
+Cobbled Slate Wall=板岩碎石牆
+Slate Tile Wall=板岩瓦片牆
+
+Smokey Quartz Wall=茶晶牆
+Smokey Quartz Brick Wall=茶晶磚牆
+Smokey Quartz Block Wall=茶晶塊牆
+Cracked Smokey Quartz Brick Wall=裂紋茶晶磚牆
+
+Soapstone Wall=皂石牆
+Soapstone Brick Wall=皂石磚牆
+Soapstone Block Wall=皂石塊牆
+Cracked Soapstone Brick Wall=裂紋皂石磚牆
+
+Sodalite Wall=方鈉石牆
+Cobbled Sodalite Wall=方鈉石碎石牆
+Sodalite Brick Wall=方鈉石磚牆
+Sodalite Block Wall=方鈉石塊牆
+Cracked Sodalite Brick Wall=裂紋方鈉石磚牆
+
+Sugilite Wall=舒俱來石牆
+Sugilite Brick Wall=舒俱來石磚牆
+Sugilite Block Wall=舒俱來石塊牆
+Cracked Sugilite Brick Wall=裂紋舒俱來石磚牆
+Cobbled Sugilite Wall=舒俱來石碎石牆
+
+Green Tourmaline Wall=綠碧璽牆
+Green Tourmaline Brick Wall=綠碧璽磚牆
+Green Tourmaline Block Wall=綠碧璽塊牆
+Cracked Green Tourmaline Brick Wall=裂紋綠碧璽磚牆
+
+Paraiba Tourmaline Wall=帕拉伊巴碧璽牆
+Paraiba Tourmaline Brick Wall=帕拉伊巴碧璽磚牆
+Paraiba Tourmaline Block Wall=帕拉伊巴碧璽塊牆
+Cracked Paraiba Tourmaline Brick Wall=裂紋帕拉伊巴碧璽磚牆
+
+Pink Tourmaline Wall=粉碧璽牆
+Pink Tourmaline Brick Wall=粉碧璽磚牆
+Pink Tourmaline Block Wall=粉碧璽塊牆
+Cracked Pink Tourmaline Brick Wall=裂紋粉碧璽磚牆
+
+Travertine Wall=石灰華牆
+Cobbled Travertine Wall=石灰華碎石牆
+Travertine Brick Wall=石灰華磚牆
+Travertine Block Wall=石灰華塊牆
+Cracked Travertine Brick Wall=裂紋石灰華磚牆
+
+Yellow Travertine Wall=黃石灰華牆
+Cobbled Yellow Travertine Wall=黃石灰華碎石牆
+Yellow Travertine Brick Wall=黃石灰華磚牆
+Yellow Travertine Block Wall=黃石灰華塊牆
+Cracked Yellow Travertine Brick Wall=裂紋黃石灰華磚牆
+
+Beige Tuff Wall=米色凝灰岩牆
+Cobbled Beige Tuff Wall=米色凝灰岩碎石牆
+Beige Tuff Block Wall=米色凝灰岩塊牆
+Beige Tuff Brick Wall=米色凝灰岩磚牆
+Cracked Beige Tuff Brick Wall=裂紋米色凝灰岩磚牆
+
+Grey Tuff Wall=灰凝灰岩牆
+Cobbled Grey Tuff Wall=灰凝灰岩碎石牆
+Grey Tuff Block Wall=灰凝灰岩塊牆
+Grey Tuff Brick Wall=灰凝灰岩磚牆
+Cracked Grey Tuff Brick Wall=裂紋灰凝灰岩磚牆
+
+Red Tuff Wall=紅凝灰岩牆
+Cobbled Red Tuff Wall=紅凝灰岩碎石牆
+Red Tuff Block Wall=紅凝灰岩塊牆
+Red Tuff Brick Wall=紅凝灰岩磚牆
+Cracked Red Tuff Brick Wall=裂紋紅凝灰岩磚牆
+
+Turquoise Wall=綠松石牆
+Turquoise Brick Wall=綠松石磚牆
+Turquoise Block Wall=綠松石塊牆
+Cracked Turquoise Brick Wall=裂紋綠松石磚牆
+Cobbled Turquoise Wall=綠松石碎石牆
+
+Vivianite Wall=藍鐵礦牆
+Vivianite Brick Wall=藍鐵礦磚牆
+Vivianite Block Wall=藍鐵礦塊牆
+Cracked Vivianite Brick Wall=裂紋藍鐵礦磚牆
+
+### stairs.lua ###
+
+Aegirine Slab=霓石台階
+
+Blue Agate Slab=藍瑪瑙台階
+Gray Agate Slab=灰瑪瑙台階
+Green Agate Slab=綠瑪瑙台階
+Moss Agate Slab=苔蘚瑪瑙台階
+Orange Agate Slab=橙瑪瑙台階
+Purple Agate Slab=紫瑪瑙台階
+Red Agate Slab=紅瑪瑙台階
+
+Amazonite Slab=天河石台階
+Cobbled Amazonite Slab=天河石碎石台階
+Amazonite Brick Slab=天河石磚台階
+Amazonite Block Slab=天河石塊台階
+Cracked Amazonite Brick Slab=裂紋天河石磚台階
+
+Amber Slab=琥珀台階
+Amber Brick Slab=琥珀磚台階
+Amber Block Slab=琥珀塊台階
+Cracked Amber Brick Slab=裂紋琥珀磚台階
+
+Amethyst Slab=紫水晶台階
+Amethyst Brick Slab=紫水晶磚台階
+Amethyst Block Slab=紫水晶塊台階
+Cracked Amethyst Brick Slab=裂紋紫水晶磚台階
+
+Andesite Slab=安山岩台階
+Andesite Block Slab=安山岩塊台階
+Cobbled Andesite Slab=安山岩碎石台階
+Andesite Brick Slab=安山岩磚台階
+Cracked Andesite Brick Slab=裂紋安山岩磚台階
+
+Basalt Slab=玄武岩台階
+Basalt Block Slab=玄武岩塊台階
+Basalt Brick Slab=玄武岩磚台階
+Cracked Basalt Brick Slab=裂紋玄武岩磚台階
+Cobbled Basalt Slab=玄武岩碎石台階
+Basalt Tile Slab=玄武岩瓦片台階
+
+Black Moonstone Slab=黑月光石台階
+Black Moonstone Brick Slab=黑月光石磚台階
+Black Moonstone Block Slab=黑月光石塊台階
+Cracked Black Moonstone Brick Slab=裂紋黑月光石磚台階
+
+Calcite Slab=方解石台階
+Calcite Brick Slab=方解石磚台階
+Calcite Block Slab=方解石塊台階
+Cracked Calcite Brick Slab=裂紋方解石磚台階
+
+Grey Calcite Slab=灰方解石台階
+Grey Calcite Brick Slab=灰方解石磚台階
+Grey Calcite Block Slab=灰方解石塊台階
+Cracked Grey Calcite Brick Slab=裂紋灰方解石磚台階
+
+Orange Calcite Slab=橙方解石台階
+Orange Calcite Brick Slab=橙方解石磚台階
+Orange Calcite Block Slab=橙方解石塊台階
+Cracked Orange Calcite Brick Slab=裂紋橙方解石磚台階
+
+Carnotite Slab=釩鉀鈾礦台階
+Carnotite Brick Slab=釩鉀鈾礦磚台階
+Carnotite Block Slab=釩鉀鈾礦塊台階
+Cracked Carnotite Brick Slab=裂紋釩鉀鈾礦磚台階
+Cobbled Carnotite Slab=釩鉀鈾礦碎石台階
+
+Celestine Slab=天青石台階
+Celestine Brick Slab=天青石磚台階
+Celestine Block Slab=天青石塊台階
+Cracked Celestine Brick Slab=裂紋天青石磚台階
+
+Chalcanthite Slab=膽礬台階
+Chalcanthite Brick Slab=膽礬磚台階
+Chalcanthite Block Slab=膽礬塊台階
+Cracked Chalcanthite Brick Slab=裂紋膽礬磚台階
+Cobbled Chalcanthite Slab=膽礬碎石台階
+
+Chrysoprase Slab=綠玉髓台階
+Chrysoprase Brick Slab=綠玉髓磚台階
+Chrysoprase Block Slab=綠玉髓塊台階
+Cracked Chrysoprase Brick Slab=裂紋綠玉髓磚台階
+
+Citrine Slab=黃水晶台階
+Citrine Brick Slab=黃水晶磚台階
+Citrine Block Slab=黃水晶塊台階
+Cracked Citrine Brick Slab=裂紋黃水晶磚台階
+
+Covellite Slab=銅藍台階
+Covellite Brick Slab=銅藍磚台階
+Covellite Block Slab=銅藍塊台階
+Cracked Covellite Brick Slab=裂紋銅藍磚台階
+Cobbled Covellite Slab=銅藍碎石台階
+
+Crocoite Slab=紅鉛礦台階
+Crocoite Brick Slab=紅鉛礦磚台階
+Crocoite Block Slab=紅鉛礦塊台階
+Cracked Crocoite Brick Slab=裂紋紅鉛礦磚台階
+
+Diorite Slab=閃長岩台階
+Diorite Brick Slab=閃長岩磚台階
+Diorite Block Slab=閃長岩塊台階
+Cracked Diorite Brick Slab=裂紋閃長岩磚台階
+Cobbled Diorite Slab=閃長岩碎石台階
+
+Erythrite Slab=鈷華台階
+Erythrite Brick Slab=鈷華磚台階
+Erythrite Block Slab=鈷華塊台階
+Cracked Erythrite Brick Slab=裂紋鈷華磚台階
+
+Eudialite Slab=異性石台階
+Eudialite Brick Slab=異性石磚台階
+Eudialite Block Slab=異性石塊台階
+Cracked Eudialite Brick Slab=裂紋異性石磚台階
+
+Fluorite Slab=螢石台階
+Fluorite Brick Slab=螢石磚台階
+Fluorite Block Slab=螢石塊台階
+Cracked Fluorite Brick Slab=裂紋螢石磚台階
+
+Gabbro Slab=輝長岩台階
+Cobbled Gabbro Slab=輝長岩碎石台階
+Gabbro Brick Slab=輝長岩磚台階
+Gabbro Block Slab=輝長岩塊台階
+Cracked Gabbro Brick Slab=裂紋輝長岩磚台階
+
+Galena Slab=方鉛礦台階
+Galena Brick Slab=方鉛礦磚台階
+Galena Block Slab=方鉛礦塊台階
+Cracked Galena Brick Slab=裂紋方鉛礦磚台階
+
+Geyserite Slab=矽華台階
+Geyserite Block Slab=矽華塊台階
+Cobbled Geyserite Slab=矽華碎石台階
+Geyserite Brick Slab=矽華磚台階
+Cracked Geyserite Brick Slab=裂紋矽華磚台階
+
+Gneiss Slab=片麻岩台階
+Gneiss Block Slab=片麻岩塊台階
+Cobbled Gneiss Slab=片麻岩碎石台階
+Gneiss Brick Slab=片麻岩磚台階
+Cracked Gneiss Brick Slab=裂紋片麻岩磚台階
+
+Black Granite Slab=黑花崗岩台階
+Black Granite Brick Slab=黑花崗岩磚台階
+Black Granite Block Slab=黑花崗岩塊台階
+Cracked Black Granite Brick Slab=裂紋黑花崗岩磚台階
+Cobbled Black Granite Slab=黑花崗岩碎石台階
+
+Blue Granite Slab=藍花崗岩台階
+Blue Granite Brick Slab=藍花崗岩磚台階
+Blue Granite Block Slab=藍花崗岩塊台階
+Cracked Blue Granite Brick Slab=裂紋藍花崗岩磚台階
+Cobbled Blue Granite Slab=藍花崗岩碎石台階
+
+Gray Granite Slab=灰花崗岩台階
+Gray Granite Brick Slab=灰花崗岩磚台階
+Gray Granite Block Slab=灰花崗岩塊台階
+Cracked Gray Granite Brick Slab=裂紋灰花崗岩磚台階
+Cobbled Gray Granite Slab=灰花崗岩碎石台階
+
+Green Granite Slab=綠花崗岩台階
+Green Granite Brick Slab=綠花崗岩磚台階
+Green Granite Block Slab=綠花崗岩塊台階
+Cracked Green Granite Brick Slab=裂紋綠花崗岩磚台階
+Cobbled Green Granite Slab=綠花崗岩碎石台階
+
+Pink Granite Slab=粉花崗岩台階
+Pink Granite Brick Slab=粉花崗岩磚台階
+Pink Granite Block Slab=粉花崗岩塊台階
+Cracked Pink Granite Brick Slab=裂紋粉花崗岩磚台階
+Cobbled Pink Granite Slab=粉花崗岩碎石台階
+
+Red Granite Slab=紅花崗岩台階
+Red Granite Brick Slab=紅花崗岩磚台階
+Red Granite Block Slab=紅花崗岩塊台階
+Cracked Red Granite Brick Slab=裂紋紅花崗岩磚台階
+Cobbled Red Granite Slab=紅花崗岩碎石台階
+
+White Granite Slab=白花崗岩台階
+White Granite Brick Slab=白花崗岩磚台階
+White Granite Block Slab=白花崗岩塊台階
+Cracked White Granite Brick Slab=裂紋白花崗岩磚台階
+Cobbled White Granite Slab=白花崗岩碎石台階
+
+Yellow Granite Slab=黃花崗岩台階
+Yellow Granite Brick Slab=黃花崗岩磚台階
+Yellow Granite Block Slab=黃花崗岩塊台階
+Cracked Yellow Granite Brick Slab=裂紋黃花崗岩磚台階
+Cobbled Yellow Granite Slab=黃花崗岩碎石台階
+
+Heliodor Slab=金綠柱石台階
+Heliodor Brick Slab=金綠柱石磚台階
+Heliodor Block Slab=金綠柱石塊台階
+Cracked Heliodor Brick Slab=裂紋金綠柱石磚台階
+
+Howlite Slab=矽硼鈣石台階
+Howlite Brick Slab=矽硼鈣石磚台階
+Howlite Block Slab=矽硼鈣石塊台階
+Cracked Howlite Brick Slab=裂紋矽硼鈣石磚台階
+Cobbled Howlite Slab=矽硼鈣石碎石台階
+
+Ilvaite Slab=黑柱石台階
+Ilvaite Brick Slab=黑柱石磚台階
+Ilvaite Block Slab=黑柱石塊台階
+Cracked Ilvaite Brick Slab=裂紋黑柱石磚台階
+Cobbled Ilvaite Slab=黑柱石碎石台階
+
+Jade Slab=玉石台階
+Jade Brick Slab=玉石磚台階
+Jade Block Slab=玉石塊台階
+Cracked Jade Brick Slab=裂紋玉石磚台階
+Cobbled Jade Slab=玉石碎石台階
+
+Red Jasper Slab=紅碧玉台階
+Red Jasper Brick Slab=紅碧玉磚台階
+Red Jasper Block Slab=紅碧玉塊台階
+Cracked Red Jasper Brick Slab=裂紋紅碧玉磚台階
+Cobbled Red Jasper Slab=紅碧玉碎石台階
+
+Kyanite Slab=藍晶石台階
+Kyanite Brick Slab=藍晶石磚台階
+Kyanite Block Slab=藍晶石塊台階
+Cracked Kyanite Brick Slab=裂紋藍晶石磚台階
+Cobbled Kyanite Slab=藍晶石碎石台階
+
+Lapis Lazuli Slab=青金石台階
+Lapis Lazuli Brick Slab=青金石磚台階
+Lapis Lazuli Block Slab=青金石塊台階
+Cracked Lapis Lazuli Brick Slab=裂紋青金石磚台階
+
+Lepidolite Slab=鋰雲母台階
+Lepidolite Brick Slab=鋰雲母磚台階
+Lepidolite Block Slab=鋰雲母塊台階
+Cracked Lepidolite Brick Slab=裂紋鋰雲母磚台階
+Cobbled Lepidolite Slab=鋰雲母碎石台階
+
+Blue Limestone Slab=藍石灰岩台階
+Blue Limestone Brick Slab=藍石灰岩磚台階
+Blue Limestone Block Slab=藍石灰岩塊台階
+Cracked Blue Limestone Brick Slab=裂紋藍石灰岩磚台階
+Cobbled Blue Limestone Slab=藍石灰岩碎石台階
+
+White Limestone Slab=白石灰岩台階
+White Limestone Brick Slab=白石灰岩磚台階
+White Limestone Block Slab=白石灰岩塊台階
+Cracked White Limestone Brick Slab=裂紋白石灰岩磚台階
+Cobbled White Limestone Slab=白石灰岩碎石台階
+
+Marble Slab=大理石台階
+Marble Brick Slab=大理石磚台階
+Marble Block Slab=大理石塊台階
+Cracked Marble Brick Slab=裂紋大理石磚台階
+Cobbled Marble Slab=大理石碎石台階
+
+Moonstone Slab=月光石台階
+Moonstone Brick Slab=月光石磚台階
+Moonstone Block Slab=月光石塊台階
+Cracked Moonstone Brick Slab=裂紋月光石磚台階
+
+Morion Quartz Slab=煙晶台階
+Morion Quartz Brick Slab=煙晶磚台階
+Morion Quartz Block Slab=煙晶塊台階
+Cracked Morion Quartz Brick Slab=裂紋煙晶磚台階
+
+Mudstone Slab=泥岩台階
+Cobbled Mudstone Slab=泥岩碎石台階
+Mudstone Brick Slab=泥岩磚台階
+Mudstone Block Slab=泥岩塊台階
+Cracked Mudstone Brick Slab=裂紋泥岩磚台階
+
+Prasiolite Slab=綠水晶台階
+Prasiolite Brick Slab=綠水晶磚台階
+Prasiolite Block Slab=綠水晶塊台階
+Cracked Prasiolite Brick Slab=裂紋綠水晶磚台階
+
+Pumice Slab=浮石台階
+Pumice Brick Slab=浮石磚台階
+Pumice Block Slab=浮石塊台階
+Cracked Pumice Brick Slab=裂紋浮石磚台階
+
+Pyrite Slab=黃鐵礦台階
+Pyrite Brick Slab=黃鐵礦磚台階
+Pyrite Block Slab=黃鐵礦塊台階
+Cracked Pyrite Brick Slab=裂紋黃鐵礦磚台階
+
+Quartz Slab=石英台階
+Quartz Brick Slab=石英磚台階
+Quartz Block Slab=石英塊台階
+Cracked Quartz Brick Slab=裂紋石英磚台階
+
+Rhodonite Slab=薔薇輝石台階
+Rhodonite Brick Slab=薔薇輝石磚台階
+Rhodonite Block Slab=薔薇輝石塊台階
+Cracked Rhodonite Brick Slab=裂紋薔薇輝石磚台階
+Cobbled Rhodonite Slab=薔薇輝石碎石台階
+
+Rose Quartz Slab=粉水晶台階
+Rose Quartz Brick Slab=粉水晶磚台階
+Rose Quartz Block Slab=粉水晶塊台階
+Cracked Rose Quartz Brick Slab=裂紋粉水晶磚台階
+
+Scoria Slab=火山渣台階
+Scoria Brick Slab=火山渣磚台階
+Scoria Block Slab=火山渣塊台階
+Cracked Scoria Brick Slab=裂紋火山渣磚台階
+Cobbled Scoria Slab=火山渣碎石台階
+
+Serpentine Slab=蛇紋石台階
+Cobbled Serpentine Slab=蛇紋石碎石台階
+Serpentine Brick Slab=蛇紋石磚台階
+Serpentine Block Slab=蛇紋石塊台階
+Cracked Serpentine Brick Slab=裂紋蛇紋石磚台階
+
+Shale Slab=頁岩台階
+Shale Brick Slab=頁岩磚台階
+Shale Block Slab=頁岩塊台階
+Cracked Shale Brick Slab=裂紋頁岩磚台階
+Cobbled Shale Slab=頁岩碎石台階
+
+Slate Slab=板岩台階
+Slate Brick Slab=板岩磚台階
+Slate Block Slab=板岩塊台階
+Cracked Slate Brick Slab=裂紋板岩磚台階
+Cobbled Slate Slab=板岩碎石台階
+Slate Tile Slab=板岩瓦片台階
+
+Smokey Quartz Slab=茶晶台階
+Smokey Quartz Brick Slab=茶晶磚台階
+Smokey Quartz Block Slab=茶晶塊台階
+Cracked Smokey Quartz Brick Slab=裂紋茶晶磚台階
+
+Soapstone Slab=皂石台階
+Soapstone Brick Slab=皂石磚台階
+Soapstone Block Slab=皂石塊台階
+Cracked Soapstone Brick Slab=裂紋皂石磚台階
+
+Sodalite Slab=方鈉石台階
+Cobbled Sodalite Slab=方鈉石碎石台階
+Sodalite Brick Slab=方鈉石磚台階
+Sodalite Block Slab=方鈉石塊台階
+Cracked Sodalite Brick Slab=裂紋方鈉石磚台階
+
+Sugilite Slab=舒俱來石台階
+Sugilite Brick Slab=舒俱來石磚台階
+Sugilite Block Slab=舒俱來石塊台階
+Cracked Sugilite Brick Slab=裂紋舒俱來石磚台階
+Cobbled Sugilite Slab=舒俱來石碎石台階
+
+Green Tourmaline Slab=綠碧璽台階
+Green Tourmaline Brick Slab=綠碧璽磚台階
+Green Tourmaline Block Slab=綠碧璽塊台階
+Cracked Green Tourmaline Brick Slab=裂紋綠碧璽磚台階
+
+Paraiba Tourmaline Slab=帕拉伊巴碧璽台階
+Paraiba Tourmaline Brick Slab=帕拉伊巴碧璽磚台階
+Paraiba Tourmaline Block Slab=帕拉伊巴碧璽塊台階
+Cracked Paraiba Tourmaline Brick Slab=裂紋帕拉伊巴碧璽磚台階
+
+Pink Tourmaline Slab=粉碧璽台階
+Pink Tourmaline Brick Slab=粉碧璽磚台階
+Pink Tourmaline Block Slab=粉碧璽塊台階
+Cracked Pink Tourmaline Brick Slab=裂紋粉碧璽磚台階
+
+Travertine Slab=石灰華台階
+Cobbled Travertine Slab=石灰華碎石台階
+Travertine Brick Slab=石灰華磚台階
+Travertine Block Slab=石灰華塊台階
+Cracked Travertine Brick Slab=裂紋石灰華磚台階
+
+Yellow Travertine Slab=黃石灰華台階
+Cobbled Yellow Travertine Slab=黃石灰華碎石台階
+Yellow Travertine Brick Slab=黃石灰華磚台階
+Yellow Travertine Block Slab=黃石灰華塊台階
+Cracked Yellow Travertine Brick Slab=裂紋黃石灰華磚台階
+
+Beige Tuff Slab=米色凝灰岩台階
+Cobbled Beige Tuff Slab=米色凝灰岩碎石台階
+Beige Tuff Block Slab=米色凝灰岩塊台階
+Beige Tuff Brick Slab=米色凝灰岩磚台階
+Cracked Beige Tuff Brick Slab=裂紋米色凝灰岩磚台階
+
+Grey Tuff Slab=灰凝灰岩台階
+Cobbled Grey Tuff Slab=灰凝灰岩碎石台階
+Grey Tuff Block Slab=灰凝灰岩塊台階
+Grey Tuff Brick Slab=灰凝灰岩磚台階
+Cracked Grey Tuff Brick Slab=裂紋灰凝灰岩磚台階
+
+Red Tuff Slab=紅凝灰岩台階
+Cobbled Red Tuff Slab=紅凝灰岩碎石台階
+Red Tuff Block Slab=紅凝灰岩塊台階
+Red Tuff Brick Slab=紅凝灰岩磚台階
+Cracked Red Tuff Brick Slab=裂紋紅凝灰岩磚台階
+
+Turquoise Slab=綠松石台階
+Turquoise Brick Slab=綠松石磚台階
+Turquoise Block Slab=綠松石塊台階
+Cracked Turquoise Brick Slab=裂紋綠松石磚台階
+Cobbled Turquoise Slab=綠松石碎石台階
+
+Vivianite Slab=藍鐵礦台階
+Vivianite Brick Slab=藍鐵礦磚台階
+Vivianite Block Slab=藍鐵礦塊台階
+Cracked Vivianite Brick Slab=裂紋藍鐵礦磚台階
+
+
+
+Aegirine Stair=霓石樓梯
+
+Blue Agate Stair=藍瑪瑙樓梯
+Gray Agate Stair=灰瑪瑙樓梯
+Green Agate Stair=綠瑪瑙樓梯
+Moss Agate Stair=苔蘚瑪瑙樓梯
+Orange Agate Stair=橙瑪瑙樓梯
+Purple Agate Stair=紫瑪瑙樓梯
+Red Agate Stair=紅瑪瑙樓梯
+
+Amazonite Stair=天河石樓梯
+Cobbled Amazonite Stair=天河石碎石樓梯
+Amazonite Brick Stair=天河石磚樓梯
+Amazonite Block Stair=天河石塊樓梯
+Cracked Amazonite Brick Stair=裂紋天河石磚樓梯
+
+Amber Stair=琥珀樓梯
+Amber Brick Stair=琥珀磚樓梯
+Amber Block Stair=琥珀塊樓梯
+Cracked Amber Brick Stair=裂紋琥珀磚樓梯
+
+Amethyst Stair=紫水晶樓梯
+Amethyst Brick Stair=紫水晶磚樓梯
+Amethyst Block Stair=紫水晶塊樓梯
+Cracked Amethyst Brick Stair=裂紋紫水晶磚樓梯
+
+Andesite Stair=安山岩樓梯
+Andesite Block Stair=安山岩塊樓梯
+Cobbled Andesite Stair=安山岩碎石樓梯
+Andesite Brick Stair=安山岩磚樓梯
+Cracked Andesite Brick Stair=裂紋安山岩磚樓梯
+
+Basalt Stair=玄武岩樓梯
+Basalt Block Stair=玄武岩塊樓梯
+Basalt Brick Stair=玄武岩磚樓梯
+Cracked Basalt Brick Stair=裂紋玄武岩磚樓梯
+Cobbled Basalt Stair=玄武岩碎石樓梯
+Basalt Tile Stair=玄武岩瓦片樓梯
+
+Black Moonstone Stair=黑月光石樓梯
+Black Moonstone Brick Stair=黑月光石磚樓梯
+Black Moonstone Block Stair=黑月光石塊樓梯
+Cracked Black Moonstone Brick Stair=裂紋黑月光石磚樓梯
+
+Calcite Stair=方解石樓梯
+Calcite Brick Stair=方解石磚樓梯
+Calcite Block Stair=方解石塊樓梯
+Cracked Calcite Brick Stair=裂紋方解石磚樓梯
+
+Grey Calcite Stair=灰方解石樓梯
+Grey Calcite Brick Stair=灰方解石磚樓梯
+Grey Calcite Block Stair=灰方解石塊樓梯
+Cracked Grey Calcite Brick Stair=裂紋灰方解石磚樓梯
+
+Orange Calcite Stair=橙方解石樓梯
+Orange Calcite Brick Stair=橙方解石磚樓梯
+Orange Calcite Block Stair=橙方解石塊樓梯
+Cracked Orange Calcite Brick Stair=裂紋橙方解石磚樓梯
+
+Carnotite Stair=釩鉀鈾礦樓梯
+Carnotite Brick Stair=釩鉀鈾礦磚樓梯
+Carnotite Block Stair=釩鉀鈾礦塊樓梯
+Cracked Carnotite Brick Stair=裂紋釩鉀鈾礦磚樓梯
+Cobbled Carnotite Stair=釩鉀鈾礦碎石樓梯
+
+Celestine Stair=天青石樓梯
+Celestine Brick Stair=天青石磚樓梯
+Celestine Block Stair=天青石塊樓梯
+Cracked Celestine Brick Stair=裂紋天青石磚樓梯
+
+Chalcanthite Stair=膽礬樓梯
+Chalcanthite Brick Stair=膽礬磚樓梯
+Chalcanthite Block Stair=膽礬塊樓梯
+Cracked Chalcanthite Brick Stair=裂紋膽礬磚樓梯
+Cobbled Chalcanthite Stair=膽礬碎石樓梯
+
+Chrysoprase Stair=綠玉髓樓梯
+Chrysoprase Brick Stair=綠玉髓磚樓梯
+Chrysoprase Block Stair=綠玉髓塊樓梯
+Cracked Chrysoprase Brick Stair=裂紋綠玉髓磚樓梯
+
+Citrine Stair=黃水晶樓梯
+Citrine Brick Stair=黃水晶磚樓梯
+Citrine Block Stair=黃水晶塊樓梯
+Cracked Citrine Brick Stair=裂紋黃水晶磚樓梯
+
+Covellite Stair=銅藍樓梯
+Covellite Brick Stair=銅藍磚樓梯
+Covellite Block Stair=銅藍塊樓梯
+Cracked Covellite Brick Stair=裂紋銅藍磚樓梯
+Cobbled Covellite Stair=銅藍碎石樓梯
+
+Crocoite Stair=紅鉛礦樓梯
+Crocoite Brick Stair=紅鉛礦磚樓梯
+Crocoite Block Stair=紅鉛礦塊樓梯
+Cracked Crocoite Brick Stair=裂紋紅鉛礦磚樓梯
+
+Diorite Stair=閃長岩樓梯
+Diorite Brick Stair=閃長岩磚樓梯
+Diorite Block Stair=閃長岩塊樓梯
+Cracked Diorite Brick Stair=裂紋閃長岩磚樓梯
+Cobbled Diorite Stair=閃長岩碎石樓梯
+
+Erythrite Stair=鈷華樓梯
+Erythrite Brick Stair=鈷華磚樓梯
+Erythrite Block Stair=鈷華塊樓梯
+Cracked Erythrite Brick Stair=裂紋鈷華磚樓梯
+
+Eudialite Stair=異性石樓梯
+Eudialite Brick Stair=異性石磚樓梯
+Eudialite Block Stair=異性石塊樓梯
+Cracked Eudialite Brick Stair=裂紋異性石磚樓梯
+
+Fluorite Stair=螢石樓梯
+Fluorite Brick Stair=螢石磚樓梯
+Fluorite Block Stair=螢石塊樓梯
+Cracked Fluorite Brick Stair=裂紋螢石磚樓梯
+
+Gabbro Stair=輝長岩樓梯
+Cobbled Gabbro Stair=輝長岩碎石樓梯
+Gabbro Brick Stair=輝長岩磚樓梯
+Gabbro Block Stair=輝長岩塊樓梯
+Cracked Gabbro Brick Stair=裂紋輝長岩磚樓梯
+
+Galena Stair=方鉛礦樓梯
+Galena Brick Stair=方鉛礦磚樓梯
+Galena Block Stair=方鉛礦塊樓梯
+Cracked Galena Brick Stair=裂紋方鉛礦磚樓梯
+
+Geyserite Stair=矽華樓梯
+Geyserite Block Stair=矽華塊樓梯
+Cobbled Geyserite Stair=矽華碎石樓梯
+Geyserite Brick Stair=矽華磚樓梯
+Cracked Geyserite Brick Stair=裂紋矽華磚樓梯
+
+Gneiss Stair=片麻岩樓梯
+Gneiss Block Stair=片麻岩塊樓梯
+Cobbled Gneiss Stair=片麻岩碎石樓梯
+Gneiss Brick Stair=片麻岩磚樓梯
+Cracked Gneiss Brick Stair=裂紋片麻岩磚樓梯
+
+Black Granite Stair=黑花崗岩樓梯
+Black Granite Brick Stair=黑花崗岩磚樓梯
+Black Granite Block Stair=黑花崗岩塊樓梯
+Cracked Black Granite Brick Stair=裂紋黑花崗岩磚樓梯
+Cobbled Black Granite Stair=黑花崗岩碎石樓梯
+
+Blue Granite Stair=藍花崗岩樓梯
+Blue Granite Brick Stair=藍花崗岩磚樓梯
+Blue Granite Block Stair=藍花崗岩塊樓梯
+Cracked Blue Granite Brick Stair=裂紋藍花崗岩磚樓梯
+Cobbled Blue Granite Stair=藍花崗岩碎石樓梯
+
+Gray Granite Stair=灰花崗岩樓梯
+Gray Granite Brick Stair=灰花崗岩磚樓梯
+Gray Granite Block Stair=灰花崗岩塊樓梯
+Cracked Gray Granite Brick Stair=裂紋灰花崗岩磚樓梯
+Cobbled Gray Granite Stair=灰花崗岩碎石樓梯
+
+Green Granite Stair=綠花崗岩樓梯
+Green Granite Brick Stair=綠花崗岩磚樓梯
+Green Granite Block Stair=綠花崗岩塊樓梯
+Cracked Green Granite Brick Stair=裂紋綠花崗岩磚樓梯
+Cobbled Green Granite Stair=綠花崗岩碎石樓梯
+
+Pink Granite Stair=粉花崗岩樓梯
+Pink Granite Brick Stair=粉花崗岩磚樓梯
+Pink Granite Block Stair=粉花崗岩塊樓梯
+Cracked Pink Granite Brick Stair=裂紋粉花崗岩磚樓梯
+Cobbled Pink Granite Stair=粉花崗岩碎石樓梯
+
+Red Granite Stair=紅花崗岩樓梯
+Red Granite Brick Stair=紅花崗岩磚樓梯
+Red Granite Block Stair=紅花崗岩塊樓梯
+Cracked Red Granite Brick Stair=裂紋紅花崗岩磚樓梯
+Cobbled Red Granite Stair=紅花崗岩碎石樓梯
+
+White Granite Stair=白花崗岩樓梯
+White Granite Brick Stair=白花崗岩磚樓梯
+White Granite Block Stair=白花崗岩塊樓梯
+Cracked White Granite Brick Stair=裂紋白花崗岩磚樓梯
+Cobbled White Granite Stair=白花崗岩碎石樓梯
+
+Yellow Granite Stair=黃花崗岩樓梯
+Yellow Granite Brick Stair=黃花崗岩磚樓梯
+Yellow Granite Block Stair=黃花崗岩塊樓梯
+Cracked Yellow Granite Brick Stair=裂紋黃花崗岩磚樓梯
+Cobbled Yellow Granite Stair=黃花崗岩碎石樓梯
+
+Heliodor Stair=金綠柱石樓梯
+Heliodor Brick Stair=金綠柱石磚樓梯
+Heliodor Block Stair=金綠柱石塊樓梯
+Cracked Heliodor Brick Stair=裂紋金綠柱石磚樓梯
+
+Howlite Stair=矽硼鈣石樓梯
+Howlite Brick Stair=矽硼鈣石磚樓梯
+Howlite Block Stair=矽硼鈣石塊樓梯
+Cracked Howlite Brick Stair=裂紋矽硼鈣石磚樓梯
+Cobbled Howlite Stair=矽硼鈣石碎石樓梯
+
+Ilvaite Stair=黑柱石樓梯
+Ilvaite Brick Stair=黑柱石磚樓梯
+Ilvaite Block Stair=黑柱石塊樓梯
+Cracked Ilvaite Brick Stair=裂紋黑柱石磚樓梯
+Cobbled Ilvaite Stair=黑柱石碎石樓梯
+
+Jade Stair=玉石樓梯
+Jade Brick Stair=玉石磚樓梯
+Jade Block Stair=玉石塊樓梯
+Cracked Jade Brick Stair=裂紋玉石磚樓梯
+Cobbled Jade Stair=玉石碎石樓梯
+
+Red Jasper Stair=紅碧玉樓梯
+Red Jasper Brick Stair=紅碧玉磚樓梯
+Red Jasper Block Stair=紅碧玉塊樓梯
+Cracked Red Jasper Brick Stair=裂紋紅碧玉磚樓梯
+Cobbled Red Jasper Stair=紅碧玉碎石樓梯
+
+Kyanite Stair=藍晶石樓梯
+Kyanite Brick Stair=藍晶石磚樓梯
+Kyanite Block Stair=藍晶石塊樓梯
+Cracked Kyanite Brick Stair=裂紋藍晶石磚樓梯
+Cobbled Kyanite Stair=藍晶石碎石樓梯
+
+Lapis Lazuli Stair=青金石樓梯
+Lapis Lazuli Brick Stair=青金石磚樓梯
+Lapis Lazuli Block Stair=青金石塊樓梯
+Cracked Lapis Lazuli Brick Stair=裂紋青金石磚樓梯
+
+Lepidolite Stair=鋰雲母樓梯
+Lepidolite Brick Stair=鋰雲母磚樓梯
+Lepidolite Block Stair=鋰雲母塊樓梯
+Cracked Lepidolite Brick Stair=裂紋鋰雲母磚樓梯
+Cobbled Lepidolite Stair=鋰雲母碎石樓梯
+
+Blue Limestone Stair=藍石灰岩樓梯
+Blue Limestone Brick Stair=藍石灰岩磚樓梯
+Blue Limestone Block Stair=藍石灰岩塊樓梯
+Cracked Blue Limestone Brick Stair=裂紋藍石灰岩磚樓梯
+Cobbled Blue Limestone Stair=藍石灰岩碎石樓梯
+
+White Limestone Stair=白石灰岩樓梯
+White Limestone Brick Stair=白石灰岩磚樓梯
+White Limestone Block Stair=白石灰岩塊樓梯
+Cracked White Limestone Brick Stair=裂紋白石灰岩磚樓梯
+Cobbled White Limestone Stair=白石灰岩碎石樓梯
+
+Marble Stair=大理石樓梯
+Marble Brick Stair=大理石磚樓梯
+Marble Block Stair=大理石塊樓梯
+Cracked Marble Brick Stair=裂紋大理石磚樓梯
+Cobbled Marble Stair=大理石碎石樓梯
+
+Moonstone Stair=月光石樓梯
+Moonstone Brick Stair=月光石磚樓梯
+Moonstone Block Stair=月光石塊樓梯
+Cracked Moonstone Brick Stair=裂紋月光石磚樓梯
+
+Morion Quartz Stair=煙晶樓梯
+Morion Quartz Brick Stair=煙晶磚樓梯
+Morion Quartz Block Stair=煙晶塊樓梯
+Cracked Morion Quartz Brick Stair=裂紋煙晶磚樓梯
+
+Mudstone Stair=泥岩樓梯
+Cobbled Mudstone Stair=泥岩碎石樓梯
+Mudstone Brick Stair=泥岩磚樓梯
+Mudstone Block Stair=泥岩塊樓梯
+Cracked Mudstone Brick Stair=裂紋泥岩磚樓梯
+
+Prasiolite Stair=綠水晶樓梯
+Prasiolite Brick Stair=綠水晶磚樓梯
+Prasiolite Block Stair=綠水晶塊樓梯
+Cracked Prasiolite Brick Stair=裂紋綠水晶磚樓梯
+
+Pumice Stair=浮石樓梯
+Pumice Brick Stair=浮石磚樓梯
+Pumice Block Stair=浮石塊樓梯
+Cracked Pumice Brick Stair=裂紋浮石磚樓梯
+
+Pyrite Stair=黃鐵礦樓梯
+Pyrite Brick Stair=黃鐵礦磚樓梯
+Pyrite Block Stair=黃鐵礦塊樓梯
+Cracked Pyrite Brick Stair=裂紋黃鐵礦磚樓梯
+
+Quartz Stair=石英樓梯
+Quartz Brick Stair=石英磚樓梯
+Quartz Block Stair=石英塊樓梯
+Cracked Quartz Brick Stair=裂紋石英磚樓梯
+
+Rhodonite Stair=薔薇輝石樓梯
+Rhodonite Brick Stair=薔薇輝石磚樓梯
+Rhodonite Block Stair=薔薇輝石塊樓梯
+Cracked Rhodonite Brick Stair=裂紋薔薇輝石磚樓梯
+Cobbled Rhodonite Stair=薔薇輝石碎石樓梯
+
+Rose Quartz Stair=粉水晶樓梯
+Rose Quartz Brick Stair=粉水晶磚樓梯
+Rose Quartz Block Stair=粉水晶塊樓梯
+Cracked Rose Quartz Brick Stair=裂紋粉水晶磚樓梯
+
+Scoria Stair=火山渣樓梯
+Scoria Brick Stair=火山渣磚樓梯
+Scoria Block Stair=火山渣塊樓梯
+Cracked Scoria Brick Stair=裂紋火山渣磚樓梯
+Cobbled Scoria Stair=火山渣碎石樓梯
+
+Serpentine Stair=蛇紋石樓梯
+Cobbled Serpentine Stair=蛇紋石碎石樓梯
+Serpentine Brick Stair=蛇紋石磚樓梯
+Serpentine Block Stair=蛇紋石塊樓梯
+Cracked Serpentine Brick Stair=裂紋蛇紋石磚樓梯
+
+Shale Stair=頁岩樓梯
+Shale Brick Stair=頁岩磚樓梯
+Shale Block Stair=頁岩塊樓梯
+Cracked Shale Brick Stair=裂紋頁岩磚樓梯
+Cobbled Shale Stair=頁岩碎石樓梯
+
+Slate Stair=板岩樓梯
+Slate Brick Stair=板岩磚樓梯
+Slate Block Stair=板岩塊樓梯
+Cracked Slate Brick Stair=裂紋板岩磚樓梯
+Cobbled Slate Stair=板岩碎石樓梯
+Slate Tile Stair=板岩瓦片樓梯
+
+Smokey Quartz Stair=茶晶樓梯
+Smokey Quartz Brick Stair=茶晶磚樓梯
+Smokey Quartz Block Stair=茶晶塊樓梯
+Cracked Smokey Quartz Brick Stair=裂紋茶晶磚樓梯
+
+Soapstone Stair=皂石樓梯
+Soapstone Brick Stair=皂石磚樓梯
+Soapstone Block Stair=皂石塊樓梯
+Cracked Soapstone Brick Stair=裂紋皂石磚樓梯
+
+Sodalite Stair=方鈉石樓梯
+Cobbled Sodalite Stair=方鈉石碎石樓梯
+Sodalite Brick Stair=方鈉石磚樓梯
+Sodalite Block Stair=方鈉石塊樓梯
+Cracked Sodalite Brick Stair=裂紋方鈉石磚樓梯
+
+Sugilite Stair=舒俱來石樓梯
+Sugilite Brick Stair=舒俱來石磚樓梯
+Sugilite Block Stair=舒俱來石塊樓梯
+Cracked Sugilite Brick Stair=裂紋舒俱來石磚樓梯
+Cobbled Sugilite Stair=舒俱來石碎石樓梯
+
+Green Tourmaline Stair=綠碧璽樓梯
+Green Tourmaline Brick Stair=綠碧璽磚樓梯
+Green Tourmaline Block Stair=綠碧璽塊樓梯
+Cracked Green Tourmaline Brick Stair=裂紋綠碧璽磚樓梯
+
+Paraiba Tourmaline Stair=帕拉伊巴碧璽樓梯
+Paraiba Tourmaline Brick Stair=帕拉伊巴碧璽磚樓梯
+Paraiba Tourmaline Block Stair=帕拉伊巴碧璽塊樓梯
+Cracked Paraiba Tourmaline Brick Stair=裂紋帕拉伊巴碧璽磚樓梯
+
+Pink Tourmaline Stair=粉碧璽樓梯
+Pink Tourmaline Brick Stair=粉碧璽磚樓梯
+Pink Tourmaline Block Stair=粉碧璽塊樓梯
+Cracked Pink Tourmaline Brick Stair=裂紋粉碧璽磚樓梯
+
+Travertine Stair=石灰華樓梯
+Cobbled Travertine Stair=石灰華碎石樓梯
+Travertine Brick Stair=石灰華磚樓梯
+Travertine Block Stair=石灰華塊樓梯
+Cracked Travertine Brick Stair=裂紋石灰華磚樓梯
+
+Yellow Travertine Stair=黃石灰華樓梯
+Cobbled Yellow Travertine Stair=黃石灰華碎石樓梯
+Yellow Travertine Brick Stair=黃石灰華磚樓梯
+Yellow Travertine Block Stair=黃石灰華塊樓梯
+Cracked Yellow Travertine Brick Stair=裂紋黃石灰華磚樓梯
+
+Beige Tuff Stair=米色凝灰岩樓梯
+Beige Tuff Brick Stair=米色凝灰岩磚樓梯
+Beige Tuff Block Stair=米色凝灰岩塊樓梯
+Cracked Beige Tuff Brick Stair=裂紋米色凝灰岩磚樓梯
+Cobbled Beige Tuff Stair=米色凝灰岩碎石樓梯
+
+Grey Tuff Stair=灰凝灰岩樓梯
+Grey Tuff Brick Stair=灰凝灰岩磚樓梯
+Grey Tuff Block Stair=灰凝灰岩塊樓梯
+Cracked Grey Tuff Brick Stair=裂紋灰凝灰岩磚樓梯
+Cobbled Grey Tuff Stair=灰凝灰岩碎石樓梯
+
+Red Tuff Stair=紅凝灰岩樓梯
+Red Tuff Brick Stair=紅凝灰岩磚樓梯
+Red Tuff Block Stair=紅凝灰岩塊樓梯
+Cracked Red Tuff Brick Stair=裂紋紅凝灰岩磚樓梯
+Cobbled Red Tuff Stair=紅凝灰岩碎石樓梯
+
+Turquoise Stair=綠松石樓梯
+Turquoise Brick Stair=綠松石磚樓梯
+Turquoise Block Stair=綠松石塊樓梯
+Cracked Turquoise Brick Stair=裂紋綠松石磚樓梯
+Cobbled Turquoise Stair=綠松石碎石樓梯
+
+Vivianite Stair=藍鐵礦樓梯
+Vivianite Brick Stair=藍鐵礦磚樓梯
+Vivianite Block Stair=藍鐵礦塊樓梯
+Cracked Vivianite Brick Stair=裂紋藍鐵礦磚樓梯
+
+
+
+Inner Aegirine Stair=霓石內角樓梯
+
+Inner Blue Agate Stair=藍瑪瑙內角樓梯
+Inner Gray Agate Stair=灰瑪瑙內角樓梯
+Inner Green Agate Stair=綠瑪瑙內角樓梯
+Inner Moss Agate Stair=苔蘚瑪瑙內角樓梯
+Inner Orange Agate Stair=橙瑪瑙內角樓梯
+Inner Purple Agate Stair=紫瑪瑙內角樓梯
+Inner Red Agate Stair=紅瑪瑙內角樓梯
+
+Inner Amazonite Stair=天河石內角樓梯
+Inner Cobbled Amazonite Stair=天河石碎石內角樓梯
+Inner Amazonite Brick Stair=天河石磚內角樓梯
+Inner Amazonite Block Stair=天河石塊內角樓梯
+Inner Cracked Amazonite Brick Stair=裂紋天河石磚內角樓梯
+
+Inner Amber Stair=琥珀內角樓梯
+Inner Amber Brick Stair=琥珀磚內角樓梯
+Inner Amber Block Stair=琥珀塊內角樓梯
+Inner Cracked Amber Brick Stair=裂紋琥珀磚內角樓梯
+
+Inner Amethyst Stair=紫水晶內角樓梯
+Inner Amethyst Brick Stair=紫水晶磚內角樓梯
+Inner Amethyst Block Stair=紫水晶塊內角樓梯
+Inner Cracked Amethyst Brick Stair=裂紋紫水晶磚內角樓梯
+
+Inner Andesite Stair=安山岩內角樓梯
+Inner Andesite Block Stair=安山岩塊內角樓梯
+Inner Andesite Brick Stair=安山岩磚內角樓梯
+Inner Cracked Andesite Brick Stair=裂紋安山岩磚內角樓梯
+Inner Cobbled Andesite Stair=安山岩碎石內角樓梯
+
+Inner Basalt Stair=玄武岩內角樓梯
+Inner Basalt Block Stair=玄武岩塊內角樓梯
+Inner Basalt Brick Stair=玄武岩磚內角樓梯
+Inner Cracked Basalt Brick Stair=裂紋玄武岩磚內角樓梯
+Inner Cobbled Basalt Stair=玄武岩碎石內角樓梯
+Inner Basalt Tile Stair=玄武岩瓦片內角樓梯
+
+Inner Black Moonstone Stair=黑月光石內角樓梯
+Inner Black Moonstone Brick Stair=黑月光石磚內角樓梯
+Inner Black Moonstone Block Stair=黑月光石塊內角樓梯
+Inner Cracked Black Moonstone Brick Stair=裂紋黑月光石磚內角樓梯
+
+Inner Calcite Stair=方解石內角樓梯
+Inner Calcite Brick Stair=方解石磚內角樓梯
+Inner Calcite Block Stair=方解石塊內角樓梯
+Inner Cracked Calcite Brick Stair=裂紋方解石磚內角樓梯
+
+Inner Grey Calcite Stair=灰方解石內角樓梯
+Inner Grey Calcite Brick Stair=灰方解石磚內角樓梯
+Inner Grey Calcite Block Stair=灰方解石塊內角樓梯
+Inner Cracked Grey Calcite Brick Stair=裂紋灰方解石磚內角樓梯
+
+Inner Orange Calcite Stair=橙方解石內角樓梯
+Inner Orange Calcite Brick Stair=橙方解石磚內角樓梯
+Inner Orange Calcite Block Stair=橙方解石塊內角樓梯
+Inner Cracked Orange Calcite Brick Stair=裂紋橙方解石磚內角樓梯
+
+Inner Carnotite Stair=釩鉀鈾礦內角樓梯
+Inner Carnotite Brick Stair=釩鉀鈾礦磚內角樓梯
+Inner Carnotite Block Stair=釩鉀鈾礦塊內角樓梯
+Inner Cracked Carnotite Brick Stair=裂紋釩鉀鈾礦磚內角樓梯
+Inner Cobbled Carnotite Stair=釩鉀鈾礦碎石內角樓梯
+
+Inner Celestine Stair=天青石內角樓梯
+Inner Celestine Brick Stair=天青石磚內角樓梯
+Inner Celestine Block Stair=天青石塊內角樓梯
+Inner Cracked Celestine Brick Stair=裂紋天青石磚內角樓梯
+
+Inner Chalcanthite Stair=膽礬內角樓梯
+Inner Chalcanthite Brick Stair=膽礬磚內角樓梯
+Inner Chalcanthite Block Stair=膽礬塊內角樓梯
+Inner Cracked Chalcanthite Brick Stair=裂紋膽礬磚內角樓梯
+Inner Cobbled Chalcanthite Stair=膽礬碎石內角樓梯
+
+Inner Chrysoprase Stair=綠玉髓內角樓梯
+Inner Chrysoprase Brick Stair=綠玉髓磚內角樓梯
+Inner Chrysoprase Block Stair=綠玉髓塊內角樓梯
+Inner Cracked Chrysoprase Brick Stair=裂紋綠玉髓磚內角樓梯
+
+Inner Citrine Stair=黃水晶內角樓梯
+Inner Citrine Brick Stair=黃水晶磚內角樓梯
+Inner Citrine Block Stair=黃水晶塊內角樓梯
+Inner Cracked Citrine Brick Stair=裂紋黃水晶磚內角樓梯
+
+Inner Covellite Stair=銅藍內角樓梯
+Inner Covellite Brick Stair=銅藍磚內角樓梯
+Inner Covellite Block Stair=銅藍塊內角樓梯
+Inner Cracked Covellite Brick Stair=裂紋銅藍磚內角樓梯
+Inner Cobbled Covellite Stair=銅藍碎石內角樓梯
+
+Inner Crocoite Stair=紅鉛礦內角樓梯
+Inner Crocoite Brick Stair=紅鉛礦磚內角樓梯
+Inner Crocoite Block Stair=紅鉛礦塊內角樓梯
+Inner Cracked Crocoite Brick Stair=裂紋紅鉛礦磚內角樓梯
+
+Inner Diorite Stair=閃長岩內角樓梯
+Inner Diorite Brick Stair=閃長岩磚內角樓梯
+Inner Diorite Block Stair=閃長岩塊內角樓梯
+Inner Cracked Diorite Brick Stair=裂紋閃長岩磚內角樓梯
+Inner Cobbled Diorite Stair=閃長岩碎石內角樓梯
+
+Inner Erythrite Stair=鈷華內角樓梯
+Inner Erythrite Brick Stair=鈷華磚內角樓梯
+Inner Erythrite Block Stair=鈷華塊內角樓梯
+Inner Cracked Erythrite Brick Stair=裂紋鈷華磚內角樓梯
+
+Inner Eudialite Stair=異性石內角樓梯
+Inner Eudialite Brick Stair=異性石磚內角樓梯
+Inner Eudialite Block Stair=異性石塊內角樓梯
+Inner Cracked Eudialite Brick Stair=裂紋異性石磚內角樓梯
+
+Inner Fluorite Stair=螢石內角樓梯
+Inner Fluorite Brick Stair=螢石磚內角樓梯
+Inner Fluorite Block Stair=螢石塊內角樓梯
+Inner Cracked Fluorite Brick Stair=裂紋螢石磚內角樓梯
+
+Inner Gabbro Stair=輝長岩內角樓梯
+Inner Cobbled Gabbro Stair=輝長岩碎石內角樓梯
+Inner Gabbro Brick Stair=輝長岩磚內角樓梯
+Inner Gabbro Block Stair=輝長岩塊內角樓梯
+Inner Cracked Gabbro Brick Stair=裂紋輝長岩磚內角樓梯
+
+Inner Galena Stair=方鉛礦內角樓梯
+Inner Galena Brick Stair=方鉛礦磚內角樓梯
+Inner Galena Block Stair=方鉛礦塊內角樓梯
+Inner Cracked Galena Brick Stair=裂紋方鉛礦磚內角樓梯
+
+Inner Geyserite Stair=矽華內角樓梯
+Inner Geyserite Block Stair=矽華塊內角樓梯
+Inner Cobbled Geyserite Stair=矽華碎石內角樓梯
+Inner Geyserite Brick Stair=矽華磚內角樓梯
+Inner Cracked Geyserite Brick Stair=裂紋矽華磚內角樓梯
+
+Inner Gneiss Stair=片麻岩內角樓梯
+Inner Gneiss Block Stair=片麻岩塊內角樓梯
+Inner Cobbled Gneiss Stair=片麻岩碎石內角樓梯
+Inner Gneiss Brick Stair=片麻岩磚內角樓梯
+Inner Cracked Gneiss Brick Stair=裂紋片麻岩磚內角樓梯
+
+Inner Black Granite Stair=黑花崗岩內角樓梯
+Inner Black Granite Brick Stair=黑花崗岩磚內角樓梯
+Inner Black Granite Block Stair=黑花崗岩塊內角樓梯
+Inner Cracked Black Granite Brick Stair=裂紋黑花崗岩磚內角樓梯
+Inner Cobbled Black Granite Stair=黑花崗岩碎石內角樓梯
+
+Inner Blue Granite Stair=藍花崗岩內角樓梯
+Inner Blue Granite Brick Stair=藍花崗岩磚內角樓梯
+Inner Blue Granite Block Stair=藍花崗岩塊內角樓梯
+Inner Cracked Blue Granite Brick Stair=裂紋藍花崗岩磚內角樓梯
+Inner Cobbled Blue Granite Stair=藍花崗岩碎石內角樓梯
+
+Inner Gray Granite Stair=灰花崗岩內角樓梯
+Inner Gray Granite Brick Stair=灰花崗岩磚內角樓梯
+Inner Gray Granite Block Stair=灰花崗岩塊內角樓梯
+Inner Cracked Gray Granite Brick Stair=裂紋灰花崗岩磚內角樓梯
+Inner Cobbled Gray Granite Stair=灰花崗岩碎石內角樓梯
+
+Inner Green Granite Stair=綠花崗岩內角樓梯
+Inner Green Granite Brick Stair=綠花崗岩磚內角樓梯
+Inner Green Granite Block Stair=綠花崗岩塊內角樓梯
+Inner Cracked Green Granite Brick Stair=裂紋綠花崗岩磚內角樓梯
+Inner Cobbled Green Granite Stair=綠花崗岩碎石內角樓梯
+
+Inner Pink Granite Stair=粉花崗岩內角樓梯
+Inner Pink Granite Brick Stair=粉花崗岩磚內角樓梯
+Inner Pink Granite Block Stair=粉花崗岩塊內角樓梯
+Inner Cracked Pink Granite Brick Stair=裂紋粉花崗岩磚內角樓梯
+Inner Cobbled Pink Granite Stair=粉花崗岩碎石內角樓梯
+
+Inner Red Granite Stair=紅花崗岩內角樓梯
+Inner Red Granite Brick Stair=紅花崗岩磚內角樓梯
+Inner Red Granite Block Stair=紅花崗岩塊內角樓梯
+Inner Cracked Red Granite Brick Stair=裂紋紅花崗岩磚內角樓梯
+Inner Cobbled Red Granite Stair=紅花崗岩碎石內角樓梯
+
+Inner White Granite Stair=白花崗岩內角樓梯
+Inner White Granite Brick Stair=白花崗岩磚內角樓梯
+Inner White Granite Block Stair=白花崗岩塊內角樓梯
+Inner Cracked White Granite Brick Stair=裂紋白花崗岩磚內角樓梯
+Inner Cobbled White Granite Stair=白花崗岩碎石內角樓梯
+
+Inner Yellow Granite Stair=黃花崗岩內角樓梯
+Inner Yellow Granite Brick Stair=黃花崗岩磚內角樓梯
+Inner Yellow Granite Block Stair=黃花崗岩塊內角樓梯
+Inner Cracked Yellow Granite Brick Stair=裂紋黃花崗岩磚內角樓梯
+Inner Cobbled Yellow Granite Stair=黃花崗岩碎石內角樓梯
+
+Inner Heliodor Stair=金綠柱石內角樓梯
+Inner Heliodor Brick Stair=金綠柱石磚內角樓梯
+Inner Heliodor Block Stair=金綠柱石塊內角樓梯
+Inner Cracked Heliodor Brick Stair=裂紋金綠柱石磚內角樓梯
+
+Inner Howlite Stair=矽硼鈣石內角樓梯
+Inner Howlite Brick Stair=矽硼鈣石磚內角樓梯
+Inner Howlite Block Stair=矽硼鈣石塊內角樓梯
+Inner Cracked Howlite Brick Stair=裂紋矽硼鈣石磚內角樓梯
+Inner Cobbled Howlite Stair=矽硼鈣石碎石內角樓梯
+
+Inner Ilvaite Stair=黑柱石內角樓梯
+Inner Ilvaite Brick Stair=黑柱石磚內角樓梯
+Inner Ilvaite Block Stair=黑柱石塊內角樓梯
+Inner Cracked Ilvaite Brick Stair=裂紋黑柱石磚內角樓梯
+Inner Cobbled Ilvaite Stair=黑柱石碎石內角樓梯
+
+Inner Jade Stair=玉石內角樓梯
+Inner Jade Brick Stair=玉石磚內角樓梯
+Inner Jade Block Stair=玉石塊內角樓梯
+Inner Cracked Jade Brick Stair=裂紋玉石磚內角樓梯
+Inner Cobbled Jade Stair=玉石碎石內角樓梯
+
+Inner Red Jasper Stair=紅碧玉內角樓梯
+Inner Red Jasper Brick Stair=紅碧玉磚內角樓梯
+Inner Red Jasper Block Stair=紅碧玉塊內角樓梯
+Inner Cracked Red Jasper Brick Stair=裂紋紅碧玉磚內角樓梯
+Inner Cobbled Red Jasper Stair=紅碧玉碎石內角樓梯
+
+Inner Kyanite Stair=藍晶石內角樓梯
+Inner Kyanite Brick Stair=藍晶石磚內角樓梯
+Inner Kyanite Block Stair=藍晶石塊內角樓梯
+Inner Cracked Kyanite Brick Stair=裂紋藍晶石磚內角樓梯
+Inner Cobbled Kyanite Stair=藍晶石碎石內角樓梯
+
+Inner Lapis Lazuli Stair=青金石內角樓梯
+Inner Lapis Lazuli Brick Stair=青金石磚內角樓梯
+Inner Lapis Lazuli Block Stair=青金石塊內角樓梯
+Inner Cracked Lapis Lazuli Brick Stair=裂紋青金石磚內角樓梯
+
+Inner Lepidolite Stair=鋰雲母內角樓梯
+Inner Lepidolite Brick Stair=鋰雲母磚內角樓梯
+Inner Lepidolite Block Stair=鋰雲母塊內角樓梯
+Inner Cracked Lepidolite Brick Stair=裂紋鋰雲母磚內角樓梯
+Inner Cobbled Lepidolite Stair=鋰雲母碎石內角樓梯
+
+Inner Blue Limestone Stair=藍石灰岩內角樓梯
+Inner Blue Limestone Brick Stair=藍石灰岩磚內角樓梯
+Inner Blue Limestone Block Stair=藍石灰岩塊內角樓梯
+Inner Cracked Blue Limestone Brick Stair=裂紋藍石灰岩磚內角樓梯
+Inner Cobbled Blue Limestone Stair=藍石灰岩碎石內角樓梯
+
+Inner White Limestone Stair=白石灰岩內角樓梯
+Inner White Limestone Brick Stair=白石灰岩磚內角樓梯
+Inner White Limestone Block Stair=白石灰岩塊內角樓梯
+Inner Cracked White Limestone Brick Stair=裂紋白石灰岩磚內角樓梯
+Inner Cobbled White Limestone Stair=白石灰岩碎石內角樓梯
+
+Inner Marble Stair=大理石內角樓梯
+Inner Marble Brick Stair=大理石磚內角樓梯
+Inner Marble Block Stair=大理石塊內角樓梯
+Inner Cracked Marble Brick Stair=裂紋大理石磚內角樓梯
+Inner Cobbled Marble Stair=大理石碎石內角樓梯
+
+Inner Moonstone Stair=月光石內角樓梯
+Inner Moonstone Brick Stair=月光石磚內角樓梯
+Inner Moonstone Block Stair=月光石塊內角樓梯
+Inner Cracked Moonstone Brick Stair=裂紋月光石磚內角樓梯
+
+Inner Morion Quartz Stair=煙晶內角樓梯
+Inner Morion Quartz Brick Stair=煙晶磚內角樓梯
+Inner Morion Quartz Block Stair=煙晶塊內角樓梯
+Inner Cracked Morion Quartz Brick Stair=裂紋煙晶磚內角樓梯
+
+Inner Mudstone Stair=泥岩內角樓梯
+Inner Cobbled Mudstone Stair=泥岩碎石內角樓梯
+Inner Mudstone Brick Stair=泥岩磚內角樓梯
+Inner Mudstone Block Stair=泥岩塊內角樓梯
+Inner Cracked Mudstone Brick Stair=裂紋泥岩磚內角樓梯
+
+Inner Prasiolite Stair=綠水晶內角樓梯
+Inner Prasiolite Brick Stair=綠水晶磚內角樓梯
+Inner Prasiolite Block Stair=綠水晶塊內角樓梯
+Inner Cracked Prasiolite Brick Stair=裂紋綠水晶磚內角樓梯
+
+Inner Pumice Stair=浮石內角樓梯
+Inner Pumice Brick Stair=浮石磚內角樓梯
+Inner Pumice Block Stair=浮石塊內角樓梯
+Inner Cracked Pumice Brick Stair=裂紋浮石磚內角樓梯
+
+Inner Pyrite Stair=黃鐵礦內角樓梯
+Inner Pyrite Brick Stair=黃鐵礦磚內角樓梯
+Inner Pyrite Block Stair=黃鐵礦塊內角樓梯
+Inner Cracked Pyrite Brick Stair=裂紋黃鐵礦磚內角樓梯
+
+Inner Quartz Stair=石英內角樓梯
+Inner Quartz Brick Stair=石英磚內角樓梯
+Inner Quartz Block Stair=石英塊內角樓梯
+Inner Cracked Quartz Brick Stair=裂紋石英磚內角樓梯
+
+Inner Rhodonite Stair=薔薇輝石內角樓梯
+Inner Rhodonite Brick Stair=薔薇輝石磚內角樓梯
+Inner Rhodonite Block Stair=薔薇輝石塊內角樓梯
+Inner Cracked Rhodonite Brick Stair=裂紋薔薇輝石磚內角樓梯
+Inner Cobbled Rhodonite Stair=薔薇輝石碎石內角樓梯
+
+Inner Rose Quartz Stair=粉水晶內角樓梯
+Inner Rose Quartz Brick Stair=粉水晶磚內角樓梯
+Inner Rose Quartz Block Stair=粉水晶塊內角樓梯
+Inner Cracked Rose Quartz Brick Stair=裂紋粉水晶磚內角樓梯
+
+Inner Scoria Stair=火山渣內角樓梯
+Inner Scoria Brick Stair=火山渣磚內角樓梯
+Inner Scoria Block Stair=火山渣塊內角樓梯
+Inner Cracked Scoria Brick Stair=裂紋火山渣磚內角樓梯
+Inner Cobbled Scoria Stair=火山渣碎石內角樓梯
+
+Inner Serpentine Stair=蛇紋石內角樓梯
+Inner Cobbled Serpentine Stair=蛇紋石碎石內角樓梯
+Inner Serpentine Brick Stair=蛇紋石磚內角樓梯
+Inner Serpentine Block Stair=蛇紋石塊內角樓梯
+Inner Cracked Serpentine Brick Stair=裂紋蛇紋石磚內角樓梯
+
+Inner Shale Stair=頁岩內角樓梯
+Inner Shale Brick Stair=頁岩磚內角樓梯
+Inner Shale Block Stair=頁岩塊內角樓梯
+Inner Cracked Shale Brick Stair=裂紋頁岩磚內角樓梯
+Inner Cobbled Shale Stair=頁岩碎石內角樓梯
+
+Inner Slate Stair=板岩內角樓梯
+Inner Slate Brick Stair=板岩磚內角樓梯
+Inner Slate Block Stair=板岩塊內角樓梯
+Inner Cracked Slate Brick Stair=裂紋板岩磚內角樓梯
+Inner Cobbled Slate Stair=板岩碎石內角樓梯
+Inner Slate Tile Stair=板岩瓦片內角樓梯
+
+Inner Smokey Quartz Stair=茶晶內角樓梯
+Inner Smokey Quartz Brick Stair=茶晶磚內角樓梯
+Inner Smokey Quartz Block Stair=茶晶塊內角樓梯
+Inner Cracked Smokey Quartz Brick Stair=裂紋茶晶磚內角樓梯
+
+Inner Soapstone Stair=皂石內角樓梯
+Inner Soapstone Brick Stair=皂石磚內角樓梯
+Inner Soapstone Block Stair=皂石塊內角樓梯
+Inner Cracked Soapstone Brick Stair=裂紋皂石磚內角樓梯
+
+Inner Sodalite Stair=方鈉石內角樓梯
+Inner Cobbled Sodalite Stair=方鈉石碎石內角樓梯
+Inner Sodalite Brick Stair=方鈉石磚內角樓梯
+Inner Sodalite Block Stair=方鈉石塊內角樓梯
+Inner Cracked Sodalite Brick Stair=裂紋方鈉石磚內角樓梯
+
+Inner Sugilite Stair=舒俱來石內角樓梯
+Inner Sugilite Brick Stair=舒俱來石磚內角樓梯
+Inner Sugilite Block Stair=舒俱來石塊內角樓梯
+Inner Cracked Sugilite Brick Stair=裂紋舒俱來石磚內角樓梯
+Inner Cobbled Sugilite Stair=舒俱來石碎石內角樓梯
+
+Inner Green Tourmaline Stair=綠碧璽內角樓梯
+Inner Green Tourmaline Brick Stair=綠碧璽磚內角樓梯
+Inner Green Tourmaline Block Stair=綠碧璽塊內角樓梯
+Inner Cracked Green Tourmaline Brick Stair=裂紋綠碧璽磚內角樓梯
+
+Inner Paraiba Tourmaline Stair=帕拉伊巴碧璽內角樓梯
+Inner Paraiba Tourmaline Brick Stair=帕拉伊巴碧璽磚內角樓梯
+Inner Paraiba Tourmaline Block Stair=帕拉伊巴碧璽塊內角樓梯
+Inner Cracked Paraiba Tourmaline Brick Stair=裂紋帕拉伊巴碧璽磚內角樓梯
+
+Inner Pink Tourmaline Stair=粉碧璽內角樓梯
+Inner Pink Tourmaline Brick Stair=粉碧璽磚內角樓梯
+Inner Pink Tourmaline Block Stair=粉碧璽塊內角樓梯
+Inner Cracked Pink Tourmaline Brick Stair=裂紋粉碧璽磚內角樓梯
+
+Inner Travertine Stair=石灰華內角樓梯
+Inner Cobbled Travertine Stair=石灰華碎石內角樓梯
+Inner Travertine Brick Stair=石灰華磚內角樓梯
+Inner Travertine Block Stair=石灰華塊內角樓梯
+Inner Cracked Travertine Brick Stair=裂紋石灰華磚內角樓梯
+
+Inner Yellow Travertine Stair=黃石灰華內角樓梯
+Inner Cobbled Yellow Travertine Stair=黃石灰華碎石內角樓梯
+Inner Yellow Travertine Brick Stair=黃石灰華磚內角樓梯
+Inner Yellow Travertine Block Stair=黃石灰華塊內角樓梯
+Inner Cracked Yellow Travertine Brick Stair=裂紋黃石灰華磚內角樓梯
+
+Inner Beige Tuff Stair=米色凝灰岩內角樓梯
+Inner Cobbled Beige Tuff Stair=米色凝灰岩碎石內角樓梯
+Inner Beige Tuff Brick Stair=米色凝灰岩磚內角樓梯
+Inner Beige Tuff Block Stair=米色凝灰岩塊內角樓梯
+Inner Cracked Beige Tuff Brick Stair=裂紋米色凝灰岩磚內角樓梯
+
+Inner Grey Tuff Stair=灰凝灰岩內角樓梯
+Inner Cobbled Grey Tuff Stair=灰凝灰岩碎石內角樓梯
+Inner Grey Tuff Brick Stair=灰凝灰岩磚內角樓梯
+Inner Grey Tuff Block Stair=灰凝灰岩塊內角樓梯
+Inner Cracked Grey Tuff Brick Stair=裂紋灰凝灰岩磚內角樓梯
+
+Inner Red Tuff Stair=紅凝灰岩內角樓梯
+Inner Cobbled Red Tuff Stair=紅凝灰岩碎石內角樓梯
+Inner Red Tuff Brick Stair=紅凝灰岩磚內角樓梯
+Inner Red Tuff Block Stair=紅凝灰岩塊內角樓梯
+Inner Cracked Red Tuff Brick Stair=裂紋紅凝灰岩磚內角樓梯
+
+Inner Turquoise Stair=綠松石內角樓梯
+Inner Turquoise Brick Stair=綠松石磚內角樓梯
+Inner Turquoise Block Stair=綠松石塊內角樓梯
+Inner Cracked Turquoise Brick Stair=裂紋綠松石磚內角樓梯
+Inner Cobbled Turquoise Stair=綠松石碎石內角樓梯
+
+Inner Vivianite Stair=藍鐵礦內角樓梯
+Inner Vivianite Brick Stair=藍鐵礦磚內角樓梯
+Inner Vivianite Block Stair=藍鐵礦塊內角樓梯
+Inner Cracked Vivianite Brick Stair=裂紋藍鐵礦磚內角樓梯
+
+
+
+Outer Aegirine Stair=霓石外角樓梯
+
+Outer Blue Agate Stair=藍瑪瑙外角樓梯
+Outer Gray Agate Stair=灰瑪瑙外角樓梯
+Outer Green Agate Stair=綠瑪瑙外角樓梯
+Outer Moss Agate Stair=苔蘚瑪瑙外角樓梯
+Outer Orange Agate Stair=橙瑪瑙外角樓梯
+Outer Purple Agate Stair=紫瑪瑙外角樓梯
+Outer Red Agate Stair=紅瑪瑙外角樓梯
+
+Outer Amazonite Stair=天河石外角樓梯
+Outer Cobbled Amazonite Stair=天河石碎石外角樓梯
+Outer Amazonite Brick Stair=天河石磚外角樓梯
+Outer Amazonite Block Stair=天河石塊外角樓梯
+Outer Cracked Amazonite Brick Stair=裂紋天河石磚外角樓梯
+
+Outer Amber Stair=琥珀外角樓梯
+Outer Amber Brick Stair=琥珀磚外角樓梯
+Outer Amber Block Stair=琥珀塊外角樓梯
+Outer Cracked Amber Brick Stair=裂紋琥珀磚外角樓梯
+
+Outer Amethyst Stair=紫水晶外角樓梯
+Outer Amethyst Brick Stair=紫水晶磚外角樓梯
+Outer Amethyst Block Stair=紫水晶塊外角樓梯
+Outer Cracked Amethyst Brick Stair=裂紋紫水晶磚外角樓梯
+
+Outer Andesite Stair=安山岩外角樓梯
+Outer Andesite Block Stair=安山岩塊外角樓梯
+Outer Andesite Brick Stair=安山岩磚外角樓梯
+Outer Cracked Andesite Brick Stair=裂紋安山岩磚外角樓梯
+Outer Cobbled Andesite Stair=安山岩碎石外角樓梯
+
+Outer Basalt Stair=玄武岩外角樓梯
+Outer Basalt Block Stair=玄武岩塊外角樓梯
+Outer Basalt Brick Stair=玄武岩磚外角樓梯
+Outer Cracked Basalt Brick Stair=裂紋玄武岩磚外角樓梯
+Outer Cobbled Basalt Stair=玄武岩碎石外角樓梯
+Outer Basalt Tile Stair=玄武岩瓦片外角樓梯
+
+Outer Black Moonstone Stair=黑月光石外角樓梯
+Outer Black Moonstone Brick Stair=黑月光石磚外角樓梯
+Outer Black Moonstone Block Stair=黑月光石塊外角樓梯
+Outer Cracked Black Moonstone Brick Stair=裂紋黑月光石磚外角樓梯
+
+Outer Calcite Stair=方解石外角樓梯
+Outer Calcite Brick Stair=方解石磚外角樓梯
+Outer Calcite Block Stair=方解石塊外角樓梯
+Outer Cracked Calcite Brick Stair=裂紋方解石磚外角樓梯
+
+Outer Grey Calcite Stair=灰方解石外角樓梯
+Outer Grey Calcite Brick Stair=灰方解石磚外角樓梯
+Outer Grey Calcite Block Stair=灰方解石塊外角樓梯
+Outer Cracked Grey Calcite Brick Stair=裂紋灰方解石磚外角樓梯
+
+Outer Orange Calcite Stair=橙方解石外角樓梯
+Outer Orange Calcite Brick Stair=橙方解石磚外角樓梯
+Outer Orange Calcite Block Stair=橙方解石塊外角樓梯
+Outer Cracked Orange Calcite Brick Stair=裂紋橙方解石磚外角樓梯
+
+Outer Carnotite Stair=釩鉀鈾礦外角樓梯
+Outer Carnotite Brick Stair=釩鉀鈾礦磚外角樓梯
+Outer Carnotite Block Stair=釩鉀鈾礦塊外角樓梯
+Outer Cracked Carnotite Brick Stair=裂紋釩鉀鈾礦磚外角樓梯
+Outer Cobbled Carnotite Stair=釩鉀鈾礦碎石外角樓梯
+
+Outer Celestine Stair=天青石外角樓梯
+Outer Celestine Brick Stair=天青石磚外角樓梯
+Outer Celestine Block Stair=天青石塊外角樓梯
+Outer Cracked Celestine Brick Stair=裂紋天青石磚外角樓梯
+
+Outer Chalcanthite Stair=膽礬外角樓梯
+Outer Chalcanthite Brick Stair=膽礬磚外角樓梯
+Outer Chalcanthite Block Stair=膽礬塊外角樓梯
+Outer Cracked Chalcanthite Brick Stair=裂紋膽礬磚外角樓梯
+Outer Cobbled Chalcanthite Stair=膽礬碎石外角樓梯
+
+Outer Chrysoprase Stair=綠玉髓外角樓梯
+Outer Chrysoprase Brick Stair=綠玉髓磚外角樓梯
+Outer Chrysoprase Block Stair=綠玉髓塊外角樓梯
+Outer Cracked Chrysoprase Brick Stair=裂紋綠玉髓磚外角樓梯
+
+Outer Citrine Stair=黃水晶外角樓梯
+Outer Citrine Brick Stair=黃水晶磚外角樓梯
+Outer Citrine Block Stair=黃水晶塊外角樓梯
+Outer Cracked Citrine Brick Stair=裂紋黃水晶磚外角樓梯
+
+Outer Covellite Stair=銅藍外角樓梯
+Outer Covellite Brick Stair=銅藍磚外角樓梯
+Outer Covellite Block Stair=銅藍塊外角樓梯
+Outer Cracked Covellite Brick Stair=裂紋銅藍磚外角樓梯
+Outer Cobbled Covellite Stair=銅藍碎石外角樓梯
+
+Outer Crocoite Stair=紅鉛礦外角樓梯
+Outer Crocoite Brick Stair=紅鉛礦磚外角樓梯
+Outer Crocoite Block Stair=紅鉛礦塊外角樓梯
+Outer Cracked Crocoite Brick Stair=裂紋紅鉛礦磚外角樓梯
+
+Outer Diorite Stair=閃長岩外角樓梯
+Outer Diorite Brick Stair=閃長岩磚外角樓梯
+Outer Diorite Block Stair=閃長岩塊外角樓梯
+Outer Cracked Diorite Brick Stair=裂紋閃長岩磚外角樓梯
+Outer Cobbled Diorite Stair=閃長岩碎石外角樓梯
+
+Outer Erythrite Stair=鈷華外角樓梯
+Outer Erythrite Brick Stair=鈷華磚外角樓梯
+Outer Erythrite Block Stair=鈷華塊外角樓梯
+Outer Cracked Erythrite Brick Stair=裂紋鈷華磚外角樓梯
+
+Outer Eudialite Stair=異性石外角樓梯
+Outer Eudialite Brick Stair=異性石磚外角樓梯
+Outer Eudialite Block Stair=異性石塊外角樓梯
+Outer Cracked Eudialite Brick Stair=裂紋異性石磚外角樓梯
+
+Outer Fluorite Stair=螢石外角樓梯
+Outer Fluorite Brick Stair=螢石磚外角樓梯
+Outer Fluorite Block Stair=螢石塊外角樓梯
+Outer Cracked Fluorite Brick Stair=裂紋螢石磚外角樓梯
+
+Outer Gabbro Stair=輝長岩外角樓梯
+Outer Cobbled Gabbro Stair=輝長岩碎石外角樓梯
+Outer Gabbro Brick Stair=輝長岩磚外角樓梯
+Outer Gabbro Block Stair=輝長岩塊外角樓梯
+Outer Cracked Gabbro Brick Stair=裂紋輝長岩磚外角樓梯
+
+Outer Galena Stair=方鉛礦外角樓梯
+Outer Galena Brick Stair=方鉛礦磚外角樓梯
+Outer Galena Block Stair=方鉛礦塊外角樓梯
+Outer Cracked Galena Brick Stair=裂紋方鉛礦磚外角樓梯
+
+Outer Geyserite Stair=矽華外角樓梯
+Outer Geyserite Block Stair=矽華塊外角樓梯
+Outer Cobbled Geyserite Stair=矽華碎石外角樓梯
+Outer Geyserite Brick Stair=矽華磚外角樓梯
+Outer Cracked Geyserite Brick Stair=裂紋矽華磚外角樓梯
+
+Outer Gneiss Stair=片麻岩外角樓梯
+Outer Gneiss Block Stair=片麻岩塊外角樓梯
+Outer Cobbled Gneiss Stair=片麻岩碎石外角樓梯
+Outer Gneiss Brick Stair=片麻岩磚外角樓梯
+Outer Cracked Gneiss Brick Stair=裂紋片麻岩磚外角樓梯
+
+Outer Black Granite Stair=黑花崗岩外角樓梯
+Outer Black Granite Brick Stair=黑花崗岩磚外角樓梯
+Outer Black Granite Block Stair=黑花崗岩塊外角樓梯
+Outer Cracked Black Granite Brick Stair=裂紋黑花崗岩磚外角樓梯
+Outer Cobbled Black Granite Stair=黑花崗岩碎石外角樓梯
+
+Outer Blue Granite Stair=藍花崗岩外角樓梯
+Outer Blue Granite Brick Stair=藍花崗岩磚外角樓梯
+Outer Blue Granite Block Stair=藍花崗岩塊外角樓梯
+Outer Cracked Blue Granite Brick Stair=裂紋藍花崗岩磚外角樓梯
+Outer Cobbled Blue Granite Stair=藍花崗岩碎石外角樓梯
+
+Outer Gray Granite Stair=灰花崗岩外角樓梯
+Outer Gray Granite Brick Stair=灰花崗岩磚外角樓梯
+Outer Gray Granite Block Stair=灰花崗岩塊外角樓梯
+Outer Cracked Gray Granite Brick Stair=裂紋灰花崗岩磚外角樓梯
+Outer Cobbled Gray Granite Stair=灰花崗岩碎石外角樓梯
+
+Outer Green Granite Stair=綠花崗岩外角樓梯
+Outer Green Granite Brick Stair=綠花崗岩磚外角樓梯
+Outer Green Granite Block Stair=綠花崗岩塊外角樓梯
+Outer Cracked Green Granite Brick Stair=裂紋綠花崗岩磚外角樓梯
+Outer Cobbled Green Granite Stair=綠花崗岩碎石外角樓梯
+
+Outer Pink Granite Stair=粉花崗岩外角樓梯
+Outer Pink Granite Brick Stair=粉花崗岩磚外角樓梯
+Outer Pink Granite Block Stair=粉花崗岩塊外角樓梯
+Outer Cracked Pink Granite Brick Stair=裂紋粉花崗岩磚外角樓梯
+Outer Cobbled Pink Granite Stair=粉花崗岩碎石外角樓梯
+
+Outer Red Granite Stair=紅花崗岩外角樓梯
+Outer Red Granite Brick Stair=紅花崗岩磚外角樓梯
+Outer Red Granite Block Stair=紅花崗岩塊外角樓梯
+Outer Cracked Red Granite Brick Stair=裂紋紅花崗岩磚外角樓梯
+Outer Cobbled Red Granite Stair=紅花崗岩碎石外角樓梯
+
+Outer White Granite Stair=白花崗岩外角樓梯
+Outer White Granite Brick Stair=白花崗岩磚外角樓梯
+Outer White Granite Block Stair=白花崗岩塊外角樓梯
+Outer Cracked White Granite Brick Stair=裂紋白花崗岩磚外角樓梯
+Outer Cobbled White Granite Stair=白花崗岩碎石外角樓梯
+
+Outer Yellow Granite Stair=黃花崗岩外角樓梯
+Outer Yellow Granite Brick Stair=黃花崗岩磚外角樓梯
+Outer Yellow Granite Block Stair=黃花崗岩塊外角樓梯
+Outer Cracked Yellow Granite Brick Stair=裂紋黃花崗岩磚外角樓梯
+Outer Cobbled Yellow Granite Stair=黃花崗岩碎石外角樓梯
+
+Outer Heliodor Stair=金綠柱石外角樓梯
+Outer Heliodor Brick Stair=金綠柱石磚外角樓梯
+Outer Heliodor Block Stair=金綠柱石塊外角樓梯
+Outer Cracked Heliodor Brick Stair=裂紋金綠柱石磚外角樓梯
+
+Outer Howlite Stair=矽硼鈣石外角樓梯
+Outer Howlite Brick Stair=矽硼鈣石磚外角樓梯
+Outer Howlite Block Stair=矽硼鈣石塊外角樓梯
+Outer Cracked Howlite Brick Stair=裂紋矽硼鈣石磚外角樓梯
+Outer Cobbled Howlite Stair=矽硼鈣石碎石外角樓梯
+
+Outer Ilvaite Stair=黑柱石外角樓梯
+Outer Ilvaite Brick Stair=黑柱石磚外角樓梯
+Outer Ilvaite Block Stair=黑柱石塊外角樓梯
+Outer Cracked Ilvaite Brick Stair=裂紋黑柱石磚外角樓梯
+Outer Cobbled Ilvaite Stair=黑柱石碎石外角樓梯
+
+Outer Jade Stair=玉石外角樓梯
+Outer Jade Brick Stair=玉石磚外角樓梯
+Outer Jade Block Stair=玉石塊外角樓梯
+Outer Cracked Jade Brick Stair=裂紋玉石磚外角樓梯
+Outer Cobbled Jade Stair=玉石碎石外角樓梯
+
+Outer Red Jasper Stair=紅碧玉外角樓梯
+Outer Red Jasper Brick Stair=紅碧玉磚外角樓梯
+Outer Red Jasper Block Stair=紅碧玉塊外角樓梯
+Outer Cracked Red Jasper Brick Stair=裂紋紅碧玉磚外角樓梯
+Outer Cobbled Red Jasper Stair=紅碧玉碎石外角樓梯
+
+Outer Kyanite Stair=藍晶石外角樓梯
+Outer Kyanite Brick Stair=藍晶石磚外角樓梯
+Outer Kyanite Block Stair=藍晶石塊外角樓梯
+Outer Cracked Kyanite Brick Stair=裂紋藍晶石磚外角樓梯
+Outer Cobbled Kyanite Stair=藍晶石碎石外角樓梯
+
+Outer Lapis Lazuli Stair=青金石外角樓梯
+Outer Lapis Lazuli Brick Stair=青金石磚外角樓梯
+Outer Lapis Lazuli Block Stair=青金石塊外角樓梯
+Outer Cracked Lapis Lazuli Brick Stair=裂紋青金石磚外角樓梯
+
+Outer Lepidolite Stair=鋰雲母外角樓梯
+Outer Lepidolite Brick Stair=鋰雲母磚外角樓梯
+Outer Lepidolite Block Stair=鋰雲母塊外角樓梯
+Outer Cracked Lepidolite Brick Stair=裂紋鋰雲母磚外角樓梯
+Outer Cobbled Lepidolite Stair=鋰雲母碎石外角樓梯
+
+Outer Blue Limestone Stair=藍石灰岩外角樓梯
+Outer Blue Limestone Brick Stair=藍石灰岩磚外角樓梯
+Outer Blue Limestone Block Stair=藍石灰岩塊外角樓梯
+Outer Cracked Blue Limestone Brick Stair=裂紋藍石灰岩磚外角樓梯
+Outer Cobbled Blue Limestone Stair=藍石灰岩碎石外角樓梯
+
+Outer White Limestone Stair=白石灰岩外角樓梯
+Outer White Limestone Brick Stair=白石灰岩磚外角樓梯
+Outer White Limestone Block Stair=白石灰岩塊外角樓梯
+Outer Cracked White Limestone Brick Stair=裂紋白石灰岩磚外角樓梯
+Outer Cobbled White Limestone Stair=白石灰岩碎石外角樓梯
+
+Outer Marble Stair=大理石外角樓梯
+Outer Marble Brick Stair=大理石磚外角樓梯
+Outer Marble Block Stair=大理石塊外角樓梯
+Outer Cracked Marble Brick Stair=裂紋大理石磚外角樓梯
+Outer Cobbled Marble Stair=大理石碎石外角樓梯
+
+Outer Moonstone Stair=月光石外角樓梯
+Outer Moonstone Brick Stair=月光石磚外角樓梯
+Outer Moonstone Block Stair=月光石塊外角樓梯
+Outer Cracked Moonstone Brick Stair=裂紋月光石磚外角樓梯
+
+Outer Morion Quartz Stair=煙晶外角樓梯
+Outer Morion Quartz Brick Stair=煙晶磚外角樓梯
+Outer Morion Quartz Block Stair=煙晶塊外角樓梯
+Outer Cracked Morion Quartz Brick Stair=裂紋煙晶磚外角樓梯
+
+Outer Mudstone Stair=泥岩外角樓梯
+Outer Cobbled Mudstone Stair=泥岩碎石外角樓梯
+Outer Mudstone Brick Stair=泥岩磚外角樓梯
+Outer Mudstone Block Stair=泥岩塊外角樓梯
+Outer Cracked Mudstone Brick Stair=裂紋泥岩磚外角樓梯
+
+Outer Prasiolite Stair=綠水晶外角樓梯
+Outer Prasiolite Brick Stair=綠水晶磚外角樓梯
+Outer Prasiolite Block Stair=綠水晶塊外角樓梯
+Outer Cracked Prasiolite Brick Stair=裂紋綠水晶磚外角樓梯
+
+Outer Pumice Stair=浮石外角樓梯
+Outer Pumice Brick Stair=浮石磚外角樓梯
+Outer Pumice Block Stair=浮石塊外角樓梯
+Outer Cracked Pumice Brick Stair=裂紋浮石磚外角樓梯
+
+Outer Pyrite Stair=黃鐵礦外角樓梯
+Outer Pyrite Brick Stair=黃鐵礦磚外角樓梯
+Outer Pyrite Block Stair=黃鐵礦塊外角樓梯
+Outer Cracked Pyrite Brick Stair=裂紋黃鐵礦磚外角樓梯
+
+Outer Quartz Stair=石英外角樓梯
+Outer Quartz Brick Stair=石英磚外角樓梯
+Outer Quartz Block Stair=石英塊外角樓梯
+Outer Cracked Quartz Brick Stair=裂紋石英磚外角樓梯
+
+Outer Rhodonite Stair=薔薇輝石外角樓梯
+Outer Rhodonite Brick Stair=薔薇輝石磚外角樓梯
+Outer Rhodonite Block Stair=薔薇輝石塊外角樓梯
+Outer Cracked Rhodonite Brick Stair=裂紋薔薇輝石磚外角樓梯
+Outer Cobbled Rhodonite Stair=薔薇輝石碎石外角樓梯
+
+Outer Rose Quartz Stair=粉水晶外角樓梯
+Outer Rose Quartz Brick Stair=粉水晶磚外角樓梯
+Outer Rose Quartz Block Stair=粉水晶塊外角樓梯
+Outer Cracked Rose Quartz Brick Stair=裂紋粉水晶磚外角樓梯
+
+Outer Scoria Stair=火山渣外角樓梯
+Outer Scoria Brick Stair=火山渣磚外角樓梯
+Outer Scoria Block Stair=火山渣塊外角樓梯
+Outer Cracked Scoria Brick Stair=裂紋火山渣磚外角樓梯
+Outer Cobbled Scoria Stair=火山渣碎石外角樓梯
+
+Outer Serpentine Stair=蛇紋石外角樓梯
+Outer Cobbled Serpentine Stair=蛇紋石碎石外角樓梯
+Outer Serpentine Brick Stair=蛇紋石磚外角樓梯
+Outer Serpentine Block Stair=蛇紋石塊外角樓梯
+Outer Cracked Serpentine Brick Stair=裂紋蛇紋石磚外角樓梯
+
+Outer Shale Stair=頁岩外角樓梯
+Outer Shale Brick Stair=頁岩磚外角樓梯
+Outer Shale Block Stair=頁岩塊外角樓梯
+Outer Cracked Shale Brick Stair=裂紋頁岩磚外角樓梯
+Outer Cobbled Shale Stair=頁岩碎石外角樓梯
+
+Outer Slate Stair=板岩外角樓梯
+Outer Slate Brick Stair=板岩磚外角樓梯
+Outer Slate Block Stair=板岩塊外角樓梯
+Outer Cracked Slate Brick Stair=裂紋板岩磚外角樓梯
+Outer Cobbled Slate Stair=板岩碎石外角樓梯
+Outer Slate Tile Stair=板岩瓦片外角樓梯
+
+Outer Smokey Quartz Stair=茶晶外角樓梯
+Outer Smokey Quartz Brick Stair=茶晶磚外角樓梯
+Outer Smokey Quartz Block Stair=茶晶塊外角樓梯
+Outer Cracked Smokey Quartz Brick Stair=裂紋茶晶磚外角樓梯
+
+Outer Soapstone Stair=皂石外角樓梯
+Outer Soapstone Brick Stair=皂石磚外角樓梯
+Outer Soapstone Block Stair=皂石塊外角樓梯
+Outer Cracked Soapstone Brick Stair=裂紋皂石磚外角樓梯
+
+Outer Sodalite Stair=方鈉石外角樓梯
+Outer Cobbled Sodalite Stair=方鈉石碎石外角樓梯
+Outer Sodalite Brick Stair=方鈉石磚外角樓梯
+Outer Sodalite Block Stair=方鈉石塊外角樓梯
+Outer Cracked Sodalite Brick Stair=裂紋方鈉石磚外角樓梯
+
+Outer Sugilite Stair=舒俱來石外角樓梯
+Outer Sugilite Brick Stair=舒俱來石磚外角樓梯
+Outer Sugilite Block Stair=舒俱來石塊外角樓梯
+Outer Cracked Sugilite Brick Stair=裂紋舒俱來石磚外角樓梯
+Outer Cobbled Sugilite Stair=舒俱來石碎石外角樓梯
+
+Outer Green Tourmaline Stair=綠碧璽外角樓梯
+Outer Green Tourmaline Brick Stair=綠碧璽磚外角樓梯
+Outer Green Tourmaline Block Stair=綠碧璽塊外角樓梯
+Outer Cracked Green Tourmaline Brick Stair=裂紋綠碧璽磚外角樓梯
+
+Outer Paraiba Tourmaline Stair=帕拉伊巴碧璽外角樓梯
+Outer Paraiba Tourmaline Brick Stair=帕拉伊巴碧璽磚外角樓梯
+Outer Paraiba Tourmaline Block Stair=帕拉伊巴碧璽塊外角樓梯
+Outer Cracked Paraiba Tourmaline Brick Stair=裂紋帕拉伊巴碧璽磚外角樓梯
+
+Outer Pink Tourmaline Stair=粉碧璽外角樓梯
+Outer Pink Tourmaline Brick Stair=粉碧璽磚外角樓梯
+Outer Pink Tourmaline Block Stair=粉碧璽塊外角樓梯
+Outer Cracked Pink Tourmaline Brick Stair=裂紋粉碧璽磚外角樓梯
+
+Outer Travertine Stair=石灰華外角樓梯
+Outer Cobbled Travertine Stair=石灰華碎石外角樓梯
+Outer Travertine Brick Stair=石灰華磚外角樓梯
+Outer Travertine Block Stair=石灰華塊外角樓梯
+Outer Cracked Travertine Brick Stair=裂紋石灰華磚外角樓梯
+
+Outer Yellow Travertine Stair=黃石灰華外角樓梯
+Outer Cobbled Yellow Travertine Stair=黃石灰華碎石外角樓梯
+Outer Yellow Travertine Brick Stair=黃石灰華磚外角樓梯
+Outer Yellow Travertine Block Stair=黃石灰華塊外角樓梯
+Outer Cracked Yellow Travertine Brick Stair=裂紋黃石灰華磚外角樓梯
+
+Outer Beige Tuff Stair=米色凝灰岩外角樓梯
+Outer Cobbled Beige Tuff Stair=米色凝灰岩碎石外角樓梯
+Outer Beige Tuff Brick Stair=米色凝灰岩磚外角樓梯
+Outer Beige Tuff Block Stair=米色凝灰岩塊外角樓梯
+Outer Cracked Beige Tuff Brick Stair=裂紋米色凝灰岩磚外角樓梯
+
+Outer Grey Tuff Stair=灰凝灰岩外角樓梯
+Outer Cobbled Grey Tuff Stair=灰凝灰岩碎石外角樓梯
+Outer Grey Tuff Brick Stair=灰凝灰岩磚外角樓梯
+Outer Grey Tuff Block Stair=灰凝灰岩塊外角樓梯
+Outer Cracked Grey Tuff Brick Stair=裂紋灰凝灰岩磚外角樓梯
+
+Outer Red Tuff Stair=紅凝灰岩外角樓梯
+Outer Cobbled Red Tuff Stair=紅凝灰岩碎石外角樓梯
+Outer Red Tuff Brick Stair=紅凝灰岩磚外角樓梯
+Outer Red Tuff Block Stair=紅凝灰岩塊外角樓梯
+Outer Cracked Red Tuff Brick Stair=裂紋紅凝灰岩磚外角樓梯
+
+Outer Turquoise Stair=綠松石外角樓梯
+Outer Turquoise Brick Stair=綠松石磚外角樓梯
+Outer Turquoise Block Stair=綠松石塊外角樓梯
+Outer Cracked Turquoise Brick Stair=裂紋綠松石磚外角樓梯
+Outer Cobbled Turquoise Stair=綠松石碎石外角樓梯
+
+Outer Vivianite Stair=藍鐵礦外角樓梯
+Outer Vivianite Brick Stair=藍鐵礦磚外角樓梯
+Outer Vivianite Block Stair=藍鐵礦塊外角樓梯
+Outer Cracked Vivianite Brick Stair=裂紋藍鐵礦磚外角樓梯
+
+### nodes_glowing.lua ###
+
+Glowing Apatite=發光磷灰石
+Glowing Apatite Block=發光磷灰石塊
+Cobbled Glowing Apatite=發光磷灰石碎石
+Glowing Apatite Brick=發光磷灰石磚
+Cracked Glowing Apatite Brick=裂紋發光磷灰石磚
+
+Glowing Calcite=發光方解石
+Glowing Calcite Block=發光方解石塊
+Cobbled Glowing Calcite=發光方解石碎石
+Glowing Calcite Brick=發光方解石磚
+Cracked Glowing Calcite Brick=裂紋發光方解石磚
+
+Glowing Esperite=發光矽鈣鋅礦
+Glowing Esperite Block=發光矽鈣鋅礦塊
+Cobbled Glowing Esperite=發光矽鈣鋅礦碎石
+Glowing Esperite Brick=發光矽鈣鋅礦磚
+Cracked Glowing Esperite Brick=裂紋發光矽鈣鋅礦磚
+
+Glowing Fluorite=發光螢石
+Glowing Fluorite Block=發光螢石塊
+Cobbled Glowing Fluorite=發光螢石碎石
+Glowing Fluorite Brick=發光螢石磚
+Cracked Glowing Fluorite Brick=裂紋發光螢石磚
+
+Glowing Selenite=發光透石膏
+Glowing Selenite Block=發光透石膏塊
+Cobbled Glowing Selenite=發光透石膏碎石
+Glowing Selenite Brick=發光透石膏磚
+Cracked Glowing Selenite Brick=裂紋發光透石膏磚
+
+Glowing Sodalite=發光方鈉石
+Glowing Sodalite Block=發光方鈉石塊
+Cobbled Glowing Sodalite=發光方鈉石碎石
+Glowing Sodalite Brick=發光方鈉石磚
+Cracked Glowing Sodalite Brick=裂紋發光方鈉石磚
+
+Glowing Willemite=發光矽鋅礦
+Glowing Willemite Block=發光矽鋅礦塊
+Cobbled Glowing Willemite=發光矽鋅礦碎石
+Glowing Willemite Brick=發光矽鋅礦磚
+Cracked Glowing Willemite Brick=裂紋發光矽鋅礦磚
+
+### nodes_crystal.lua ###
+
+Budding Aegirine=發芽霓石
+Aegirine Crystal=霓石晶簇
+
+Budding Amazonite=發芽天河石
+Amazonite Crystal=天河石晶簇
+
+Budding Amber=發芽琥珀
+Amber Crystal=琥珀晶簇
+
+Budding Amethyst=發芽紫水晶
+Amethyst Crystal=紫水晶晶簇
+
+Budding Celestine=發芽天青石
+Celestine Crystal=天青石晶簇
+
+Budding Chalcanthite=發芽膽礬
+Chalcanthite Crystal=膽礬晶簇
+
+Budding Citrine=發芽黃水晶
+Citrine Crystal=黃水晶晶簇
+
+Budding Crocoite=發芽紅鉛礦
+Crocoite Crystal=紅鉛礦晶簇
+
+Budding Eudialite=發芽異性石
+Eudialite Crystal=異性石晶簇
+
+Budding Heliodor=發芽金綠柱石
+Heliodor Crystal=金綠柱石晶簇
+
+Budding Kyanite=發芽藍晶石
+Kyanite Crystal=藍晶石晶簇
+
+Budding Moonstone=發芽月光石
+Moonstone Crystal=月光石晶簇
+
+Budding Morion Quartz=發芽煙晶
+Morion Quartz Crystal=煙晶晶簇
+
+Budding Prasiolite=發芽綠水晶
+Prasiolite Crystal=綠水晶晶簇
+
+Budding Quartz=發芽石英
+Quartz Crystal=石英晶簇
+
+Budding Rose Quartz=發芽粉水晶
+Rose Quartz Crystal=粉水晶晶簇
+
+Budding Smokey Quartz=發芽茶晶
+Smokey Quartz Crystal=茶晶晶簇
+
+Budding Green Tourmaline=發芽綠碧璽
+Green Tourmaline Crystal=綠碧璽晶簇
+
+Budding Paraiba Tourmaline=發芽帕拉伊巴碧璽
+Paraiba Tourmaline Crystal=帕拉伊巴碧璽晶簇
+
+Budding Pink Tourmaline=發芽粉碧璽
+Pink Tourmaline Crystal=粉碧璽晶簇
+
+Budding Vivianite=發芽藍鐵礦
+Vivianite Crystal=藍鐵礦晶簇
+
+# Added in 1.5.0: Pyroxene and Hematite
+Budding Pyroxene=發芽輝石
+Cracked Hematite Brick=裂紋赤鐵礦磚
+Cracked Hematite Brick Slab=裂紋赤鐵礦磚台階
+Cracked Hematite Brick Stair=裂紋赤鐵礦磚樓梯
+Cracked Hematite Brick Wall=裂紋赤鐵礦磚牆
+Cracked Pyroxene Brick=裂紋輝石磚
+Hematite=赤鐵礦
+Hematite Block=赤鐵礦塊
+Hematite Block Slab=赤鐵礦塊台階
+Hematite Block Stair=赤鐵礦塊樓梯
+Hematite Block Wall=赤鐵礦塊牆
+Hematite Brick=赤鐵礦磚
+Hematite Brick Slab=赤鐵礦磚台階
+Hematite Brick Stair=赤鐵礦磚樓梯
+Hematite Brick Wall=赤鐵礦磚牆
+Hematite Slab=赤鐵礦台階
+Hematite Stair=赤鐵礦樓梯
+Hematite Wall=赤鐵礦牆
+Inner Cracked Hematite Brick Stair=裂紋赤鐵礦磚內角樓梯
+Inner Hematite Block Stair=赤鐵礦塊內角樓梯
+Inner Hematite Brick Stair=赤鐵礦磚內角樓梯
+Inner Hematite Stair=赤鐵礦內角樓梯
+Inner Pyroxene Stair=輝石內角樓梯
+Outer Cracked Hematite Brick Stair=裂紋赤鐵礦磚外角樓梯
+Outer Hematite Block Stair=赤鐵礦塊外角樓梯
+Outer Hematite Brick Stair=赤鐵礦磚外角樓梯
+Outer Hematite Stair=赤鐵礦外角樓梯
+Outer Pyroxene Stair=輝石外角樓梯
+Pyroxene=輝石
+Pyroxene Block=輝石塊
+Pyroxene Brick=輝石磚
+Pyroxene Brick Wall=輝石磚牆
+Pyroxene Crystal=輝石晶簇
+Pyroxene Slab=輝石台階
+Pyroxene Stair=輝石樓梯
+Pyroxene Wall=輝石牆
+
+# Added in 1.6.0: Flowstones
+Calcite Stalactite=方解石鐘乳石
+Calcite Stalagmite=方解石石筍
+Grey Calcite Stalactite=灰方解石鐘乳石
+Grey Calcite Stalagmite=灰方解石石筍
+Orange Calcite Stalactite=橙方解石鐘乳石
+Orange Calcite Stalagmite=橙方解石石筍
+Geyserite Stalactite=矽華鐘乳石
+Geyserite Stalagmite=矽華石筍
+Blue Limestone Stalactite=藍石灰岩鐘乳石
+Blue Limestone Stalagmite=藍石灰岩石筍
+White Limestone Stalactite=白石灰岩鐘乳石
+White Limestone Stalagmite=白石灰岩石筍
+Travertine Stalactite=石灰華鐘乳石
+Travertine Stalagmite=石灰華石筍
+Yellow Travertine Stalactite=黃石灰華鐘乳石
+Yellow Travertine Stalagmite=黃石灰華石筍
+
+# Added in 1.6.0: the missing stairs, slabs and walls
+Aegirine Block Slab=霓石塊台階
+Aegirine Block Stair=霓石塊樓梯
+Aegirine Block Wall=霓石塊牆
+Aegirine Brick Slab=霓石磚台階
+Aegirine Brick Stair=霓石磚樓梯
+Cracked Aegirine Brick Slab=裂紋霓石磚台階
+Cracked Aegirine Brick Stair=裂紋霓石磚樓梯
+Cracked Aegirine Brick Wall=裂紋霓石磚牆
+Cracked Pyroxene Brick Slab=裂紋輝石磚台階
+Cracked Pyroxene Brick Stair=裂紋輝石磚樓梯
+Cracked Pyroxene Brick Wall=裂紋輝石磚牆
+Inner Aegirine Block Stair=霓石塊內角樓梯
+Inner Aegirine Brick Stair=霓石磚內角樓梯
+Inner Cracked Aegirine Brick Stair=裂紋霓石磚內角樓梯
+Inner Cracked Pyroxene Brick Stair=裂紋輝石磚內角樓梯
+Inner Pyroxene Block Stair=輝石塊內角樓梯
+Inner Pyroxene Brick Stair=輝石磚內角樓梯
+Outer Aegirine Block Stair=霓石塊外角樓梯
+Outer Aegirine Brick Stair=霓石磚外角樓梯
+Outer Cracked Aegirine Brick Stair=裂紋霓石磚外角樓梯
+Outer Cracked Pyroxene Brick Stair=裂紋輝石磚外角樓梯
+Outer Pyroxene Block Stair=輝石塊外角樓梯
+Outer Pyroxene Brick Stair=輝石磚外角樓梯
+Pyroxene Block Slab=輝石塊台階
+Pyroxene Block Stair=輝石塊樓梯
+Pyroxene Block Wall=輝石塊牆
+Pyroxene Brick Slab=輝石磚台階
+Pyroxene Brick Stair=輝石磚樓梯
