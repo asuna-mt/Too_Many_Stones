@@ -22,13 +22,31 @@ local enabled = too_many_stones.enabled
 -- give unknown items.
 local loaded_first = {default = true, dye = true, mcl_dyes = true}
 
+-- Asuna doesn't ship xcompat, so it is optional here. Without it, use
+-- Minetest Game's items, which is what xcompat would pick in Asuna anyway.
+local materials = minetest.global_exists("xcompat") and xcompat.materials or setmetatable({
+	sand = "default:sand",
+	gravel = "default:gravel",
+	flint = "default:flint",
+	glass = "default:glass",
+	torch = "default:torch",
+	clay_lump = "default:clay_lump",
+	coal_lump = "default:coal_lump",
+	iron_lump = "default:iron_lump",
+	obsidian = "default:obsidian",
+	stone = "default:stone",
+}, {__index = function(_, key)
+	local colour = key:match("^dye_(.+)$")
+	return colour and "dye:" .. colour or nil
+end})
+
 function too_many_stones.material(key)
 	if key == "dye_grey" and minetest.registered_items["mcl_dyes:silver"] then
 		return "mcl_dyes:silver"
 	elseif key == "dye_green" and minetest.registered_items["mcl_dyes:lime"] then
 		return "mcl_dyes:lime"
 	end
-	local name = xcompat.materials[key]
+	local name = materials[key]
 	local mod = type(name) == "string" and name:match("^([%w_]+):")
 	if not mod or not minetest.get_modpath(mod) then
 		return nil

@@ -6,7 +6,19 @@
 -- Revisited, Exile and others), or no sound in games xcompat doesn't know.
 -- The too_many_stones.node_sound_* names stay so mods that used them keep working.
 
-local sounds = xcompat.sounds
+-- Asuna doesn't ship xcompat, so it is optional here. Without it, use Minetest
+-- Game's sounds when the game has them (as Asuna does), or no sounds.
+local sounds = minetest.global_exists("xcompat") and xcompat.sounds
+if not sounds then
+	sounds = {}
+	local function silent(def) return def or {} end
+	for _, kind in ipairs({"stone", "dirt", "sand", "gravel", "wood", "leaves",
+			"glass", "ice", "metal", "water", "snow"}) do
+		local name = "node_sound_" .. kind .. "_defaults"
+		sounds[name] = minetest.global_exists("default") and default[name] or silent
+	end
+	sounds.node_sound_default = minetest.global_exists("default") and default.node_sound_defaults or silent
+end
 
 too_many_stones.node_sound_defaults        = sounds.node_sound_default
 too_many_stones.node_sound_stone_defaults  = sounds.node_sound_stone_defaults

@@ -6,6 +6,43 @@ local function register_ore_by_climate(ore)
 	table.insert(oreq,ore)
 end
 
+-- Asuna: stones also form in the matching rock of other biome mods. Each rock a
+-- TMS ore is placed in also brings these along, when the mod is installed.
+local extra_hosts = {
+	["mapgen_stone"] = {
+		"everness:coral_desert_stone",
+		"everness:crystal_stone",
+		"everness:cursed_stone_carved",
+		"everness:forsaken_tundra_stone",
+		"everness:mineral_stone",
+		"everness:mineral_cave_stone",
+		"naturalbiomes:bambooforest_rock",
+		"naturalbiomes:mediterran_rock",
+		"naturalbiomes:alpine_rock",
+		"naturalbiomes:outback_ground",
+		"dorwinion:dorwinion",
+	},
+	["default:desert_stone"] = {"everness:forsaken_desert_stone"},
+	["default:sand"] = {"naturalbiomes:palmbeach_sand"},
+}
+
+local function with_extra_hosts(sources)
+	local list, seen = {}, {}
+	for _, source in ipairs(sources) do
+		list[#list + 1] = source
+		seen[source] = true
+	end
+	for _, source in ipairs(sources) do
+		for _, extra in ipairs(extra_hosts[source] or {}) do
+			if not seen[extra] and minetest.registered_nodes[extra] then
+				list[#list + 1] = extra
+				seen[extra] = true
+			end
+		end
+	end
+	return list
+end
+
 -- Do actual ore registration based on provided climate data after all mods are loaded
 minetest.register_on_mods_loaded(function()
 	for _,ore in ipairs(oreq) do
@@ -62,7 +99,7 @@ minetest.register_on_mods_loaded(function()
 		ore.biomes = #ore.biomes > 0 and #ore.biomes < checksum and ore.biomes or nil
 
 		-- Register ore with Minetest one source node at a time due to an engine timing bug
-		local sources = ore.wherein
+		local sources = with_extra_hosts(ore.wherein)
 		for i = 1, #sources do
 			ore.wherein = sources[i]
 			too_many_stones.register_ore(ore)
@@ -1654,7 +1691,8 @@ end
 	register_ore_by_climate({
 		ore_type        = "blob",
 		ore             = "too_many_stones:limestone_blue",
-		wherein         = {"mapgen_stone", "default:sand", "default:desert_sand"},
+		-- Asuna: not in sand, so it doesn't show up on beaches
+		wherein         = {"mapgen_stone"},
 		clust_scarcity  = 56 * 56 * 56,
 		clust_size      = 14,
 		heat_min		= 0,
