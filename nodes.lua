@@ -6,6 +6,7 @@ local S = minetest.get_translator("too_many_stones")
 
 --[[ Index:
 
+Aegirine
 Blue Agate
 Gray Agate
 Green Agate
@@ -40,6 +41,7 @@ Gabbro
 Galena
 Granite
 Heliodor
+Hematite
 Howlite
 Ilvaite
 Jade
@@ -57,6 +59,7 @@ Picture Jasper
 Prasiolite
 Pumice
 Pyrite
+Pyroxene
 Quartz
 Rhodonite
 Rose Quartz
@@ -84,6 +87,60 @@ Vivianite
 --
 -- Stones
 --
+-- Aegirine
+minetest.register_node("too_many_stones:aegirine", {
+	description = S("Aegirine"),
+    use_texture_alpha = "blend",
+	drawtype = "glasslike",
+	tiles = {"tms_aegirine.png"},
+	sunlight_propagates = true,
+	is_ground_content = true,
+	groups = {cracky = 3, green_stone = 1, stone = 1},
+	drop = "too_many_stones:aegirine",
+	sounds = too_many_stones.node_sound_glass_defaults(),
+    paramtype = "light",
+})
+
+minetest.register_node("too_many_stones:aegirine_block", {
+	description = S("Aegirine Block"),
+    use_texture_alpha = "blend",
+	drawtype = "glasslike",
+	tiles = {"tms_aegirine_block.png"},
+	sunlight_propagates = true,
+	is_ground_content = false,
+	groups = {cracky = 3, green_stone = 1, stone = 1},
+	drop = "too_many_stones:aegirine_block",
+	sounds = too_many_stones.node_sound_glass_defaults(),
+    paramtype = "light",
+})
+
+minetest.register_node("too_many_stones:aegirine_brick", {
+	description = S("Aegirine Brick"),
+    use_texture_alpha = "blend",
+	drawtype = "glasslike",
+	sunlight_propagates = true,
+	paramtype2 = "facedir",
+	place_param2 = 0,
+	tiles = {"tms_aegirine_brick.png"},
+	is_ground_content = false,
+	groups = {cracky = 2, green_stone = 1, stone = 1},
+	sounds = too_many_stones.node_sound_glass_defaults(),
+    paramtype = "light",
+})
+
+minetest.register_node("too_many_stones:aegirine_cracked_brick", {
+	description = S("Cracked Aegirine Brick"),
+    use_texture_alpha = "blend",
+	drawtype = "glasslike",
+	sunlight_propagates = true,
+	paramtype2 = "facedir",
+	place_param2 = 0,
+	tiles = {"tms_aegirine_cracked_brick.png"},
+	is_ground_content = false,
+	groups = {cracky = 2, green_stone = 1, stone = 1},
+	sounds = too_many_stones.node_sound_glass_defaults(),
+    paramtype = "light",
+})
 -- Blue Agate
 minetest.register_node("too_many_stones:agate_blue", {
 	description = S("Blue Agate"),
@@ -403,7 +460,7 @@ minetest.register_node("too_many_stones:basalt_cracked_brick", {
 	sounds = too_many_stones.node_sound_stone_defaults(),
 })
 minetest.register_node("too_many_stones:basalt_tile", {
-	description = S("Cracked Basalt Tile"),
+	description = S("Basalt Tile"),
 	paramtype2 = "facedir",
 	place_param2 = 0,
 	tiles = {"tms_basalt_tile.png"},
@@ -744,7 +801,7 @@ minetest.register_node("too_many_stones:chalcanthite", {
 	tiles = {"tms_chalcanthite.png"},
 	is_ground_content = true,
 	groups = {cracky = 3, blue_stone = 1, stone = 1},
-	drop = "too_many_stones:chalcanthite",
+	drop = "too_many_stones:chalcanthite_cobble",
 	sounds = too_many_stones.node_sound_glass_defaults(),
 })
 
@@ -1237,6 +1294,100 @@ minetest.register_node("too_many_stones:galena_cracked_brick", {
 	groups = {cracky = 2, grey_stone = 1, stone = 1},
 	sounds = too_many_stones.node_sound_stone_defaults(),
 })
+-- Geyserite
+minetest.register_node("too_many_stones:geyserite", {
+	description = S("Geyserite"),
+	tiles = {"tms_geyserite.png"},
+	sunlight_propagates = true,
+	is_ground_content = true,
+	groups = {cracky = 3, white_stone = 1, stone = 1, limestone = 1},
+	drop = "too_many_stones:geyserite_cobble",
+	sounds = too_many_stones.node_sound_stone_defaults(),
+})
+
+minetest.register_node("too_many_stones:geyserite_block", {
+	description = S("Geyserite Block"),
+	tiles = {"tms_geyserite_block.png"},
+	sunlight_propagates = true,
+	is_ground_content = false,
+	groups = {cracky = 3, white_stone = 1, stone = 1, limestone = 1},
+	sounds = too_many_stones.node_sound_stone_defaults(),
+})
+
+minetest.register_node("too_many_stones:geyserite_cobble", {
+	description = S("Cobbled Geyserite"),
+	tiles = {"tms_geyserite_cobble.png"},
+	is_ground_content = false,
+	groups = {cracky = 3, yellow_stone = 1, stone = 2},
+	sounds = too_many_stones.node_sound_stone_defaults(),
+})
+
+minetest.register_node("too_many_stones:geyserite_brick", {
+	description = S("Geyserite Brick"),
+	sunlight_propagates = true,
+	paramtype2 = "facedir",
+	place_param2 = 0,
+	tiles = {"tms_geyserite_brick.png"},
+	is_ground_content = false,
+	groups = {cracky = 2, white_stone = 1, stone = 1, limestone = 1},
+	sounds = too_many_stones.node_sound_stone_defaults(),
+})
+
+minetest.register_node("too_many_stones:geyserite_cracked_brick", {
+	description = S("Cracked Geyserite Brick"),
+	paramtype2 = "facedir",
+	place_param2 = 0,
+	tiles = {"tms_geyserite_cracked_brick.png"},
+	is_ground_content = false,
+	groups = {cracky = 2, white_stone = 1, stone = 1, limestone = 1},
+	sounds = too_many_stones.node_sound_stone_defaults(),
+})
+-- Gneiss
+minetest.register_node("too_many_stones:gneiss", {
+	description = S("Gneiss"),
+	tiles = {"tms_gneiss.png"},
+	is_ground_content = true,
+	groups = {cracky = 3, white_stone = 1, stone = 1},
+	drop = "too_many_stones:gneiss_cobble",
+	sounds = too_many_stones.node_sound_stone_defaults(),
+})
+
+minetest.register_node("too_many_stones:gneiss_block", {
+	description = S("Gneiss Block"),
+	tiles = {"tms_gneiss_block.png"},
+	is_ground_content = false,
+	groups = {cracky = 3, white_stone = 1, stone = 1},
+	drop = "too_many_stones:gneiss_block",
+	sounds = too_many_stones.node_sound_stone_defaults(),
+})
+
+minetest.register_node("too_many_stones:gneiss_cobble", {
+	description = S("Cobbled Gneiss"),
+	tiles = {"tms_gneiss_cobble.png"},
+	is_ground_content = false,
+	groups = {cracky = 3, white_stone = 1, stone = 2},
+	sounds = too_many_stones.node_sound_stone_defaults(),
+})
+
+minetest.register_node("too_many_stones:gneiss_brick", {
+	description = S("Gneiss Brick"),
+	paramtype2 = "facedir",
+	place_param2 = 0,
+	tiles = {"tms_gneiss_brick.png"},
+	is_ground_content = false,
+	groups = {cracky = 2, white_stone = 1, stone = 1},
+	sounds = too_many_stones.node_sound_stone_defaults(),
+})
+
+minetest.register_node("too_many_stones:gneiss_cracked_brick", {
+	description = S("Cracked Gneiss Brick"),
+	paramtype2 = "facedir",
+	place_param2 = 0,
+	tiles = {"tms_gneiss_cracked_brick.png"},
+	is_ground_content = false,
+	groups = {cracky = 2, white_stone = 1, stone = 1},
+	sounds = too_many_stones.node_sound_stone_defaults(),
+})
 -- Black Granite
 minetest.register_node("too_many_stones:granite_black", {
 	description = S("Black Granite"),
@@ -1650,6 +1801,42 @@ minetest.register_node("too_many_stones:heliodor_cracked_brick", {
 	groups = {cracky = 2, yellow_stone = 1, stone = 1, beryl = 1},
 	sounds = too_many_stones.node_sound_glass_defaults(),
     paramtype = "light",
+})
+-- Hematite
+minetest.register_node("too_many_stones:hematite", {
+	description = S("Hematite"),
+	tiles = {"tms_hematite.png"},
+	is_ground_content = true,
+	groups = {cracky = 3, red_stone = 1, stone = 1},
+	sounds = too_many_stones.node_sound_stone_defaults(),
+})
+
+minetest.register_node("too_many_stones:hematite_block", {
+	description = S("Hematite Block"),
+	tiles = {"tms_hematite_block.png"},
+	is_ground_content = false,
+	groups = {cracky = 3, red_stone = 1, stone = 1},
+	sounds = too_many_stones.node_sound_stone_defaults(),
+})
+
+minetest.register_node("too_many_stones:hematite_brick", {
+	description = S("Hematite Brick"),
+	paramtype2 = "facedir",
+	place_param2 = 0,
+	tiles = {"tms_hematite_brick.png"},
+	is_ground_content = false,
+	groups = {cracky = 2, red_stone = 1, stone = 1},
+	sounds = too_many_stones.node_sound_stone_defaults(),
+})
+
+minetest.register_node("too_many_stones:hematite_cracked_brick", {
+	description = S("Cracked Hematite Brick"),
+	paramtype2 = "facedir",
+	place_param2 = 0,
+	tiles = {"tms_hematite_cracked_brick.png"},
+	is_ground_content = false,
+	groups = {cracky = 2, red_stone = 1, stone = 1},
+	sounds = too_many_stones.node_sound_stone_defaults(),
 })
 -- Howlite
 minetest.register_node("too_many_stones:howlite", {
@@ -2256,6 +2443,14 @@ minetest.register_node("too_many_stones:opal", {
 	groups = {cracky = 3, cyan_stone = 1, stone = 1, opal = 1},
 	sounds = too_many_stones.node_sound_stone_defaults(),
 })
+-- Picture Jasper
+minetest.register_node("too_many_stones:picture_jasper", {
+	description = S("Picture Jasper"),
+	tiles = {"tms_picture_jasper.png"},
+	is_ground_content = true,
+	groups = {cracky = 3, orange_stone = 1, stone = 1},
+	sounds = too_many_stones.node_sound_stone_defaults(),
+})
 -- Prasiolite
 minetest.register_node("too_many_stones:prasiolite", {
 	description = S("Prasiolite"),
@@ -2382,6 +2577,60 @@ minetest.register_node("too_many_stones:pyrite_cracked_brick", {
 	sounds = too_many_stones.node_sound_stone_defaults(),
 })
 
+-- Pyroxene
+minetest.register_node("too_many_stones:pyroxene", {
+	description = S("Pyroxene"),
+    use_texture_alpha = "blend",
+	drawtype = "glasslike",
+	tiles = {"tms_pyroxene.png"},
+	sunlight_propagates = true,
+	is_ground_content = true,
+	groups = {cracky = 3, brown_stone = 1, stone = 1},
+	drop = "too_many_stones:pyroxene",
+	sounds = too_many_stones.node_sound_glass_defaults(),
+    paramtype = "light",
+})
+
+minetest.register_node("too_many_stones:pyroxene_block", {
+	description = S("Pyroxene Block"),
+    use_texture_alpha = "blend",
+	drawtype = "glasslike",
+	tiles = {"tms_pyroxene_block.png"},
+	sunlight_propagates = true,
+	is_ground_content = false,
+	groups = {cracky = 3, brown_stone = 1, stone = 1},
+	drop = "too_many_stones:pyroxene_block",
+	sounds = too_many_stones.node_sound_glass_defaults(),
+    paramtype = "light",
+})
+
+minetest.register_node("too_many_stones:pyroxene_brick", {
+	description = S("Pyroxene Brick"),
+    use_texture_alpha = "blend",
+	drawtype = "glasslike",
+	sunlight_propagates = true,
+	paramtype2 = "facedir",
+	place_param2 = 0,
+	tiles = {"tms_pyroxene_brick.png"},
+	is_ground_content = false,
+	groups = {cracky = 2, brown_stone = 1, stone = 1},
+	sounds = too_many_stones.node_sound_glass_defaults(),
+    paramtype = "light",
+})
+
+minetest.register_node("too_many_stones:pyroxene_cracked_brick", {
+	description = S("Cracked Pyroxene Brick"),
+    use_texture_alpha = "blend",
+	drawtype = "glasslike",
+	sunlight_propagates = true,
+	paramtype2 = "facedir",
+	place_param2 = 0,
+	tiles = {"tms_pyroxene_cracked_brick.png"},
+	is_ground_content = false,
+	groups = {cracky = 2, brown_stone = 1, stone = 1},
+	sounds = too_many_stones.node_sound_glass_defaults(),
+    paramtype = "light",
+})
 -- Quartz
 minetest.register_node("too_many_stones:quartz", {
 	description = S("Quartz"),
@@ -3339,7 +3588,7 @@ minetest.register_node("too_many_stones:sandstone_with_turquoise", {
 minetest.register_node("too_many_stones:desert_sandstone_with_turquoise", {
 	description = S("Desert Sandstone Turquoise Ore"),
 	tiles = {"tms_desert_sandstone.png^tms_mineral_turquoise.png"},
-	is_ground_content = false,
+	is_ground_content = true,
 	groups = {cracky = 3},
 	drop = {
 		max_items = 4,  -- Maximum number of item stacks to drop
@@ -3372,7 +3621,7 @@ minetest.register_node("too_many_stones:desert_sandstone_with_turquoise", {
 minetest.register_node("too_many_stones:silver_sandstone_with_turquoise", {
 	description = S("Silver Sandstone Turquoise Ore"),
 	tiles = {"tms_silver_sandstone.png^tms_mineral_turquoise.png"},
-	is_ground_content = false,
+	is_ground_content = true,
 	groups = {cracky = 3},
 	drop = {
 		max_items = 4,  -- Maximum number of item stacks to drop

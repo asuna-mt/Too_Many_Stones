@@ -1,5 +1,7 @@
 if minetest.get_modpath("geodes") and minetest.get_modpath("default") ~= nil then
 
+geodes.register_geode("too_many_stones:basalt", "too_many_stones:calcite_grey", "too_many_stones:aegirine", "too_many_stones:aegirine_crystal")
+
 geodes.register_geode("too_many_stones:limestone_white", "too_many_stones:calcite_grey", "too_many_stones:agate_blue", "too_many_stones:agate_blue", "too_many_stones:agate_blue")
 
 geodes.register_geode("too_many_stones:pumice", "too_many_stones:calcite_grey", "too_many_stones:agate_gray", "too_many_stones:agate_gray", "too_many_stones:agate_gray")
@@ -21,6 +23,10 @@ geodes.register_geode("too_many_stones:basalt", "too_many_stones:calcite", "too_
 geodes.register_geode("too_many_stones:mudstone", "too_many_stones:calcite", "too_many_stones:amazonite", "too_many_stones:amazonite_crystal")
 
 geodes.register_geode("too_many_stones:gabbro", "too_many_stones:calcite_grey", "too_many_stones:amethyst", "too_many_stones:amethyst_crystal")
+
+geodes.register_geode("too_many_stones:geyserite", "too_many_stones:calcite", "too_many_stones:celestine", "too_many_stones:celestine_crystal")
+
+geodes.register_geode("too_many_stones:geyserite", "too_many_stones:calcite_grey", "too_many_stones:fluorite", "too_many_stones:fluorite")
 
 geodes.register_geode("too_many_stones:basalt", "too_many_stones:calcite_grey", "too_many_stones:chalcanthite", "too_many_stones:chalcanthite_crystal")
 

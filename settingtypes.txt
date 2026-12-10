@@ -1,0 +1,41 @@
+# Every part of Too Many Stones can be switched off here.
+# With everything except the stones themselves turned off, TMS works as a plain block library.
+# Turning a part off in an existing world turns the blocks it added into unknown blocks, so back up first.
+
+[Too Many Stones]
+
+# Place TMS stones while generating new terrain.
+# Off: the stones still exist for building, creative mode and other mods, but never generate.
+# Geodes have their own switch below.
+too_many_stones.enable_mapgen (Generate stones in the world) bool true
+
+# Mineclonia worlds on the "singlenode" map generator are built by Mineclonia's own
+# level generator, which needs TMS stones registered separately. Off: those worlds
+# get no TMS stones. Worlds on other map generators aren't affected.
+too_many_stones.enable_mineclonia_levelgen (Stones in Mineclonia's level generator) bool true
+
+# Brick, block, cracked brick, cobble smelting and dye recipes.
+too_many_stones.enable_crafting (Crafting recipes) bool true
+
+# Stairs and slabs for TMS stones. Needs the stairs mod.
+too_many_stones.enable_stairs (Stairs and slabs) bool true
+
+# Walls for TMS stones. Needs the walls mod.
+too_many_stones.enable_walls (Walls) bool true
+
+# The seven glowing stones (apatite, calcite, esperite, fluorite, selenite, sodalite, willemite).
+too_many_stones.enable_glowing (Glowing stones) bool true
+
+# Budding stones and the crystals that grow from them.
+too_many_stones.enable_crystals (Budding stones and crystals) bool true
+
+# Stalactites and stalagmites under and on top of calcite, limestone, travertine and geyserite.
+too_many_stones.enable_flowstones (Flowstones) bool true
+
+# Stalactites slowly grow longer and drip stalagmites onto the floor below them
+# while water sits on the block they hang from. That block must be their own stone
+# (or its cobble, brick or block). Makes renewable stone possible on Skyblock maps.
+too_many_stones.flowstone_growth (Flowstones grow under water) bool true
+
+# Geodes. Needs the geodes or geodes_lib mod, and crystals turned on.
+too_many_stones.enable_geodes (Geodes) bool true

@@ -163,3 +163,67 @@ Added Pink Tourmaline
 Minor bugfixing
 Fixed Carnotite Textures to match my newer quality
 A few texture updates, mainly cracked bricks
+
+V1.2.0
+Added Swahili support
+Added README files in all supported langauges
+
+V1.3.0
+Added Aegirine
+Added Geyserite
+Added Gneiss
+
+V1.4.0
+Added Mineclonia mapgen support with climate-based ore distribution
+Stones now spawn in Nether (netherrack, blackstone, basalt) and End (end stone)
+Added crafting recipes to convert MCL opaque crystals to transparent TMS versions
+Refactored game detection and mapgen loading for cleaner code
+Split mapgen into separate files per game for better maintainability
+Renamed mapgen.lua to mapgen_default.lua for clarity
+
+V1.5.0
+Added Pyroxene, with budding pyroxene and pyroxene crystals
+Added Hematite
+Added settings to switch off mapgen, crafting, stairs, walls, glowing stones, crystals and geodes (Settings > Mods), so TMS can be used as a plain block library
+Fixed TMS failing to load in every game without its own mapgen file (NodeCore, Hades Revisited and other fallback games) since 1.4.0
+Fixed cracked bricks of Aegirine, Geyserite and Gneiss having no recipe
+Fixed Chalcanthite, Geyserite and Gneiss cobble not smelting back into stone
+Fixed Yellow Travertine bricks and blocks having no recipe
+New stones are added after all existing ones in mapgen, so existing worlds generate exactly as before
+
+V1.6.0 (final update)
+Added flowstones: stalactites and stalagmites in four stages for Calcite, Grey Calcite, Orange Calcite, Blue Limestone, White Limestone, Travertine, Yellow Travertine and Geyserite
+Flowstones generate in caves under and on top of their stone, and join into columns where they meet the floor or each other
+Two pieces of any flowstone craft back into a block of its stone
+Flowstone columns are drawn in sections counted from the tip (root, middle, taper, tip), the same rules as Voxpana, and redraw themselves whenever they grow, are dug or fall
+Where a stalactite and a stalagmite touch tip to tip they fuse through a junction piece
+Stalactites grow while water sits on the block of their own stone that they hang from: they get longer and drip stalagmites onto the floor below until the two meet. This makes renewable stone possible on Skyblock maps
+Breaking the block a stalactite hangs from drops the whole stalactite (Luanti 5.8 and newer)
+A block of a flowstone's stone plus flint chips off a stalactite point, and a point can be turned over into a stalagmite
+Added settings to switch flowstones and flowstone growth off
+Added cross recipes so every TMS stone can be made starting from the game's own stone: eight stones around a common material (sand, gravel, clay, flint, coal, iron, obsidian, glass, a torch or a dye) make eight of another, following rough geology
+All dye recipes (agates, granites, quartzes, opals, glow stones, dyed stones and stone to dye) now work in Mineclonia and VoxeLibre too, not only Minetest Game
+Sounds now come from the game you play through xcompat (new required dependency); TMS no longer ships its own sound files
+Comboblock now loads before TMS, so it no longer tries to combine every TMS slab and run the server out of node IDs
+Stones from 1.5.0 generate exactly as before; flowstones only appear in newly generated areas
+Flowstones only form in caves (below y -16), grow at most 12 blocks long, only grow over a floor and never into protected areas
+VoxeLibre: fixed 13 stones that never generated because the mapgen still used Minetest Game node names; deep-only stones (carnotite, kyanite, morion, quartz, rose quartz, the opals and picture jasper) now generate in the reachable deepslate layer, glowing stones form in deepslate too, and stones now also appear in ice spike, mesa and mushroom island biomes
+Mineclonia: the opals, picture jasper, carnotite, morion, quartz and rose quartz now generate (they were placed below the bottom of the world); TMS stones also form inside Mineclonia's diorite, andesite, granite and tuff; TMS diorite, andesite, pink granite and grey tuff are crafted from Mineclonia's own versions
+Fixed the mese recipes for glowing calcite, fluorite and sodalite, which used an item that doesn't exist
+Fixed polishing Mineclonia and VoxeLibre calcite with glass, which used the wrong calcite
+Chalcanthite now drops chalcanthite cobble, so the cobble and its stairs can be obtained
+Aegirine and pyroxene can be baked into their budding blocks like the other crystals
+Added the missing brick, cracked brick and block stairs, slabs and walls for aegirine and pyroxene, and cobble walls for chalcanthite, travertine and yellow travertine
+Granite cobble walls are named after their own colour (they were all called black)
+Fixed 36 item names that showed in English in every language because of typos (Tarvertine and others), and the basalt tile being called cracked
+Stone to dye and other recipes are no longer registered in games that lack the item, where they used to turn the stone into unknown items
+The geyserite quartz geode, which never generated, is now a celestine geode; geodes no longer form above y -32, so they can't replace shallow sea water
+Budding blocks buried in stone no longer run every 10 seconds, and the lapis to pyrite replacement no longer rewrites every lapis block each time an area loads
+Every language now translates every name, consistently and in the style of the game's own translations
+TMS is now finished: it stays available and working, but no further updates are planned
+
+V1.6.1
+Mineclonia: TMS stones now generate in worlds using the singlenode map generator, which Mineclonia builds with its own level generator. They use the same stones, host rock, depths and climates as other map generators (End stones excepted). It can be switched off in the settings
+Fixed lag from the lapis lazuli to pyrite replacement: it ran on every lapis block each time an area loaded, and now runs once per chunk as terrain generates, in the map generator's own thread on Luanti 5.9 and newer
+Basalt, columnar basalt, pumice and red and beige tuff now generate in the Mineclonia nether, and VoxeLibre's nether gets those plus scoria and gabbro
+Stones in existing worlds generate exactly as before; the new nether stones only appear in newly generated areas

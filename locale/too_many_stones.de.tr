@@ -1,7 +1,14 @@
 # textdomain: too_many_stones
 
+Too Many Stones=Zu Viele Steine
+90 stones that will spawn in most games. Supports English, Español, Français, Deutsch, Pусский, Português, 日本語, Kiswahili, 简体中文, 繁體中文, Italiano, Nederlands, 한국어=90 Steine, die in den meisten Spielen spawnen werden. Unterstützt English, Español, Français, Deutsch, Pусский, Português, 日本語, Kiswahili, 简体中文, 繁體中文, Italiano, Nederlands, 한국어
 
 ### nodes.lua ###
+
+Aegirine=Ägirin
+Aegirine Block=Ägirinblock
+Aegirine Brick=Ägirinziegel
+Cracked Aegirine Brick=Rissiger Ägirinziegel
 
 Blue Agate=Blauer Achat
 Gray Agate=Grauer Achat
@@ -13,802 +20,834 @@ Red Agate=Roter Achat
 
 Amazonite=Amazonit
 Amazonite Block=Amazonitblock
-Cobbled Amazonite=Gebrochener Amazonit
+Cobbled Amazonite=Amazonitkopfsteinpflaster
 Amazonite Brick=Amazonitziegel
-Cracked Amazonite Brick=Gebrochener Amazonitziegel
+Cracked Amazonite Brick=Rissiger Amazonitziegel
 
 Amber=Bernstein
 Amber Block=Bernsteinblock
 Amber Brick=Bernsteinziegel
-Cracked Amber Brick=Gebrochener Bernsteinziegel
+Cracked Amber Brick=Rissiger Bernsteinziegel
 
 Amethyst=Amethyst
 Amethyst Block=Amethystblock
 Amethyst Brick=Amethystziegel
-Cracked Amethyst Brick=Gebrochener Amethystziegel
+Cracked Amethyst Brick=Rissiger Amethystziegel
 
 Andesite=Andesit
 Andesite Block=Andesitblock
 Andesite Brick=Andesitziegel
-Cracked Andesite Brick=Gebrochener Andesitziegel
-Cobbled Andesite=Gebrochener Andesit
+Cracked Andesite Brick=Rissiger Andesitziegel
+Cobbled Andesite=Andesitkopfsteinpflaster
 
 Basalt=Basalt
 Basalt Block=Basaltblock
 Basalt Brick=Basaltziegel
-Cracked Basalt Brick=Gebrochener Basaltziegel
-Cobbled Basalt=Gebrochener Basalt
+Cracked Basalt Brick=Rissiger Basaltziegel
+Cobbled Basalt=Basaltkopfsteinpflaster
 Basalt Tile=Basaltfliese
 
 Columnar Basalt=Säulenbasalt
 
-Batch=Glasschmelze
+Batch=Glasgemenge
 
 Black Moonstone=Schwarzer Mondstein
-Black Moonstone Block=Block aus schwarzem Mondstein
-Black Moonstone Brick=Ziegel aus schwarzem Mondstein
-Cracked Black Moonstone Brick=Gebrochener Ziegel aus schwarzem Mondstein
+Black Moonstone Block=Schwarzer Mondsteinblock
+Black Moonstone Brick=Schwarzer Mondsteinziegel
+Cracked Black Moonstone Brick=Rissiger schwarzer Mondsteinziegel
 
 Black Opal=Schwarzer Opal
 
 Calcite=Calcit
 Calcite Block=Calcitblock
 Calcite Brick=Calcitziegel
-Cracked Calcite Brick=Gebrochener Calcitziegel
+Cracked Calcite Brick=Rissiger Calcitziegel
 
-Grey Calcite=Graue Calcit
+Grey Calcite=Grauer Calcit
 Grey Calcite Block=Grauer Calcitblock
 Grey Calcite Brick=Grauer Calcitziegel
-Cracked Grey Calcite Brick=Gerissener grauer Calcitziegel
+Cracked Grey Calcite Brick=Rissiger grauer Calcitziegel
 
 Orange Calcite=Oranger Calcit
 Orange Calcite Block=Oranger Calcitblock
 Orange Calcite Brick=Oranger Calcitziegel
-Cracked Orange Calcite Brick=Gerissener oranger Calcitziegel
+Cracked Orange Calcite Brick=Rissiger oranger Calcitziegel
 
 Carnotite=Carnotit
 Carnotite Block=Carnotitblock
 Carnotite Brick=Carnotitziegel
-Cracked Carnotite Brick=Gebrochener Carnotitziegel
-Cobbled Carnotite=Gebrochener Carnotit
+Cracked Carnotite Brick=Rissiger Carnotitziegel
+Cobbled Carnotite=Carnotitkopfsteinpflaster
 
 Celestine=Cölestin
 Celestine Block=Cölestinblock
 Celestine Brick=Cölestinziegel
-Cracked Celestine Brick=Gebrochener Cölestinziegel
+Cracked Celestine Brick=Rissiger Cölestinziegel
 
 Chalcanthite=Chalkanthit
 Chalcanthite Block=Chalkanthitblock
 Chalcanthite Brick=Chalkanthitziegel
-Cracked Chalcanthite Brick=Gerissener Chalkanthitziegel
-Cobbled Chalcanthite=Gerumpelter Chalkanthit
+Cracked Chalcanthite Brick=Rissiger Chalkanthitziegel
+Cobbled Chalcanthite=Chalkanthitkopfsteinpflaster
 
 Chrysoprase=Chrysopras
 Chrysoprase Block=Chrysoprasblock
 Chrysoprase Brick=Chrysoprasziegel
-Cracked Chrysoprase Brick=Gebrochener Chrysoprasziegel
+Cracked Chrysoprase Brick=Rissiger Chrysoprasziegel
 
 Citrine=Citrin
 Citrine Block=Citrinblock
 Citrine Brick=Citrinziegel
-Cracked Citrine Brick=Gebrochener Citrinziegel
+Cracked Citrine Brick=Rissiger Citrinziegel
 
-Covellite=Covellit
-Covellite Block=Covellitblock
-Covellite Brick=Covellitziegel
-Cracked Covellite Brick=Gebrochener Covellitziegel
-Cobbled Covellite=Gebrochener Covellit
+Covellite=Covellin
+Covellite Block=Covellinblock
+Covellite Brick=Covellinziegel
+Cracked Covellite Brick=Rissiger Covellinziegel
+Cobbled Covellite=Covellinkopfsteinpflaster
 
-Crocoite=Crocoit
-Crocoite Block=Crocoitblock
-Crocoite Brick=Crocoitziegel
-Cracked Crocoite Brick=Gebrochener Crocoitziegel
+Crocoite=Krokoit
+Crocoite Block=Krokoitblock
+Crocoite Brick=Krokoitziegel
+Cracked Crocoite Brick=Rissiger Krokoitziegel
 
 Diorite=Diorit
 Diorite Block=Dioritblock
 Diorite Brick=Dioritziegel
-Cracked Diorite Brick=Gebrochener Dioritziegel
-Cobbled Diorite=Gebrochener Diorit
+Cracked Diorite Brick=Rissiger Dioritziegel
+Cobbled Diorite=Dioritkopfsteinpflaster
 
-Erythrite=Erythrit
-Erythrite Block=Erythritblock
-Erythrite Brick=Erythritziegel
-Cracked Erythrite Brick=Gebrochener Erythritziegel
+Erythrite=Erythrin
+Erythrite Block=Erythrinblock
+Erythrite Brick=Erythrinziegel
+Cracked Erythrite Brick=Rissiger Erythrinziegel
 
-Eudialite=Eudialit
-Eudialite Block=Eudialitblock
-Eudialite Brick=Eudialitziegel
-Cracked Eudialite Brick=Gebrochener Eudialitziegel
+Eudialite=Eudialyt
+Eudialite Block=Eudialytblock
+Eudialite Brick=Eudialytziegel
+Cracked Eudialite Brick=Rissiger Eudialytziegel
 
 Fluorite=Fluorit
 Fluorite Block=Fluoritblock
 Fluorite Brick=Fluoritziegel
-Cracked Fluorite Brick=Gebrochener Fluoritziegel
+Cracked Fluorite Brick=Rissiger Fluoritziegel
 
 Fire Opal=Feueropal
 
 Gabbro=Gabbro
 Gabbro Block=Gabbroblock
-Cobbled Gabbro=Gebrochener Gabbro
+Cobbled Gabbro=Gabbrokopfsteinpflaster
 Gabbro Brick=Gabbroziegel
-Cracked Gabbro Brick=Gebrochener Gabbroziegel
+Cracked Gabbro Brick=Rissiger Gabbroziegel
 
 Galena=Galenit
 Galena Block=Galenitblock
 Galena Brick=Galenitziegel
-Cracked Galena Brick=Gebrochener Galenitziegel
+Cracked Galena Brick=Rissiger Galenitziegel
+
+Geyserite=Geyserit
+Geyserite Block=Geyseritblock
+Cobbled Geyserite=Geyseritkopfsteinpflaster
+Geyserite Brick=Geyseritziegel
+Cracked Geyserite Brick=Rissiger Geyseritziegel
+
+Gneiss=Gneis
+Gneiss Block=Gneisblock
+Cobbled Gneiss=Gneiskopfsteinpflaster
+Gneiss Brick=Gneisziegel
+Cracked Gneiss Brick=Rissiger Gneisziegel
 
 Black Granite=Schwarzer Granit
 Black Granite Block=Schwarzer Granitblock
 Black Granite Brick=Schwarzer Granitziegel
-Cracked Black Granite Brick=Gebrochener Schwarzer Granitziegel
-Cobbled Black Granite=Gebrochener Schwarzer Granit
+Cracked Black Granite Brick=Rissiger schwarzer Granitziegel
+Cobbled Black Granite=Schwarzes Granitkopfsteinpflaster
 
 Blue Granite=Blauer Granit
 Blue Granite Block=Blauer Granitblock
 Blue Granite Brick=Blauer Granitziegel
-Cracked Blue Granite Brick=Gebrochener Blauer Granitziegel
-Cobbled Blue Granite=Gebrochener Blauer Granit
+Cracked Blue Granite Brick=Rissiger blauer Granitziegel
+Cobbled Blue Granite=Blaues Granitkopfsteinpflaster
 
 Gray Granite=Grauer Granit
 Gray Granite Block=Grauer Granitblock
 Gray Granite Brick=Grauer Granitziegel
-Cracked Gray Granite Brick=Gebrochener Grauer Granitziegel
-Cobbled Gray Granite=Gebrochener Grauer Granit
+Cracked Gray Granite Brick=Rissiger grauer Granitziegel
+Cobbled Gray Granite=Graues Granitkopfsteinpflaster
 
 Green Granite=Grüner Granit
 Green Granite Block=Grüner Granitblock
 Green Granite Brick=Grüner Granitziegel
-Cracked Green Granite Brick=Gebrochener Grüner Granitziegel
-Cobbled Green Granite=Gebrochener Grüner Granit
+Cracked Green Granite Brick=Rissiger grüner Granitziegel
+Cobbled Green Granite=Grünes Granitkopfsteinpflaster
 
 Pink Granite=Rosa Granit
 Pink Granite Block=Rosa Granitblock
 Pink Granite Brick=Rosa Granitziegel
-Cracked Pink Granite Brick=Gebrochener Rosa Granitziegel
-Cobbled Pink Granite=Gebrochener Rosa Granit
+Cracked Pink Granite Brick=Rissiger rosa Granitziegel
+Cobbled Pink Granite=Rosa Granitkopfsteinpflaster
 
 Red Granite=Roter Granit
 Red Granite Block=Roter Granitblock
 Red Granite Brick=Roter Granitziegel
-Cracked Red Granite Brick=Gebrochener Roter Granitziegel
-Cobbled Red Granite=Gebrochener Roter Granit
+Cracked Red Granite Brick=Rissiger roter Granitziegel
+Cobbled Red Granite=Rotes Granitkopfsteinpflaster
 
 White Granite=Weißer Granit
 White Granite Block=Weißer Granitblock
 White Granite Brick=Weißer Granitziegel
-Cracked White Granite Brick=Gebrochener Weißer Granitziegel
-Cobbled White Granite=Gebrochener Weißer Granit
+Cracked White Granite Brick=Rissiger weißer Granitziegel
+Cobbled White Granite=Weißes Granitkopfsteinpflaster
 
 Yellow Granite=Gelber Granit
 Yellow Granite Block=Gelber Granitblock
 Yellow Granite Brick=Gelber Granitziegel
-Cracked Yellow Granite Brick=Gebrochener Gelber Granitziegel
-Cobbled Yellow Granite=Gebrochener Gelber Granit
+Cracked Yellow Granite Brick=Rissiger gelber Granitziegel
+Cobbled Yellow Granite=Gelbes Granitkopfsteinpflaster
 
 Heliodor=Heliodor
-Heliodor Block=Heliodor-Block
-Heliodor Brick=Heliodor-Ziegel
-Cracked Heliodor Brick=Rissiger Heliodor-Ziegel
+Heliodor Block=Heliodorblock
+Heliodor Brick=Heliodorziegel
+Cracked Heliodor Brick=Rissiger Heliodorziegel
 
 Howlite=Howlith
-Howlite Block=Howlith-Block
-Howlite Brick=Howlith-Ziegel
-Cracked Howlite Brick=Rissiger Howlith-Ziegel
-Cobbled Howlite=Howlith-Pflaster
+Howlite Block=Howlithblock
+Howlite Brick=Howlithziegel
+Cracked Howlite Brick=Rissiger Howlithziegel
+Cobbled Howlite=Howlithkopfsteinpflaster
 
 Ilvaite=Ilvait
-Ilvaite Block=Ilvait-Block
-Ilvaite Brick=Ilvait-Ziegel
-Cracked Ilvaite Brick=Rissiger Ilvait-Ziegel
-Cobbled Ilvaite=Ilvait-Pflaster
+Ilvaite Block=Ilvaitblock
+Ilvaite Brick=Ilvaitziegel
+Cracked Ilvaite Brick=Rissiger Ilvaitziegel
+Cobbled Ilvaite=Ilvaitkopfsteinpflaster
 
 Jade=Jade
-Jade Block=Jade-Block
-Jade Brick=Jade-Ziegel
-Cracked Jade Brick=Rissiger Jade-Ziegel
-Cobbled Jade=Jade-Pflaster
+Jade Block=Jadeblock
+Jade Brick=Jadeziegel
+Cracked Jade Brick=Rissiger Jadeziegel
+Cobbled Jade=Jadekopfsteinpflaster
 
 Red Jasper=Roter Jaspis
+Picture Jasper=Landschaftsjaspis
 Red Jasper Block=Roter Jaspisblock
 Red Jasper Brick=Roter Jaspisziegel
-Cracked Red Jasper Brick=Gerissener roter Jaspisziegel
-Cobbled Red Jasper=Gerumpelter roter Jaspis
+Cracked Red Jasper Brick=Rissiger roter Jaspisziegel
+Cobbled Red Jasper=Rotes Jaspiskopfsteinpflaster
 
 Kyanite=Kyanit
-Kyanite Block=Kyanit-Block
-Kyanite Brick=Kyanit-Ziegel
-Cracked Kyanite Brick=Rissiger Kyanit-Ziegel
-Cobbled Kyanite=Kyanit-Pflaster
+Kyanite Block=Kyanitblock
+Kyanite Brick=Kyanitziegel
+Cracked Kyanite Brick=Rissiger Kyanitziegel
+Cobbled Kyanite=Kyanitkopfsteinpflaster
 
 Lapis Lazuli=Lapislazuli
-Lapis Lazuli Block=Lapislazuli-Block
-Lapis Lazuli Brick=Lapislazuli-Ziegel
-Cracked Lapis Lazuli Brick=Rissiger Lapislazuli-Ziegel
+Lapis Lazuli Block=Lapislazuliblock
+Lapis Lazuli Brick=Lapislazuliziegel
+Cracked Lapis Lazuli Brick=Rissiger Lapislazuliziegel
 
 Lepidolite=Lepidolith
 Lepidolite Block=Lepidolithblock
 Lepidolite Brick=Lepidolithziegel
-Cracked Lepidolite Brick=Gerissener Lepidolithziegel
-Cobbled Lepidolite=Gerumpelter Lepidolith
+Cracked Lepidolite Brick=Rissiger Lepidolithziegel
+Cobbled Lepidolite=Lepidolithkopfsteinpflaster
 
 Blue Limestone=Blauer Kalkstein
-Blue Limestone Block=Blauer Kalkstein-Block
-Blue Limestone Brick=Blauer Kalkstein-Ziegel
-Cracked Blue Limestone Brick=Rissiger Blauer Kalkstein-Ziegel
-Cobbled Blue Limestone=Blauer Kalkstein-Pflaster
+Blue Limestone Block=Blauer Kalksteinblock
+Blue Limestone Brick=Blauer Kalksteinziegel
+Cracked Blue Limestone Brick=Rissiger blauer Kalksteinziegel
+Cobbled Blue Limestone=Blaues Kalksteinkopfsteinpflaster
 
 White Limestone=Weißer Kalkstein
-White Limestone Block=Weißer Kalkstein-Block
-White Limestone Brick=Weißer Kalkstein-Ziegel
-Cracked White Limestone Brick=Rissiger Weißer Kalkstein-Ziegel
-Cobbled White Limestone=Weißer Kalkstein-Pflaster
+White Limestone Block=Weißer Kalksteinblock
+White Limestone Brick=Weißer Kalksteinziegel
+Cracked White Limestone Brick=Rissiger weißer Kalksteinziegel
+Cobbled White Limestone=Weißes Kalksteinkopfsteinpflaster
 
 Marble=Marmor
-Marble Block=Marmor-Block
-Marble Brick=Marmor-Ziegel
-Cracked Marble Brick=Rissiger Marmor-Ziegel
-Cobbled Marble=Marmor-Pflaster
+Marble Block=Marmorblock
+Marble Brick=Marmorziegel
+Cracked Marble Brick=Rissiger Marmorziegel
+Cobbled Marble=Marmorkopfsteinpflaster
 
 Moonstone=Mondstein
 Moonstone Block=Mondsteinblock
 Moonstone Brick=Mondsteinziegel
-Cracked Moonstone Brick=Gerissener Mondsteinziegel
+Cracked Moonstone Brick=Rissiger Mondsteinziegel
 
-Morion Quartz=Morionquarz
-Morion Quartz Block=Morionquarz-Block
-Morion Quartz Brick=Morionquarz-Ziegel
-Cracked Morion Quartz Brick=Rissiger Morionquarz-Ziegel
+Morion Quartz=Morion
+Morion Quartz Block=Morionblock
+Morion Quartz Brick=Morionziegel
+Cracked Morion Quartz Brick=Rissiger Morionziegel
 
 Mudstone=Schlammstein
-Mudstone Block=Schlammstein-Block
-Cobbled Mudstone=Schlammstein-Pflaster
-Mudstone Brick=Schlammstein-Ziegel
-Cracked Mudstone Brick=Rissiger Schlammstein-Ziegel
+Mudstone Block=Schlammsteinblock
+Cobbled Mudstone=Schlammsteinkopfsteinpflaster
+Mudstone Brick=Schlammsteinziegel
+Cracked Mudstone Brick=Rissiger Schlammsteinziegel
 
 Opal=Opal
 
 Prasiolite=Prasiolith
-Prasiolite Block=Prasiolith-Block
-Prasiolite Brick=Prasiolith-Ziegel
-Cracked Prasiolite Brick=Rissiger Prasiolith-Ziegel
+Prasiolite Block=Prasiolithblock
+Prasiolite Brick=Prasiolithziegel
+Cracked Prasiolite Brick=Rissiger Prasiolithziegel
 
 Pumice=Bimsstein
-Pumice Block=Bimsstein-Block
-Pumice Brick=Bimsstein-Ziegel
-Cracked Pumice Brick=Rissiger Bimsstein-Ziegel
+Pumice Block=Bimssteinblock
+Pumice Brick=Bimssteinziegel
+Cracked Pumice Brick=Rissiger Bimssteinziegel
 
 Pyrite=Pyrit
-Pyrite Block=Pyrit-Block
-Cobbled Pyrite=Pyrit-Pflaster
-Pyrite Brick=Pyrit-Ziegel
-Cracked Pyrite Brick=Rissiger Pyrit-Ziegel
+Pyrite Block=Pyritblock
+Pyrite Brick=Pyritziegel
+Cracked Pyrite Brick=Rissiger Pyritziegel
 
 Quartz=Quarz
-Quartz Block=Quarz-Block
-Quartz Brick=Quarz-Ziegel
-Cracked Quartz Brick=Rissiger Quarz-Ziegel
+Quartz Block=Quarzblock
+Quartz Brick=Quarzziegel
+Cracked Quartz Brick=Rissiger Quarzziegel
 
 Rhodonite=Rhodonit
 Rhodonite Block=Rhodonitblock
 Rhodonite Brick=Rhodonitziegel
-Cracked Rhodonite Brick=Gerissener Rhodonitziegel
-Cobbled Rhodonite=Gefaster Rhodonit
+Cracked Rhodonite Brick=Rissiger Rhodonitziegel
+Cobbled Rhodonite=Rhodonitkopfsteinpflaster
 
 Rose Quartz=Rosenquarz
-Rose Quartz Block=Rosenquarz-Block
-Rose Quartz Brick=Rosenquarz-Ziegel
-Cracked Rose Quartz Brick=Rissiger Rosenquarz-Ziegel
+Rose Quartz Block=Rosenquarzblock
+Rose Quartz Brick=Rosenquarzziegel
+Cracked Rose Quartz Brick=Rissiger Rosenquarzziegel
 
 Scoria=Schlacke
-Scoria Block=Schlacke-Block
-Scoria Brick=Schlacke-Ziegel
-Cracked Scoria Brick=Rissiger Schlacke-Ziegel
-Cobbled Scoria=Schlacke-Pflaster
+Scoria Block=Schlackeblock
+Scoria Brick=Schlackeziegel
+Cracked Scoria Brick=Rissiger Schlackeziegel
+Cobbled Scoria=Schlackekopfsteinpflaster
 
-Serpentine=Serpentin
-Serpentine Block=Serpentin-Block
-Cobbled Serpentine=Serpentin-Pflaster
-Serpentine Brick=Serpentin-Ziegel
-Cracked Serpentine Brick=Rissiger Serpentin-Ziegel
+Serpentine=Serpentinit
+Serpentine Block=Serpentinitblock
+Cobbled Serpentine=Serpentinitkopfsteinpflaster
+Serpentine Brick=Serpentinitziegel
+Cracked Serpentine Brick=Rissiger Serpentinitziegel
 
-Shale=Schiefer
-Shale Block=Schiefer-Block
-Shale Brick=Schiefer-Ziegel
-Cracked Shale Brick=Rissiger Schiefer-Ziegel
-Cobbled Shale=Schiefer-Pflaster
+Shale=Tonschiefer
+Shale Block=Tonschieferblock
+Shale Brick=Tonschieferziegel
+Cracked Shale Brick=Rissiger Tonschieferziegel
+Cobbled Shale=Tonschieferkopfsteinpflaster
 
 Slate=Schiefer
-Slate Block=Schiefer-Block
-Slate Brick=Schiefer-Ziegel
-Cracked Slate Brick=Rissiger Schiefer-Ziegel
-Cobbled Slate=Schiefer-Pflaster
+Slate Block=Schieferblock
+Slate Brick=Schieferziegel
+Cracked Slate Brick=Rissiger Schieferziegel
+Cobbled Slate=Schieferkopfsteinpflaster
 Slate Tile=Schieferfliese
 
 Smokey Quartz=Rauchquarz
-Smokey Quartz Block=Rauchquarz-Block
-Smokey Quartz Brick=Rauchquarz-Ziegel
-Cracked Smokey Quartz Brick=Rissiger Rauchquarz-Ziegel
+Smokey Quartz Block=Rauchquarzblock
+Smokey Quartz Brick=Rauchquarzziegel
+Cracked Smokey Quartz Brick=Rissiger Rauchquarzziegel
 
 Soapstone=Speckstein
-Soapstone Block=Speckstein-Block
-Soapstone Brick=Speckstein-Ziegel
-Cracked Soapstone Brick=Rissiger Speckstein-Ziegel
+Soapstone Block=Specksteinblock
+Soapstone Brick=Specksteinziegel
+Cracked Soapstone Brick=Rissiger Specksteinziegel
 
 Sodalite=Sodalith
-Sodalite Block=Sodalith-Block
-Cobbled Sodalite=Sodalith-Pflaster
-Sodalite Brick=Sodalith-Ziegel
-Cracked Sodalite Brick=Rissiger Sodalith-Ziegel
+Sodalite Block=Sodalithblock
+Cobbled Sodalite=Sodalithkopfsteinpflaster
+Sodalite Brick=Sodalithziegel
+Cracked Sodalite Brick=Rissiger Sodalithziegel
 
 Sugilite=Sugilith
-Sugilite Block=Sugilith-Block
-Sugilite Brick=Sugilith-Ziegel
-Cracked Sugilite Brick=Rissiger Sugilith-Ziegel
-Cobbled Sugilite=Sugilith-Pflaster
+Sugilite Block=Sugilithblock
+Sugilite Brick=Sugilithziegel
+Cracked Sugilite Brick=Rissiger Sugilithziegel
+Cobbled Sugilite=Sugilithkopfsteinpflaster
 
 Green Tourmaline=Grüner Turmalin
 Green Tourmaline Block=Grüner Turmalinblock
 Green Tourmaline Brick=Grüner Turmalinziegel
-Cracked Green Tourmaline Brick=Gerissener grüner Turmalinziegel
+Cracked Green Tourmaline Brick=Rissiger grüner Turmalinziegel
 
 Paraiba Tourmaline=Paraíba-Turmalin
-Paraiba Tourmaline Block=Paraíba-Turmalin-Block
+Paraiba Tourmaline Block=Paraíba-Turmalinblock
 Paraiba Tourmaline Brick=Paraíba-Turmalinziegel
-Cracked Paraiba Tourmaline Brick=Gerissener Paraíba-Turmalinziegel
+Cracked Paraiba Tourmaline Brick=Rissiger Paraíba-Turmalinziegel
 
 Pink Tourmaline=Rosa Turmalin
-Pink Tourmaline Block=Rosa Turmalin-Block
+Pink Tourmaline Block=Rosa Turmalinblock
 Pink Tourmaline Brick=Rosa Turmalinziegel
-Cracked Pink Tourmaline Brick=Gerissener rosa Turmalinziegel
+Cracked Pink Tourmaline Brick=Rissiger rosa Turmalinziegel
 
 Travertine=Travertin
-Travertine Block=Travertin-Block
-Cobbled Travertine=Travertin-Pflaster
-Travertine Brick=Travertin-Ziegel
-Cracked Travertine Brick=Rissiger Travertin-Ziegel
+Travertine Block=Travertinblock
+Cobbled Travertine=Travertinkopfsteinpflaster
+Travertine Brick=Travertinziegel
+Cracked Travertine Brick=Rissiger Travertinziegel
 
 Yellow Travertine=Gelber Travertin
-Yellow Travertine Block=Gelber Travertin-Block
-Cobbled Yellow Travertine=Gelber Travertin-Pflaster
-Yellow Travertine Brick=Gelber Travertin-Ziegel
-Cracked Yellow Travertine Brick=Rissiger Gelber Travertin-Ziegel
+Yellow Travertine Block=Gelber Travertinblock
+Cobbled Yellow Travertine=Gelbes Travertinkopfsteinpflaster
+Yellow Travertine Brick=Gelber Travertinziegel
+Cracked Yellow Travertine Brick=Rissiger gelber Travertinziegel
 
 Beige Tuff=Beiger Tuff
-Beige Tuff Block=Beiger Tuff-Block
-Cobbled Beige Tuff=Beiger Tuff-Pflaster
-Beige Tuff Brick=Beiger Tuff-Ziegel
-Cracked Beige Tuff=Rissiger Beiger Tuff
+Beige Tuff Block=Beiger Tuffblock
+Cobbled Beige Tuff=Beiges Tuffkopfsteinpflaster
+Beige Tuff Brick=Beiger Tuffziegel
+Cracked Beige Tuff Brick=Rissiger beiger Tuffziegel
 
 Grey Tuff=Grauer Tuff
-Grey Tuff Block=Grauer Tuff-Block
-Cobbled Grey Tuff=Grauer Tuff-Pflaster
-Grey Tuff Brick=Grauer Tuff-Ziegel
-Cracked Grey Tuff=Rissiger Grauer Tuff
+Grey Tuff Block=Grauer Tuffblock
+Cobbled Grey Tuff=Graues Tuffkopfsteinpflaster
+Grey Tuff Brick=Grauer Tuffziegel
+Cracked Grey Tuff Brick=Rissiger grauer Tuffziegel
 
 Red Tuff=Roter Tuff
-Red Tuff Block=Roter Tuff-Block
-Cobbled Red Tuff=Roter Tuff-Pflaster
-Red Tuff Brick=Roter Tuff-Ziegel
-Cracked Red Tuff=Rissiger Roter Tuff
+Red Tuff Block=Roter Tuffblock
+Cobbled Red Tuff=Rotes Tuffkopfsteinpflaster
+Red Tuff Brick=Roter Tuffziegel
+Cracked Red Tuff Brick=Rissiger roter Tuffziegel
 
 Turquoise=Türkis
-Turquoise Block=Türkis-Block
-Turquoise Brick=Türkis-Ziegel
-Cracked Turquoise Brick=Rissiger Türkis-Ziegel
-Cobbled Turquoise=Türkis-Pflaster
-Turquoise Pebble=Türkis-Kiesel
+Sandstone Turquoise Ore=Türkiserz in Sandstein
+Desert Sandstone Turquoise Ore=Türkiserz in Wüstensandstein
+Silver Sandstone Turquoise Ore=Türkiserz in Silbersandstein
+Turquoise Block=Türkisblock
+Turquoise Brick=Türkisziegel
+Cracked Turquoise Brick=Rissiger Türkisziegel
+Cobbled Turquoise=Türkiskopfsteinpflaster
+Turquoise Pebble=Türkiskiesel
 
 Vivianite=Vivianit
-Vivianite Block=Vivianit-Block
-Vivianite Brick=Vivianit-Ziegel
-Cracked Vivianite Brick=Rissiger Vivianit-Ziegel
+Vivianite Block=Vivianitblock
+Vivianite Brick=Vivianitziegel
+Cracked Vivianite Brick=Rissiger Vivianitziegel
 
 ### wall.lua ###
 
-Blue Agate Wall=Blaue Achatwand
-Gray Agate Wall=Graue Achatwand
-Green Agate Wall=Grüne Achatwand
-Moss Agate Wall=Moosachatwand
-Orange Agate Wall=Orangefarbene Achatwand
-Purple Agate Wall=Violette Achatwand
-Red Agate Wall=Rote Achatwand
+Aegirine Wall=Ägirinmauer
+Aegirine Brick Wall=Ägirinziegelmauer
 
-Amazonite Wall=Amazonitwand
-Cobbled Amazonite Wall=Gepflasterte Amazonitwand
-Amazonite Brick Wall=Amazonitziegelwand
-Amazonite Block Wall=Amazonitblockwand
-Cracked Amazonite Brick Wall=Rissige Amazonitziegelwand
+Blue Agate Wall=Blaue Achatmauer
+Gray Agate Wall=Graue Achatmauer
+Green Agate Wall=Grüne Achatmauer
+Moss Agate Wall=Moosachatmauer
+Orange Agate Wall=Orange Achatmauer
+Purple Agate Wall=Lila Achatmauer
+Red Agate Wall=Rote Achatmauer
 
-Amber Wall=Bernsteinwand
-Amber Brick Wall=Bernsteinziegelwand
-Amber Block Wall=Bernsteinblockwand
-Cracked Amber Brick Wall=Rissige Bernsteinziegelwand
+Amazonite Wall=Amazonitmauer
+Cobbled Amazonite Wall=Amazonitkopfsteinpflastermauer
+Amazonite Brick Wall=Amazonitziegelmauer
+Amazonite Block Wall=Amazonitblockmauer
+Cracked Amazonite Brick Wall=Rissige Amazonitziegelmauer
 
-Amethyst Wall=Amethystwand
-Amethyst Brick Wall=Amethystziegelwand
-Amethyst Block Wall=Amethystblockwand
-Cracked Amethyst Brick Wall=Rissige Amethystziegelwand
+Amber Wall=Bernsteinmauer
+Amber Brick Wall=Bernsteinziegelmauer
+Amber Block Wall=Bernsteinblockmauer
+Cracked Amber Brick Wall=Rissige Bernsteinziegelmauer
+
+Amethyst Wall=Amethystmauer
+Amethyst Brick Wall=Amethystziegelmauer
+Amethyst Block Wall=Amethystblockmauer
+Cracked Amethyst Brick Wall=Rissige Amethystziegelmauer
 
 Ammolite=Ammolit
 
-Andesite Wall=Andesitwand
-Andesite Block Wall=Andesitblockwand
-Andesite Brick Wall=Andesitziegelwand
-Cracked Andesite Brick Wall=Rissige Andesitziegelwand
-Cobbled Andesite Wall=Gepflasterte Andesitwand
-
-Basalt Wall=Basaltwand
-Basalt Block Wall=Basaltblockwand
-Basalt Brick Wall=Basaltziegelwand
-Cracked Basalt Brick Wall=Rissige Basaltziegelwand
-Cobbled Basalt Wall=Gepflasterte Basaltwand
-Basalt Tile Wall=Basaltfliesenwand
-
-Black Moonstone Wall=Schwarze Mondsteinwand
-Black Moonstone Brick Wall=Schwarze Mondsteinziegelwand
-Black Moonstone Block Wall=Schwarze Mondsteinblockwand
-Cracked Black Moonstone Brick Wall=Rissige schwarze Mondsteinziegelwand
-
-Calcite Wall=Calcitwand
-Calcite Brick Wall=Calcitziegelwand
-Calcite Block Wall=Calcitblockwand
-Cracked Calcite Brick Wall=Rissige Calcitziegelwand
-
-Grey Calcite Wall=Graue Calcitwand
-Grey Calcite Brick Wall=Graue Calcitziegelwand
-Grey Calcite Block Wall=Graue Calcitblockwand
-Cracked Grey Calcite Brick Wall=Gerissene Wand aus grauem Calcitziegel
-
-Orange Calcite Wall=Orangefarbene Calcitwand
-Orange Calcite Brick Wall=Orangefarbene Calcitziegelwand
-Orange Calcite Block Wall=Orangefarbene Calcitblockwand
-Cracked Orange Calcite Brick Wall=Gerissene Wand aus orangefarbenem Calcitziegel
-
-Carnotite Wall=Carnotitwand
-Carnotite Brick Wall=Carnotitziegelwand
-Carnotite Block Wall=Carnotitblockwand
-Cracked Carnotite Brick Wall=Rissige Carnotitziegelwand
-Cobbled Carnotite Wall=Gepflasterte Carnotitwand
-
-Celestine Wall=Celestinwand
-Celestine Brick Wall=Celestinziegelwand
-Celestine Block Wall=Celestinblockwand
-Cracked Celestine Brick Wall=Rissige Celestinziegelwand
-
-Chalcanthite Wall=Chalkanthitwand
-Chalcanthite Brick Wall=Chalkanthitziegelwand
-Chalcanthite Block Wall=Chalkanthitblockwand
-Cracked Chalcanthite Brick Wall=Gerissene Chalkanthitziegelwand
-Cobbled Chalcanthite Wall=Gerumpelte Chalkanthitwand
-
-Chrysoprase Wall=Chrysopraswand
-Chrysoprase Brick Wall=Chrysoprasziegelwand
-Chrysoprase Block Wall=Chrysoprasblockwand
-Cracked Chrysoprase Brick Wall=Rissige Chrysoprasziegelwand
-
-Citrine Wall=Citrinwand
-Citrine Brick Wall=Citrinziegelwand
-Citrine Block Wall=Citrinblockwand
-Cracked Citrine Brick Wall=Rissige Citrinziegelwand
-
-Covellite Wall=Covellitwand
-Covellite Brick Wall=Covellitziegelwand
-Covellite Block Wall=Covellitblockwand
-Cracked Covellite Brick Wall=Rissige Covellitziegelwand
-Cobbled Covellite Wall=Gepflasterte Covellitwand
-
-Crocoite Wall=Crocoitwand
-Crocoite Brick Wall=Crocoitziegelwand
-Crocoite Block Wall=Crocoitblockwand
-Cracked Crocoite Brick Wall=Rissige Crocoitziegelwand
-
-Diorite Wall=Dioritwand
-Diorite Brick Wall=Dioritziegelwand
-Diorite Block Wall=Dioritblockwand
-Cracked Diorite Brick Wall=Rissige Dioritziegelwand
-Cobbled Diorite Wall=Gepflasterte Dioritwand
-
-Erythrite Wall=Erythritwand
-Erythrite Brick Wall=Erythritziegelwand
-Erythrite Block Wall=Erythritblockwand
-Cracked Erythrite Brick Wall=Rissige Erythritziegelwand
-
-Eudialite Wall=Eudialitwand
-Eudialite Brick Wall=Eudialitziegelwand
-Eudialite Block Wall=Eudialitblockwand
-Cracked Eudialite Brick Wall=Rissige Eudialitziegelwand
-
-Fluorite Wall=Fluoritwand
-Fluorite Brick Wall=Fluoritziegelwand
-Fluorite Block Wall=Fluoritblockwand
-Cracked Fluorite Brick Wall=Rissige Fluoritziegelwand
-
-Gabbro Wall=Gabbrowand
-Cobbled Gabbro Wall=Gepflasterte Gabbrowand
-Gabbro Brick Wall=Gabbroziegelwand
-Gabbro Block Wall=Gabbroblockwand
-Cracked Gabbro Brick Wall=Rissige Gabbroziegelwand
-
-Galena Wall=Galenawand
-Galena Brick Wall=Galenaziegelwand
-Galena Block Wall=Galenablockwand
-Cracked Galena Brick Wall=Rissige Galenaziegelwand
-
-Black Granite Wall=Schwarze Granitwand
-Black Granite Brick Wall=Schwarze Granitziegelwand
-Black Granite Block Wall=Schwarze Granitblockwand
-Cracked Black Granite Brick Wall=Rissige schwarze Granitziegelwand
-Cobbled Black Granite Wall=Gepflasterte schwarze Granitwand
-
-Blue Granite Wall=Blaue Granitwand
-Blue Granite Brick Wall=Blaue Granitziegelwand
-Blue Granite Block Wall=Blaue Granitblockwand
-Cracked Blue Granite Brick Wall=Rissige blaue Granitziegelwand
-Cobbled Blue Granite Wall=Gepflasterte blaue Granitwand
-
-Gray Granite Wall=Graue Granitwand
-Gray Granite Brick Wall=Graue Granitziegelwand
-Gray Granite Block Wall=Graue Granitblockwand
-Cracked Gray Granite Brick Wall=Rissige graue Granitziegelwand
-Cobble Gray Granite Wall=Gepflasterte graue Granitwand
-
-Green Granite Wall=Grüne Granitwand
-Green Granite Brick Wall=Grüne Granitziegelwand
-Green Granite Block Wall=Grüne Granitblockwand
-Cracked Green Granite Brick Wall=Rissige grüne Granitziegelwand
-Cobbled Green Granite Wall=Gepflasterte grüne Granitwand
-
-Pink Granite Wall=Rosa Granitwand
-Pink Granite Brick Wall=Rosa Granitziegelwand
-Pink Granite Block Wall=Rosa Granitblockwand
-Cracked Pink Granite Brick Wall=Rissige rosa Granitziegelwand
-Cobbled Pink Granite Wall=Gepflasterte rosa Granitwand
-
-Red Granite Wall=Rote Granitwand
-Red Granite Brick Wall=Rote Granitziegelwand
-Red Granite Block Wall=Rote Granitblockwand
-Cracked Red Granite Brick Wall=Rissige rote Granitziegelwand
-Cobbled Red Granite Wall=Gepflasterte rote Granitwand
-
-White Granite Wall=Weiße Granitwand
-White Granite Brick Wall=Weiße Granitziegelwand
-White Granite Block Wall=Weiße Granitblockwand
-Cracked White Granite Brick Wall=Rissige weiße Granitziegelwand
-Cobbled White Granite Wall=Gepflasterte weiße Granitwand
-
-Yellow Granite Wall=Gelbe Granitwand
-Yellow Granite Brick Wall=Gelbe Granitziegelwand
-Yellow Granite Block Wall=Gelbe Granitblockwand
-Cracked Yellow Granite Brick Wall=Rissige gelbe Granitziegelwand
-Cobbled Yellow Granite Wall=Gepflasterte gelbe Granitwand
-
-Heliodor Wall=Heliodorwand
-Heliodor Brick Wall=Heliodorziegelwand
-Heliodor Block Wall=Heliodorblockwand
-Cracked Heliodor Brick Wall=Rissige Heliodorziegelwand
-
-Howlite Wall=Howlitwand
-Howlite Brick Wall=Howlitziegelwand
-Howlite Block Wall=Howlitblockwand
-Cracked Howlite Brick Wall=Rissige Howlitziegelwand
-Cobbled Howlite Wall=Gepflasterte Howlitwand
-
-Ilvaite Wall=Ilvaitwand
-Ilvaite Brick Wall=Ilvaitziegelwand
-Ilvaite Block Wall=Ilvaitblockwand
-Cracked Ilvaite Brick Wall=Rissige Ilvaitziegelwand
-Cobbled Ilvaite Wall=Gepflasterte Ilvaitwand
-
-Jade Wall=Jadewand
-Jade Brick Wall=Jadeziegelwand
-Jade Block Wall=Jadeblockwand
-Cracked Jade Brick Wall=Rissige Jadeziegelwand
-Cobbled Jade Wall=Gepflasterte Jadewand
-
-Red Jasper Wall=Rote Jaspiswand
-Red Jasper Brick Wall=Rote Jaspisziegelwand
-Red Jasper Block Wall=Rote Jaspisblockwand
-Cracked Red Jasper Brick Wall=Gerissene rote Jaspisziegelwand
-Cobbled Red Jasper Wall=Gerumpelte rote Jaspiswand
-
-Kyanite Wall=Kyanitwand
-Kyanite Brick Wall=Kyanitziegelwand
-Kyanite Block Wall=Kyanitblockwand
-Cracked Kyanite Brick Wall=Rissige Kyanitziegelwand
-Cobbled Kyanite Wall=Gepflasterte Kyanitwand
-
-Lapis Lazuli Wall=Lapislazuliwand
-Lapis Lazuli Brick Wall=Lapislazuliziegelwand
-Lapis Lazuli Block Wall=Lapislazuliblockwand
-Cracked Lapis Lazuli Brick Wall=Rissige Lapislazuliziegelwand
-
-Lepidolite=Lepidolith
-Lepidolite Block=Lepidolithblock
-Lepidolite Brick=Lepidolithziegel
-Cracked Lepidolite Brick=Gerissener Lepidolithziegel
-Cobbled Lepidolite=Gerumpelter Lepidolith
-
-Blue Limestone Wall=Blaue Kalksteinwand
-Blue Limestone Brick Wall=Blaue Kalksteinziegelwand
-Blue Limestone Block Wall=Blaue Kalksteinblockwand
-Cracked Blue Limestone Brick Wall=Rissige blaue Kalksteinziegelwand
-Cobbled Blue Limestone Wall=Gepflasterte blaue Kalksteinwand
-
-White Limestone Wall=Weiße Kalksteinwand
-White Limestone Brick Wall=Weiße Kalksteinziegelwand
-White Limestone Block Wall=Weiße Kalksteinblockwand
-Cracked White Limestone Brick Wall=Rissige weiße Kalksteinziegelwand
-Cobbled White Limestone Wall=Gepflasterte weiße Kalksteinwand
-
-Marble Wall=Marmorwand
-Marble Brick Wall=Marmorziegelwand
-Marble Block Wall=Marmorblockwand
-Cracked Marble Brick Wall=Rissige Marmorziegelwand
-Cobbled Marble Wall=Gepflasterte Marmorwand
-
-Moonstone Wall=Mondsteinwand
-Moonstone Brick Wall=Mondsteinziegelwand
-Moonstone Block Wall=Mondsteinblockwand
-Cracked Moonstone Brick Wall=Gerissene Mondsteinziegelwand
-
-Morion Quartz Wall=Morionquarzwand
-Morion Quartz Brick Wall=Morionquarzziegelwand
-Morion Quartz Block Wall=Morionquartzblockwand
-Cracked Morion Quartz Brick Wall=Rissige Morionquarzziegelwand
-
-Mudstone Wall=Schlammsteinwand
-Cobbled Mudstone Wall=Gepflasterte Schlammsteinwand
-Mudstone Brick Wall=Schlammsteinziegelwand
-Mudstone Block Wall=Schlammsteinblockwand
-Cracked Mudstone Brick Wall=Rissige Schlammsteinziegelwand
-
-Prasiolite Wall=Prasiolithwand
-Prasiolite Brick Wall=Prasiolithziegelwand
-Prasiolite Block Wall=Prasiolithblockwand
-Cracked Prasiolite Brick Wall=Rissige Prasiolithziegelwand
-
-Pumice Wall=Bimssteinwand
-Pumice Brick Wall=Bimssteinziegelwand
-Pumice Block Wall=Bimssteinblockwand
-Cracked Pumice Brick Wall=Rissige Bimssteinziegelwand
-
-Pyrite Wall=Pyritwand
-Pyrite Brick Wall=Pyritziegelwand
-Pyrite Block Wall=Pyritblockwand
-Cracked Pyrite Brick Wall=Rissige Pyritziegelwand
-
-Quartz Wall=Quarzwand
-Quartz Brick Wall=Quarzziegelwand
-Quartz Block Wall=Quarzblockwand
-Cracked Quartz Brick Wall=Rissige Quarzziegelwand
-
-Rhodonite Wall=Rhodonitwand
-Rhodonite Brick Wall=Rhodonitziegelwand
-Rhodonite Block Wall=Rhodonitblockwand
-Cracked Rhodonite Brick Wall=Gerissene Rhodonitziegelwand
-Cobbled Rhodonite Wall=Gefaste Rhodonitwand
-
-Rose Quartz Wall=Rosenquarzwand
-Rose Quartz Brick Wall=Rosenquarzziegelwand
-Rose Quartz Block Wall=Rosenquartzblockwand
-Cracked Rose Quartz Brick Wall=Rissige Rosenquarzziegelwand
-
-Scoria Wall=Skoriawand
-Scoria Brick Wall=Skoriaziegelwand
-Scoria Block Wall=Skoriablockwand
-Cracked Scoria Brick Wall=Rissige Skoriaziegelwand
-Cobbled Scoria Wall=Gepflasterte Skoriawand
-
-Serpentine Wall=Serpentinwand
-Cobbled Serpentine Wall=Gepflasterte Serpentinwand
-Serpentine Brick Wall=Serpentinziegelwand
-Serpentine Block Wall=Serpentinblockwand
-Cracked Serpentine Brick Wall=Rissige Serpentinziegelwand
-
-Shale Wall=Schieferwand
-Shale Brick Wall=Schieferziegelwand
-Shale Block Wall=Schieferblockwand
-Cracked Shale Brick Wall=Rissige Schieferziegelwand
-Cobbled Shale Wall=Gepflasterte Schieferwand
-
-Slate Wall=Schiefertafelwand
-Slate Brick Wall=Schiefertafelziegelwand
-Slate Block Wall=Schiefertafelblockwand
-Cracked Slate Brick Wall=Rissige Schiefertafelziegelwand
-Cobbled Slate Wall=Gepflasterte Schiefertafelwand
-Slate Tile Wall=Schiefertafelfliesenwand
-
-Smokey Quartz Wall=Rauchquarzwand
-Smokey Quartz Brick Wall=Rauchquarzziegelwand
-Smokey Quartz Block Wall=Rauchquarzblockwand
-Cracked Smokey Quartz Brick Wall=Rissige Rauchquarzziegelwand
-
-Soapstone Wall=Specksteinwand
-Soapstone Brick Wall=Specksteinziegelwand
-Soapstone Block Wall=Specksteinblockwand
-Cracked Soapstone Brick Wall=Rissige Specksteinziegelwand
-
-Sodalite Wall=Sodalitwand
-Cobbled Sodalite Wall=Gepflasterte Sodalitwand
-Sodalite Brick Wall=Sodalitziegelwand
-Sodalite Block Wall=Sodalitblockwand
-Cracked Sodalite Brick Wall=Rissige Sodalitziegelwand
-
-Sugilite Wall=Sugilitwand
-Sugilite Brick Wall=Sugilitziegelwand
-Sugilite Block Wall=Sugilitblockwand
-Cracked Sugilite Brick Wall=Rissige Sugilitziegelwand
-Cobbled Sugilite Wall=Gepflasterte Sugilitwand
-
-Green Tourmaline Wall=Grüne Turmalinwand
-Green Tourmaline Brick Wall=Grüner Turmalinziegelwand
-Green Tourmaline Block Wall=Grüner Turmalinblockwand
-Cracked Green Tourmaline Brick Wall=Gerissene grüne Turmalinziegelwand
-
-Paraiba Tourmaline Wall=Paraíba-Turmalinwand
-Paraiba Tourmaline Brick Wall=Paraíba-Turmalinziegelwand
-Paraiba Tourmaline Block Wall=Paraíba-Turmalinblockwand
-Cracked Paraiba Tourmaline Brick Wall=Gerissene Paraíba-Turmalinziegelwand
-
-Pink Tourmaline Wall=Rosa Turmalinwand
-Pink Tourmaline Brick Wall=Rosa Turmalinziegelwand
-Pink Tourmaline Block Wall=Rosa Turmalinblockwand
-Cracked Pink Tourmaline Brick Wall=Gerissene rosa Turmalinziegelwand
-
-Travertine Wall=Travertinwand
-Cobbled Travertine Wall=Gepflasterte Travertinwand
-Travertine Brick Wall=Travertinziegelwand
-Travertine Block Wall=Travertinblockwand
-Cracked Travertine Brick Wall=Rissige Travertinziegelwand
-
-Yellow Travertine Wall=Gelber Travertinwand
-Cobbled Yellow Travertine Wall=Gepflasterte gelbe Travertinwand
-Yellow Travertine Brick Wall=Gelbe Travertinziegelwand
-Yellow Travertine Block Wall=Gelber Travertinblockwand
-Cracked Yellow Travertine Brick Wall=Rissige gelbe Travertinziegelwand
-
-Beige Tuff Wall=Beige Tuffwand
-Cobbled Beige Tuff Wall=Gepflasterte beige Tuffwand
-Beige Tuff Block Wall=Beige Tuffblockwand
-Beige Tuff Brick Wall=Beige Tuffziegelwand
-Cracked Beige Tuff Brick Wall=Rissige Beige Tuffziegelwand
-
-Grey Tuff Wall=Graue Tuffwand
-Cobbled Grey Tuff Wall=Gepflasterte graue Tuffwand
-Grey Tuff Block Wall=Graue Tuffblockwand
-Grey Tuff Brick Wall=Graue Tuffziegelwand
-Cracked Grey Tuff Brick Wall=Rissige graue Tuffziegelwand
-
-Red Tuff Wall=Rote Tuffwand
-Cobbled Red Tuff Wall=Gepflasterte rote Tuffwand
-Red Tuff Block Wall=Rote Tuffblockwand
-Red Tuff Brick Wall=Rote Tuffziegelwand
-Cracked Red Tuff Brick Wall=Rissige rote Tuffziegelwand
-
-Turquoise Wall=Türkiswand
-Turquoise Brick Wall=Türkisziegelwand
-Turquoise Block Wall=Türkisblockwand
-Cracked Turquoise Brick Wall=Rissige Türkisziegelwand
-Cobbled Turquoise Wall=Gepflasterte Türkiswand
-
-Vivianite Wall=Vivianitwand
-Vivianite Brick Wall=Vivianitziegelwand
-Vivianite Block Wall=Vivianitblockwand
-Cracked Vivianite Brick Wall=Rissige Vivianitziegelwand
+Andesite Wall=Andesitmauer
+Andesite Block Wall=Andesitblockmauer
+Andesite Brick Wall=Andesitziegelmauer
+Cracked Andesite Brick Wall=Rissige Andesitziegelmauer
+Cobbled Andesite Wall=Andesitkopfsteinpflastermauer
+
+Basalt Wall=Basaltmauer
+Basalt Block Wall=Basaltblockmauer
+Basalt Brick Wall=Basaltziegelmauer
+Cracked Basalt Brick Wall=Rissige Basaltziegelmauer
+Cobbled Basalt Wall=Basaltkopfsteinpflastermauer
+Basalt Tile Wall=Basaltfliesenmauer
+
+Black Moonstone Wall=Schwarze Mondsteinmauer
+Black Moonstone Brick Wall=Schwarze Mondsteinziegelmauer
+Black Moonstone Block Wall=Schwarze Mondsteinblockmauer
+Cracked Black Moonstone Brick Wall=Rissige schwarze Mondsteinziegelmauer
+
+Calcite Wall=Calcitmauer
+Calcite Brick Wall=Calcitziegelmauer
+Calcite Block Wall=Calcitblockmauer
+Cracked Calcite Brick Wall=Rissige Calcitziegelmauer
+
+Grey Calcite Wall=Graue Calcitmauer
+Grey Calcite Brick Wall=Graue Calcitziegelmauer
+Grey Calcite Block Wall=Graue Calcitblockmauer
+Cracked Grey Calcite Brick Wall=Rissige graue Calcitziegelmauer
+
+Orange Calcite Wall=Orange Calcitmauer
+Orange Calcite Brick Wall=Orange Calcitziegelmauer
+Orange Calcite Block Wall=Orange Calcitblockmauer
+Cracked Orange Calcite Brick Wall=Rissige orange Calcitziegelmauer
+
+Carnotite Wall=Carnotitmauer
+Carnotite Brick Wall=Carnotitziegelmauer
+Carnotite Block Wall=Carnotitblockmauer
+Cracked Carnotite Brick Wall=Rissige Carnotitziegelmauer
+Cobbled Carnotite Wall=Carnotitkopfsteinpflastermauer
+
+Celestine Wall=Cölestinmauer
+Celestine Brick Wall=Cölestinziegelmauer
+Celestine Block Wall=Cölestinblockmauer
+Cracked Celestine Brick Wall=Rissige Cölestinziegelmauer
+
+Chalcanthite Wall=Chalkanthitmauer
+Chalcanthite Brick Wall=Chalkanthitziegelmauer
+Chalcanthite Block Wall=Chalkanthitblockmauer
+Cracked Chalcanthite Brick Wall=Rissige Chalkanthitziegelmauer
+Cobbled Chalcanthite Wall=Chalkanthitkopfsteinpflastermauer
+
+Chrysoprase Wall=Chrysoprasmauer
+Chrysoprase Brick Wall=Chrysoprasziegelmauer
+Chrysoprase Block Wall=Chrysoprasblockmauer
+Cracked Chrysoprase Brick Wall=Rissige Chrysoprasziegelmauer
+
+Citrine Wall=Citrinmauer
+Citrine Brick Wall=Citrinziegelmauer
+Citrine Block Wall=Citrinblockmauer
+Cracked Citrine Brick Wall=Rissige Citrinziegelmauer
+
+Covellite Wall=Covellinmauer
+Covellite Brick Wall=Covellinziegelmauer
+Covellite Block Wall=Covellinblockmauer
+Cracked Covellite Brick Wall=Rissige Covellinziegelmauer
+Cobbled Covellite Wall=Covellinkopfsteinpflastermauer
+
+Crocoite Wall=Krokoitmauer
+Crocoite Brick Wall=Krokoitziegelmauer
+Crocoite Block Wall=Krokoitblockmauer
+Cracked Crocoite Brick Wall=Rissige Krokoitziegelmauer
+
+Diorite Wall=Dioritmauer
+Diorite Brick Wall=Dioritziegelmauer
+Diorite Block Wall=Dioritblockmauer
+Cracked Diorite Brick Wall=Rissige Dioritziegelmauer
+Cobbled Diorite Wall=Dioritkopfsteinpflastermauer
+
+Erythrite Wall=Erythrinmauer
+Erythrite Brick Wall=Erythrinziegelmauer
+Erythrite Block Wall=Erythrinblockmauer
+Cracked Erythrite Brick Wall=Rissige Erythrinziegelmauer
+
+Eudialite Wall=Eudialytmauer
+Eudialite Brick Wall=Eudialytziegelmauer
+Eudialite Block Wall=Eudialytblockmauer
+Cracked Eudialite Brick Wall=Rissige Eudialytziegelmauer
+
+Fluorite Wall=Fluoritmauer
+Fluorite Brick Wall=Fluoritziegelmauer
+Fluorite Block Wall=Fluoritblockmauer
+Cracked Fluorite Brick Wall=Rissige Fluoritziegelmauer
+
+Gabbro Wall=Gabbromauer
+Cobbled Gabbro Wall=Gabbrokopfsteinpflastermauer
+Gabbro Brick Wall=Gabbroziegelmauer
+Gabbro Block Wall=Gabbroblockmauer
+Cracked Gabbro Brick Wall=Rissige Gabbroziegelmauer
+
+Galena Wall=Galenitmauer
+Galena Brick Wall=Galenitziegelmauer
+Galena Block Wall=Galenitblockmauer
+Cracked Galena Brick Wall=Rissige Galenitziegelmauer
+
+Geyserite Wall=Geyseritmauer
+Geyserite Block Wall=Geyseritblockmauer
+Cobbled Geyserite Wall=Geyseritkopfsteinpflastermauer
+Geyserite Brick Wall=Geyseritziegelmauer
+Cracked Geyserite Brick Wall=Rissige Geyseritziegelmauer
+
+Gneiss Wall=Gneismauer
+Gneiss Block Wall=Gneisblockmauer
+Cobbled Gneiss Wall=Gneiskopfsteinpflastermauer
+Gneiss Brick Wall=Gneisziegelmauer
+Cracked Gneiss Brick Wall=Rissige Gneisziegelmauer
+
+Black Granite Wall=Schwarze Granitmauer
+Black Granite Brick Wall=Schwarze Granitziegelmauer
+Black Granite Block Wall=Schwarze Granitblockmauer
+Cracked Black Granite Brick Wall=Rissige schwarze Granitziegelmauer
+Cobbled Black Granite Wall=Schwarze Granitkopfsteinpflastermauer
+
+Blue Granite Wall=Blaue Granitmauer
+Blue Granite Brick Wall=Blaue Granitziegelmauer
+Blue Granite Block Wall=Blaue Granitblockmauer
+Cracked Blue Granite Brick Wall=Rissige blaue Granitziegelmauer
+Cobbled Blue Granite Wall=Blaue Granitkopfsteinpflastermauer
+
+Gray Granite Wall=Graue Granitmauer
+Gray Granite Brick Wall=Graue Granitziegelmauer
+Gray Granite Block Wall=Graue Granitblockmauer
+Cracked Gray Granite Brick Wall=Rissige graue Granitziegelmauer
+Cobbled Gray Granite Wall=Graue Granitkopfsteinpflastermauer
+
+Green Granite Wall=Grüne Granitmauer
+Green Granite Brick Wall=Grüne Granitziegelmauer
+Green Granite Block Wall=Grüne Granitblockmauer
+Cracked Green Granite Brick Wall=Rissige grüne Granitziegelmauer
+Cobbled Green Granite Wall=Grüne Granitkopfsteinpflastermauer
+
+Pink Granite Wall=Rosa Granitmauer
+Pink Granite Brick Wall=Rosa Granitziegelmauer
+Pink Granite Block Wall=Rosa Granitblockmauer
+Cracked Pink Granite Brick Wall=Rissige rosa Granitziegelmauer
+Cobbled Pink Granite Wall=Rosa Granitkopfsteinpflastermauer
+
+Red Granite Wall=Rote Granitmauer
+Red Granite Brick Wall=Rote Granitziegelmauer
+Red Granite Block Wall=Rote Granitblockmauer
+Cracked Red Granite Brick Wall=Rissige rote Granitziegelmauer
+Cobbled Red Granite Wall=Rote Granitkopfsteinpflastermauer
+
+White Granite Wall=Weiße Granitmauer
+White Granite Brick Wall=Weiße Granitziegelmauer
+White Granite Block Wall=Weiße Granitblockmauer
+Cracked White Granite Brick Wall=Rissige weiße Granitziegelmauer
+Cobbled White Granite Wall=Weiße Granitkopfsteinpflastermauer
+
+Yellow Granite Wall=Gelbe Granitmauer
+Yellow Granite Brick Wall=Gelbe Granitziegelmauer
+Yellow Granite Block Wall=Gelbe Granitblockmauer
+Cracked Yellow Granite Brick Wall=Rissige gelbe Granitziegelmauer
+Cobbled Yellow Granite Wall=Gelbe Granitkopfsteinpflastermauer
+
+Heliodor Wall=Heliodormauer
+Heliodor Brick Wall=Heliodorziegelmauer
+Heliodor Block Wall=Heliodorblockmauer
+Cracked Heliodor Brick Wall=Rissige Heliodorziegelmauer
+
+Howlite Wall=Howlithmauer
+Howlite Brick Wall=Howlithziegelmauer
+Howlite Block Wall=Howlithblockmauer
+Cracked Howlite Brick Wall=Rissige Howlithziegelmauer
+Cobbled Howlite Wall=Howlithkopfsteinpflastermauer
+
+Ilvaite Wall=Ilvaitmauer
+Ilvaite Brick Wall=Ilvaitziegelmauer
+Ilvaite Block Wall=Ilvaitblockmauer
+Cracked Ilvaite Brick Wall=Rissige Ilvaitziegelmauer
+Cobbled Ilvaite Wall=Ilvaitkopfsteinpflastermauer
+
+Jade Wall=Jademauer
+Jade Brick Wall=Jadeziegelmauer
+Jade Block Wall=Jadeblockmauer
+Cracked Jade Brick Wall=Rissige Jadeziegelmauer
+Cobbled Jade Wall=Jadekopfsteinpflastermauer
+
+Red Jasper Wall=Rote Jaspismauer
+Red Jasper Brick Wall=Rote Jaspisziegelmauer
+Red Jasper Block Wall=Rote Jaspisblockmauer
+Cracked Red Jasper Brick Wall=Rissige rote Jaspisziegelmauer
+Cobbled Red Jasper Wall=Rote Jaspiskopfsteinpflastermauer
+
+Kyanite Wall=Kyanitmauer
+Kyanite Brick Wall=Kyanitziegelmauer
+Kyanite Block Wall=Kyanitblockmauer
+Cracked Kyanite Brick Wall=Rissige Kyanitziegelmauer
+Cobbled Kyanite Wall=Kyanitkopfsteinpflastermauer
+
+Lapis Lazuli Wall=Lapislazulimauer
+Lapis Lazuli Brick Wall=Lapislazuliziegelmauer
+Lapis Lazuli Block Wall=Lapislazuliblockmauer
+Cracked Lapis Lazuli Brick Wall=Rissige Lapislazuliziegelmauer
+
+Lepidolite Wall=Lepidolithmauer
+Lepidolite Brick Wall=Lepidolithziegelmauer
+Lepidolite Block Wall=Lepidolithblockmauer
+Cracked Lepidolite Brick Wall=Rissige Lepidolithziegelmauer
+Cobbled Lepidolite Wall=Lepidolithkopfsteinpflastermauer
+
+Blue Limestone Wall=Blaue Kalksteinmauer
+Blue Limestone Brick Wall=Blaue Kalksteinziegelmauer
+Blue Limestone Block Wall=Blaue Kalksteinblockmauer
+Cracked Blue Limestone Brick Wall=Rissige blaue Kalksteinziegelmauer
+Cobbled Blue Limestone Wall=Blaue Kalksteinkopfsteinpflastermauer
+
+White Limestone Wall=Weiße Kalksteinmauer
+White Limestone Brick Wall=Weiße Kalksteinziegelmauer
+White Limestone Block Wall=Weiße Kalksteinblockmauer
+Cracked White Limestone Brick Wall=Rissige weiße Kalksteinziegelmauer
+Cobbled White Limestone Wall=Weiße Kalksteinkopfsteinpflastermauer
+
+Marble Wall=Marmormauer
+Marble Brick Wall=Marmorziegelmauer
+Marble Block Wall=Marmorblockmauer
+Cracked Marble Brick Wall=Rissige Marmorziegelmauer
+Cobbled Marble Wall=Marmorkopfsteinpflastermauer
+
+Moonstone Wall=Mondsteinmauer
+Moonstone Brick Wall=Mondsteinziegelmauer
+Moonstone Block Wall=Mondsteinblockmauer
+Cracked Moonstone Brick Wall=Rissige Mondsteinziegelmauer
+
+Morion Quartz Wall=Morionmauer
+Morion Quartz Brick Wall=Morionziegelmauer
+Morion Quartz Block Wall=Morionblockmauer
+Cracked Morion Quartz Brick Wall=Rissige Morionziegelmauer
+
+Mudstone Wall=Schlammsteinmauer
+Cobbled Mudstone Wall=Schlammsteinkopfsteinpflastermauer
+Mudstone Brick Wall=Schlammsteinziegelmauer
+Mudstone Block Wall=Schlammsteinblockmauer
+Cracked Mudstone Brick Wall=Rissige Schlammsteinziegelmauer
+
+Prasiolite Wall=Prasiolithmauer
+Prasiolite Brick Wall=Prasiolithziegelmauer
+Prasiolite Block Wall=Prasiolithblockmauer
+Cracked Prasiolite Brick Wall=Rissige Prasiolithziegelmauer
+
+Pumice Wall=Bimssteinmauer
+Pumice Brick Wall=Bimssteinziegelmauer
+Pumice Block Wall=Bimssteinblockmauer
+Cracked Pumice Brick Wall=Rissige Bimssteinziegelmauer
+
+Pyrite Wall=Pyritmauer
+Pyrite Brick Wall=Pyritziegelmauer
+Pyrite Block Wall=Pyritblockmauer
+Cracked Pyrite Brick Wall=Rissige Pyritziegelmauer
+
+Quartz Wall=Quarzmauer
+Quartz Brick Wall=Quarzziegelmauer
+Quartz Block Wall=Quarzblockmauer
+Cracked Quartz Brick Wall=Rissige Quarzziegelmauer
+
+Rhodonite Wall=Rhodonitmauer
+Rhodonite Brick Wall=Rhodonitziegelmauer
+Rhodonite Block Wall=Rhodonitblockmauer
+Cracked Rhodonite Brick Wall=Rissige Rhodonitziegelmauer
+Cobbled Rhodonite Wall=Rhodonitkopfsteinpflastermauer
+
+Rose Quartz Wall=Rosenquarzmauer
+Rose Quartz Brick Wall=Rosenquarzziegelmauer
+Rose Quartz Block Wall=Rosenquarzblockmauer
+Cracked Rose Quartz Brick Wall=Rissige Rosenquarzziegelmauer
+
+Scoria Wall=Schlackemauer
+Scoria Brick Wall=Schlackeziegelmauer
+Scoria Block Wall=Schlackeblockmauer
+Cracked Scoria Brick Wall=Rissige Schlackeziegelmauer
+Cobbled Scoria Wall=Schlackekopfsteinpflastermauer
+
+Serpentine Wall=Serpentinitmauer
+Cobbled Serpentine Wall=Serpentinitkopfsteinpflastermauer
+Serpentine Brick Wall=Serpentinitziegelmauer
+Serpentine Block Wall=Serpentinitblockmauer
+Cracked Serpentine Brick Wall=Rissige Serpentinitziegelmauer
+
+Shale Wall=Tonschiefermauer
+Shale Brick Wall=Tonschieferziegelmauer
+Shale Block Wall=Tonschieferblockmauer
+Cracked Shale Brick Wall=Rissige Tonschieferziegelmauer
+Cobbled Shale Wall=Tonschieferkopfsteinpflastermauer
+
+Slate Wall=Schiefermauer
+Slate Brick Wall=Schieferziegelmauer
+Slate Block Wall=Schieferblockmauer
+Cracked Slate Brick Wall=Rissige Schieferziegelmauer
+Cobbled Slate Wall=Schieferkopfsteinpflastermauer
+Slate Tile Wall=Schieferfliesenmauer
+
+Smokey Quartz Wall=Rauchquarzmauer
+Smokey Quartz Brick Wall=Rauchquarzziegelmauer
+Smokey Quartz Block Wall=Rauchquarzblockmauer
+Cracked Smokey Quartz Brick Wall=Rissige Rauchquarzziegelmauer
+
+Soapstone Wall=Specksteinmauer
+Soapstone Brick Wall=Specksteinziegelmauer
+Soapstone Block Wall=Specksteinblockmauer
+Cracked Soapstone Brick Wall=Rissige Specksteinziegelmauer
+
+Sodalite Wall=Sodalithmauer
+Cobbled Sodalite Wall=Sodalithkopfsteinpflastermauer
+Sodalite Brick Wall=Sodalithziegelmauer
+Sodalite Block Wall=Sodalithblockmauer
+Cracked Sodalite Brick Wall=Rissige Sodalithziegelmauer
+
+Sugilite Wall=Sugilithmauer
+Sugilite Brick Wall=Sugilithziegelmauer
+Sugilite Block Wall=Sugilithblockmauer
+Cracked Sugilite Brick Wall=Rissige Sugilithziegelmauer
+Cobbled Sugilite Wall=Sugilithkopfsteinpflastermauer
+
+Green Tourmaline Wall=Grüne Turmalinmauer
+Green Tourmaline Brick Wall=Grüne Turmalinziegelmauer
+Green Tourmaline Block Wall=Grüne Turmalinblockmauer
+Cracked Green Tourmaline Brick Wall=Rissige grüne Turmalinziegelmauer
+
+Paraiba Tourmaline Wall=Paraíba-Turmalinmauer
+Paraiba Tourmaline Brick Wall=Paraíba-Turmalinziegelmauer
+Paraiba Tourmaline Block Wall=Paraíba-Turmalinblockmauer
+Cracked Paraiba Tourmaline Brick Wall=Rissige Paraíba-Turmalinziegelmauer
+
+Pink Tourmaline Wall=Rosa Turmalinmauer
+Pink Tourmaline Brick Wall=Rosa Turmalinziegelmauer
+Pink Tourmaline Block Wall=Rosa Turmalinblockmauer
+Cracked Pink Tourmaline Brick Wall=Rissige rosa Turmalinziegelmauer
+
+Travertine Wall=Travertinmauer
+Cobbled Travertine Wall=Travertinkopfsteinpflastermauer
+Travertine Brick Wall=Travertinziegelmauer
+Travertine Block Wall=Travertinblockmauer
+Cracked Travertine Brick Wall=Rissige Travertinziegelmauer
+
+Yellow Travertine Wall=Gelbe Travertinmauer
+Cobbled Yellow Travertine Wall=Gelbe Travertinkopfsteinpflastermauer
+Yellow Travertine Brick Wall=Gelbe Travertinziegelmauer
+Yellow Travertine Block Wall=Gelbe Travertinblockmauer
+Cracked Yellow Travertine Brick Wall=Rissige gelbe Travertinziegelmauer
+
+Beige Tuff Wall=Beige Tuffmauer
+Cobbled Beige Tuff Wall=Beige Tuffkopfsteinpflastermauer
+Beige Tuff Block Wall=Beige Tuffblockmauer
+Beige Tuff Brick Wall=Beige Tuffziegelmauer
+Cracked Beige Tuff Brick Wall=Rissige beige Tuffziegelmauer
+
+Grey Tuff Wall=Graue Tuffmauer
+Cobbled Grey Tuff Wall=Graue Tuffkopfsteinpflastermauer
+Grey Tuff Block Wall=Graue Tuffblockmauer
+Grey Tuff Brick Wall=Graue Tuffziegelmauer
+Cracked Grey Tuff Brick Wall=Rissige graue Tuffziegelmauer
+
+Red Tuff Wall=Rote Tuffmauer
+Cobbled Red Tuff Wall=Rote Tuffkopfsteinpflastermauer
+Red Tuff Block Wall=Rote Tuffblockmauer
+Red Tuff Brick Wall=Rote Tuffziegelmauer
+Cracked Red Tuff Brick Wall=Rissige rote Tuffziegelmauer
+
+Turquoise Wall=Türkismauer
+Turquoise Brick Wall=Türkisziegelmauer
+Turquoise Block Wall=Türkisblockmauer
+Cracked Turquoise Brick Wall=Rissige Türkisziegelmauer
+Cobbled Turquoise Wall=Türkiskopfsteinpflastermauer
+
+Vivianite Wall=Vivianitmauer
+Vivianite Brick Wall=Vivianitziegelmauer
+Vivianite Block Wall=Vivianitblockmauer
+Cracked Vivianite Brick Wall=Rissige Vivianitziegelmauer
 
 ### stairs.lua ###
+
+Aegirine Slab=Ägirinplatte
 
 Blue Agate Slab=Blaue Achatplatte
 Gray Agate Slab=Graue Achatplatte
 Green Agate Slab=Grüne Achatplatte
 Moss Agate Slab=Moosachatplatte
-Orange Agate Slab=Orangefarbene Achatplatte
-Purple Agate Slab=Violette Achatplatte
+Orange Agate Slab=Orange Achatplatte
+Purple Agate Slab=Lila Achatplatte
 Red Agate Slab=Rote Achatplatte
 
 Amazonite Slab=Amazonitplatte
-Cobbled Amazonite Slab=Gepflasterte Amazonitplatte
+Cobbled Amazonite Slab=Amazonitkopfsteinpflasterplatte
 Amazonite Brick Slab=Amazonitziegelplatte
 Amazonite Block Slab=Amazonitblockplatte
 Cracked Amazonite Brick Slab=Rissige Amazonitziegelplatte
@@ -825,21 +864,21 @@ Cracked Amethyst Brick Slab=Rissige Amethystziegelplatte
 
 Andesite Slab=Andesitplatte
 Andesite Block Slab=Andesitblockplatte
-Cobbled Andesite Slab=Gepflasterte Andesitplatte
+Cobbled Andesite Slab=Andesitkopfsteinpflasterplatte
 Andesite Brick Slab=Andesitziegelplatte
-Cobbled Andesite Brick Slab=Gepflasterte Andesitziegelplatte
+Cracked Andesite Brick Slab=Rissige Andesitziegelplatte
 
-Basalt Slab=Basaltsplatte
+Basalt Slab=Basaltplatte
 Basalt Block Slab=Basaltblockplatte
 Basalt Brick Slab=Basaltziegelplatte
 Cracked Basalt Brick Slab=Rissige Basaltziegelplatte
-Cobbled Basalt Slab=Gepflasterte Basaltsplatte
+Cobbled Basalt Slab=Basaltkopfsteinpflasterplatte
 Basalt Tile Slab=Basaltfliesenplatte
 
 Black Moonstone Slab=Schwarze Mondsteinplatte
 Black Moonstone Brick Slab=Schwarze Mondsteinziegelplatte
 Black Moonstone Block Slab=Schwarze Mondsteinblockplatte
-Cracked Black Moonstone Brick Slab=Rissige Schwarze Mondsteinziegelplatte
+Cracked Black Moonstone Brick Slab=Rissige schwarze Mondsteinziegelplatte
 
 Calcite Slab=Calcitplatte
 Calcite Brick Slab=Calcitziegelplatte
@@ -849,29 +888,29 @@ Cracked Calcite Brick Slab=Rissige Calcitziegelplatte
 Grey Calcite Slab=Graue Calcitplatte
 Grey Calcite Brick Slab=Graue Calcitziegelplatte
 Grey Calcite Block Slab=Graue Calcitblockplatte
-Cracked Grey Calcite Brick Slab=Gerissene Platte aus grauem Calcitziegel
+Cracked Grey Calcite Brick Slab=Rissige graue Calcitziegelplatte
 
-Orange Calcite Slab=Orangefarbene Calcitplatte
-Orange Calcite Brick Slab=Orangefarbene Calcitziegelplatte
-Orange Calcite Block Slab=Orangefarbene Calcitblockplatte
-Cracked Orange Calcite Brick Slab=Gerissene Platte aus orangefarbenem Calcitziegel
+Orange Calcite Slab=Orange Calcitplatte
+Orange Calcite Brick Slab=Orange Calcitziegelplatte
+Orange Calcite Block Slab=Orange Calcitblockplatte
+Cracked Orange Calcite Brick Slab=Rissige orange Calcitziegelplatte
 
 Carnotite Slab=Carnotitplatte
 Carnotite Brick Slab=Carnotitziegelplatte
 Carnotite Block Slab=Carnotitblockplatte
 Cracked Carnotite Brick Slab=Rissige Carnotitziegelplatte
-Cobbled Carnotite Slab=Gepflasterte Carnotitplatte
+Cobbled Carnotite Slab=Carnotitkopfsteinpflasterplatte
 
-Celestine Slab=Celestinplatte
-Celestine Brick Slab=Celestinziegelplatte
-Celestine Block Slab=Celestinblockplatte
-Cracked Celestine Brick Slab=Rissige Celestinziegelplatte
+Celestine Slab=Cölestinplatte
+Celestine Brick Slab=Cölestinziegelplatte
+Celestine Block Slab=Cölestinblockplatte
+Cracked Celestine Brick Slab=Rissige Cölestinziegelplatte
 
 Chalcanthite Slab=Chalkanthitplatte
 Chalcanthite Brick Slab=Chalkanthitziegelplatte
 Chalcanthite Block Slab=Chalkanthitblockplatte
-Cracked Chalcanthite Brick Slab=Gerissene Chalkanthitziegelplatte
-Cobbled Chalcanthite Slab=Gerumpelte Chalkanthitplatte
+Cracked Chalcanthite Brick Slab=Rissige Chalkanthitziegelplatte
+Cobbled Chalcanthite Slab=Chalkanthitkopfsteinpflasterplatte
 
 Chrysoprase Slab=Chrysoprasplatte
 Chrysoprase Brick Slab=Chrysoprasziegelplatte
@@ -883,32 +922,32 @@ Citrine Brick Slab=Citrinziegelplatte
 Citrine Block Slab=Citrinblockplatte
 Cracked Citrine Brick Slab=Rissige Citrinziegelplatte
 
-Covellite Slab=Covellitplatte
-Covellite Brick Slab=Covellitziegelplatte
-Covellite Block Slab=Covellitblockplatte
-Cracked Covellite Brick Slab=Rissige Covellitziegelplatte
-Cobbled Covellite Slab=Gepflasterte Covellitplatte
+Covellite Slab=Covellinplatte
+Covellite Brick Slab=Covellinziegelplatte
+Covellite Block Slab=Covellinblockplatte
+Cracked Covellite Brick Slab=Rissige Covellinziegelplatte
+Cobbled Covellite Slab=Covellinkopfsteinpflasterplatte
 
-Crocoite Slab=Crocoitplatte
-Crocoite Brick Slab=Crocoitziegelplatte
-Crocoite Block Slab=Crocoitblockplatte
-Cracked Crocoite Brick Slab=Rissige Crocoitziegelplatte
+Crocoite Slab=Krokoitplatte
+Crocoite Brick Slab=Krokoitziegelplatte
+Crocoite Block Slab=Krokoitblockplatte
+Cracked Crocoite Brick Slab=Rissige Krokoitziegelplatte
 
 Diorite Slab=Dioritplatte
 Diorite Brick Slab=Dioritziegelplatte
 Diorite Block Slab=Dioritblockplatte
 Cracked Diorite Brick Slab=Rissige Dioritziegelplatte
-Cobbled Diorite Slab=Gepflasterte Dioritplatte
+Cobbled Diorite Slab=Dioritkopfsteinpflasterplatte
 
-Erythrite Slab=Erythritplatte
-Erythrite Brick Slab=Erythritziegelplatte
-Erythrite Block Slab=Erythritblockplatte
-Cracked Erythrite Brick Slab=Rissige Erythritziegelplatte
+Erythrite Slab=Erythrinplatte
+Erythrite Brick Slab=Erythrinziegelplatte
+Erythrite Block Slab=Erythrinblockplatte
+Cracked Erythrite Brick Slab=Rissige Erythrinziegelplatte
 
-Eudialite Slab=Eudialitplatte
-Eudialite Brick Slab=Eudialitziegelplatte
-Eudialite Block Slab=Eudialitblockplatte
-Cracked Eudialite Brick Slab=Rissige Eudialitziegelplatte
+Eudialite Slab=Eudialytplatte
+Eudialite Brick Slab=Eudialytziegelplatte
+Eudialite Block Slab=Eudialytblockplatte
+Cracked Eudialite Brick Slab=Rissige Eudialytziegelplatte
 
 Fluorite Slab=Fluoritplatte
 Fluorite Brick Slab=Fluoritziegelplatte
@@ -916,98 +955,110 @@ Fluorite Block Slab=Fluoritblockplatte
 Cracked Fluorite Brick Slab=Rissige Fluoritziegelplatte
 
 Gabbro Slab=Gabbroplatte
-Cobbled Gabbro Slab=Gepflasterte Gabbroplatte
+Cobbled Gabbro Slab=Gabbrokopfsteinpflasterplatte
 Gabbro Brick Slab=Gabbroziegelplatte
 Gabbro Block Slab=Gabbroblockplatte
 Cracked Gabbro Brick Slab=Rissige Gabbroziegelplatte
 
-Galena Slab=Galenaplatte
-Galena Brick Slab=Galenaziegelplatte
-Galena Block Slab=Galenablockplatte
-Cracked Galena Brick Slab=Rissige Galenaziegelplatte
+Galena Slab=Galenitplatte
+Galena Brick Slab=Galenitziegelplatte
+Galena Block Slab=Galenitblockplatte
+Cracked Galena Brick Slab=Rissige Galenitziegelplatte
+
+Geyserite Slab=Geyseritplatte
+Geyserite Block Slab=Geyseritblockplatte
+Cobbled Geyserite Slab=Geyseritkopfsteinpflasterplatte
+Geyserite Brick Slab=Geyseritziegelplatte
+Cracked Geyserite Brick Slab=Rissige Geyseritziegelplatte
+
+Gneiss Slab=Gneisplatte
+Gneiss Block Slab=Gneisblockplatte
+Cobbled Gneiss Slab=Gneiskopfsteinpflasterplatte
+Gneiss Brick Slab=Gneisziegelplatte
+Cracked Gneiss Brick Slab=Rissige Gneisziegelplatte
 
 Black Granite Slab=Schwarze Granitplatte
 Black Granite Brick Slab=Schwarze Granitziegelplatte
 Black Granite Block Slab=Schwarze Granitblockplatte
-Cracked Black Granite Brick Slab=Rissige Schwarze Granitziegelplatte
-Cobbled Black Granite Slab=Gepflasterte Schwarze Granitplatte
+Cracked Black Granite Brick Slab=Rissige schwarze Granitziegelplatte
+Cobbled Black Granite Slab=Schwarze Granitkopfsteinpflasterplatte
 
 Blue Granite Slab=Blaue Granitplatte
 Blue Granite Brick Slab=Blaue Granitziegelplatte
 Blue Granite Block Slab=Blaue Granitblockplatte
-Cracked Blue Granite Brick Slab=Rissige Blaue Granitziegelplatte
-Cobbled Blue Granite Slab=Gepflasterte Blaue Granitplatte
+Cracked Blue Granite Brick Slab=Rissige blaue Granitziegelplatte
+Cobbled Blue Granite Slab=Blaue Granitkopfsteinpflasterplatte
 
 Gray Granite Slab=Graue Granitplatte
 Gray Granite Brick Slab=Graue Granitziegelplatte
 Gray Granite Block Slab=Graue Granitblockplatte
-Cracked Gray Granite Brick Slab=Rissige Graue Granitziegelplatte
-Cobbled Gray Granite Slab=Gepflasterte Graue Granitplatte
+Cracked Gray Granite Brick Slab=Rissige graue Granitziegelplatte
+Cobbled Gray Granite Slab=Graue Granitkopfsteinpflasterplatte
 
 Green Granite Slab=Grüne Granitplatte
 Green Granite Brick Slab=Grüne Granitziegelplatte
 Green Granite Block Slab=Grüne Granitblockplatte
-Cracked Green Granite Brick Slab=Rissige Grüne Granitziegelplatte
-Cobbled Green Granite Slab=Gepflasterte Grüne Granitplatte
+Cracked Green Granite Brick Slab=Rissige grüne Granitziegelplatte
+Cobbled Green Granite Slab=Grüne Granitkopfsteinpflasterplatte
 
 Pink Granite Slab=Rosa Granitplatte
 Pink Granite Brick Slab=Rosa Granitziegelplatte
 Pink Granite Block Slab=Rosa Granitblockplatte
-Cracked Pink Granite Brick Slab=Rissige Rosa Granitziegelplatte
-Cobbled Pink Granite Slab=Gepflasterte Rosa Granitplatte
+Cracked Pink Granite Brick Slab=Rissige rosa Granitziegelplatte
+Cobbled Pink Granite Slab=Rosa Granitkopfsteinpflasterplatte
 
 Red Granite Slab=Rote Granitplatte
 Red Granite Brick Slab=Rote Granitziegelplatte
 Red Granite Block Slab=Rote Granitblockplatte
-Cracked Red Granite Brick Slab=Rissige Rote Granitziegelplatte
-Cobbled Red Granite Slab=Gepflasterte Rote Granitplatte
+Cracked Red Granite Brick Slab=Rissige rote Granitziegelplatte
+Cobbled Red Granite Slab=Rote Granitkopfsteinpflasterplatte
 
 White Granite Slab=Weiße Granitplatte
 White Granite Brick Slab=Weiße Granitziegelplatte
 White Granite Block Slab=Weiße Granitblockplatte
-Cracked White Granite Brick Slab=Rissige Weiße Granitziegelplatte
-Cobbled White Granite Slab=Gepflasterte Weiße Granitplatte
+Cracked White Granite Brick Slab=Rissige weiße Granitziegelplatte
+Cobbled White Granite Slab=Weiße Granitkopfsteinpflasterplatte
 
 Yellow Granite Slab=Gelbe Granitplatte
 Yellow Granite Brick Slab=Gelbe Granitziegelplatte
 Yellow Granite Block Slab=Gelbe Granitblockplatte
-Cracked Yellow Granite Brick Slab=Rissige Gelbe Granitziegelplatte
-Cobbled Yellow Granite Slab=Gepflasterte Gelbe Granitplatte
+Cracked Yellow Granite Brick Slab=Rissige gelbe Granitziegelplatte
+Cobbled Yellow Granite Slab=Gelbe Granitkopfsteinpflasterplatte
 
 Heliodor Slab=Heliodorplatte
 Heliodor Brick Slab=Heliodorziegelplatte
 Heliodor Block Slab=Heliodorblockplatte
 Cracked Heliodor Brick Slab=Rissige Heliodorziegelplatte
 
-Howlite Slab=Howlitplatte
-Howlite Brick Slab=Howlitziegelplatte
-Howlite Block Slab=Howlitblockplatte
-Cracked Howlite Brick Slab=Rissige Howlitziegelplatte
-Cobbled Howlite Slab=Gepflasterte Howlitplatte
+Howlite Slab=Howlithplatte
+Howlite Brick Slab=Howlithziegelplatte
+Howlite Block Slab=Howlithblockplatte
+Cracked Howlite Brick Slab=Rissige Howlithziegelplatte
+Cobbled Howlite Slab=Howlithkopfsteinpflasterplatte
 
 Ilvaite Slab=Ilvaitplatte
 Ilvaite Brick Slab=Ilvaitziegelplatte
 Ilvaite Block Slab=Ilvaitblockplatte
 Cracked Ilvaite Brick Slab=Rissige Ilvaitziegelplatte
-Cobbled Ilvaite Slab=Gepflasterte Ilvaitplatte
+Cobbled Ilvaite Slab=Ilvaitkopfsteinpflasterplatte
 
 Jade Slab=Jadeplatte
 Jade Brick Slab=Jadeziegelplatte
 Jade Block Slab=Jadeblockplatte
 Cracked Jade Brick Slab=Rissige Jadeziegelplatte
-Cobbled Jade Slab=Gepflasterte Jadeplatte
+Cobbled Jade Slab=Jadekopfsteinpflasterplatte
 
 Red Jasper Slab=Rote Jaspisplatte
 Red Jasper Brick Slab=Rote Jaspisziegelplatte
 Red Jasper Block Slab=Rote Jaspisblockplatte
-Cracked Red Jasper Brick Slab=Gerissene rote Jaspisziegelplatte
-Cobbled Red Jasper Slab=Gerumpelte rote Jaspisplatte
+Cracked Red Jasper Brick Slab=Rissige rote Jaspisziegelplatte
+Cobbled Red Jasper Slab=Rote Jaspiskopfsteinpflasterplatte
 
 Kyanite Slab=Kyanitplatte
 Kyanite Brick Slab=Kyanitziegelplatte
 Kyanite Block Slab=Kyanitblockplatte
 Cracked Kyanite Brick Slab=Rissige Kyanitziegelplatte
-Cobbled Kyanite Slab=Gepflasterte Kyanitplatte
+Cobbled Kyanite Slab=Kyanitkopfsteinpflasterplatte
 
 Lapis Lazuli Slab=Lapislazuliplatte
 Lapis Lazuli Brick Slab=Lapislazuliziegelplatte
@@ -1017,45 +1068,44 @@ Cracked Lapis Lazuli Brick Slab=Rissige Lapislazuliziegelplatte
 Lepidolite Slab=Lepidolithplatte
 Lepidolite Brick Slab=Lepidolithziegelplatte
 Lepidolite Block Slab=Lepidolithblockplatte
-Cracked Lepidolite Brick Slab=Gerissene Lepidolithziegelplatte
-Cobbled Lepidolite Slab=Gerumpelte Lepidolithplatte
+Cracked Lepidolite Brick Slab=Rissige Lepidolithziegelplatte
+Cobbled Lepidolite Slab=Lepidolithkopfsteinpflasterplatte
 
 Blue Limestone Slab=Blaue Kalksteinplatte
 Blue Limestone Brick Slab=Blaue Kalksteinziegelplatte
 Blue Limestone Block Slab=Blaue Kalksteinblockplatte
-Cracked Blue Limestone Brick Slab=Rissige Blaue Kalksteinziegelplatte
-Cobbled Blue Limestone Slab=Gepflasterte Blaue Kalksteinplatte
+Cracked Blue Limestone Brick Slab=Rissige blaue Kalksteinziegelplatte
+Cobbled Blue Limestone Slab=Blaue Kalksteinkopfsteinpflasterplatte
 
 White Limestone Slab=Weiße Kalksteinplatte
 White Limestone Brick Slab=Weiße Kalksteinziegelplatte
 White Limestone Block Slab=Weiße Kalksteinblockplatte
-Cracked White Limestone Brick Slab=Rissige Weiße Kalksteinziegelplatte
-Cobbled White Limestone Slab=Gepflasterte Weiße Kalksteinplatte
+Cracked White Limestone Brick Slab=Rissige weiße Kalksteinziegelplatte
+Cobbled White Limestone Slab=Weiße Kalksteinkopfsteinpflasterplatte
 
 Marble Slab=Marmorplatte
 Marble Brick Slab=Marmorziegelplatte
 Marble Block Slab=Marmorblockplatte
 Cracked Marble Brick Slab=Rissige Marmorziegelplatte
-Cobbled Marble Slab=Gepflasterte Marmorplatte
+Cobbled Marble Slab=Marmorkopfsteinpflasterplatte
 
 Moonstone Slab=Mondsteinplatte
 Moonstone Brick Slab=Mondsteinziegelplatte
 Moonstone Block Slab=Mondsteinblockplatte
-Cracked Moonstone Brick Slab=Gerissene Mondsteinziegelplatte
+Cracked Moonstone Brick Slab=Rissige Mondsteinziegelplatte
 
-Morion Quartz Slab=Morionquarzplatte
-Morion Quartz Brick Slab=Morionquarzziegelplatte
-Morion Quartz Block Slab=Morionquarzblockplatte
-Cracked Morion Quartz Brick Slab=Rissige Morionquarzziegelplatte
+Morion Quartz Slab=Morionplatte
+Morion Quartz Brick Slab=Morionziegelplatte
+Morion Quartz Block Slab=Morionblockplatte
+Cracked Morion Quartz Brick Slab=Rissige Morionziegelplatte
 
 Mudstone Slab=Schlammsteinplatte
-Cobbled Mudstone Slab=Gepflasterte Schlammsteinplatte
+Cobbled Mudstone Slab=Schlammsteinkopfsteinpflasterplatte
 Mudstone Brick Slab=Schlammsteinziegelplatte
 Mudstone Block Slab=Schlammsteinblockplatte
 Cracked Mudstone Brick Slab=Rissige Schlammsteinziegelplatte
 
 Prasiolite Slab=Prasiolithplatte
-Cobbled Prasiolite Slab=Gepflasterte Prasiolithplatte
 Prasiolite Brick Slab=Prasiolithziegelplatte
 Prasiolite Block Slab=Prasiolithblockplatte
 Cracked Prasiolite Brick Slab=Rissige Prasiolithziegelplatte
@@ -1071,7 +1121,6 @@ Pyrite Block Slab=Pyritblockplatte
 Cracked Pyrite Brick Slab=Rissige Pyritziegelplatte
 
 Quartz Slab=Quarzplatte
-Cobbled Quartz Slab=Gepflasterte Quarzplatte
 Quartz Brick Slab=Quarzziegelplatte
 Quartz Block Slab=Quarzblockplatte
 Cracked Quartz Brick Slab=Rissige Quarzziegelplatte
@@ -1079,37 +1128,37 @@ Cracked Quartz Brick Slab=Rissige Quarzziegelplatte
 Rhodonite Slab=Rhodonitplatte
 Rhodonite Brick Slab=Rhodonitziegelplatte
 Rhodonite Block Slab=Rhodonitblockplatte
-Cracked Rhodonite Brick Slab=Gerissene Rhodonitziegelplatte
-Cobbled Rhodonite Slab=Gefaste Rhodonitplatte
+Cracked Rhodonite Brick Slab=Rissige Rhodonitziegelplatte
+Cobbled Rhodonite Slab=Rhodonitkopfsteinpflasterplatte
 
 Rose Quartz Slab=Rosenquarzplatte
 Rose Quartz Brick Slab=Rosenquarzziegelplatte
 Rose Quartz Block Slab=Rosenquarzblockplatte
 Cracked Rose Quartz Brick Slab=Rissige Rosenquarzziegelplatte
 
-Scoria Slab=Skoriaplatte
-Scoria Brick Slab=Skoriaziegelplatte
-Scoria Block Slab=Skoriablockplatte
-Cracked Scoria Brick Slab=Rissige Skoriaziegelplatte
-Cobbled Scoria Slab=Gepflasterte Skoriaplatte
+Scoria Slab=Schlackeplatte
+Scoria Brick Slab=Schlackeziegelplatte
+Scoria Block Slab=Schlackeblockplatte
+Cracked Scoria Brick Slab=Rissige Schlackeziegelplatte
+Cobbled Scoria Slab=Schlackekopfsteinpflasterplatte
 
-Serpentine Slab=Serpentinsteinplatte
-Cobbled Serpentine Slab=Gepflasterte Serpentinsteinplatte
-Serpentine Brick Slab=Serpentinsteinziegelplatte
-Serpentine Block Slab=Serpentinsteinblockplatte
-Cracked Serpentine Brick Slab=Rissige Serpentinsteinziegelplatte
+Serpentine Slab=Serpentinitplatte
+Cobbled Serpentine Slab=Serpentinitkopfsteinpflasterplatte
+Serpentine Brick Slab=Serpentinitziegelplatte
+Serpentine Block Slab=Serpentinitblockplatte
+Cracked Serpentine Brick Slab=Rissige Serpentinitziegelplatte
 
-Shale Slab=Schiefersplatte
-Shale Brick Slab=Schieferziegelplatte
-Shale Block Slab=Schieferblockplatte
-Cracked Shale Brick Slab=Rissige Schieferziegelplatte
-Cobbled Shale Slab=Gepflasterte Schiefersplatte
+Shale Slab=Tonschieferplatte
+Shale Brick Slab=Tonschieferziegelplatte
+Shale Block Slab=Tonschieferblockplatte
+Cracked Shale Brick Slab=Rissige Tonschieferziegelplatte
+Cobbled Shale Slab=Tonschieferkopfsteinpflasterplatte
 
 Slate Slab=Schieferplatte
 Slate Brick Slab=Schieferziegelplatte
 Slate Block Slab=Schieferblockplatte
 Cracked Slate Brick Slab=Rissige Schieferziegelplatte
-Cobbled Slate Slab=Gepflasterte Schieferplatte
+Cobbled Slate Slab=Schieferkopfsteinpflasterplatte
 Slate Tile Slab=Schieferfliesenplatte
 
 Smokey Quartz Slab=Rauchquarzplatte
@@ -1123,7 +1172,7 @@ Soapstone Block Slab=Specksteinblockplatte
 Cracked Soapstone Brick Slab=Rissige Specksteinziegelplatte
 
 Sodalite Slab=Sodalithplatte
-Cobbled Sodalite Slab=Gepflasterte Sodalithplatte
+Cobbled Sodalite Slab=Sodalithkopfsteinpflasterplatte
 Sodalite Brick Slab=Sodalithziegelplatte
 Sodalite Block Slab=Sodalithblockplatte
 Cracked Sodalite Brick Slab=Rissige Sodalithziegelplatte
@@ -1132,1340 +1181,1470 @@ Sugilite Slab=Sugilithplatte
 Sugilite Brick Slab=Sugilithziegelplatte
 Sugilite Block Slab=Sugilithblockplatte
 Cracked Sugilite Brick Slab=Rissige Sugilithziegelplatte
-Cobbled Sugilite Slab=Gepflasterte Sugilithplatte
+Cobbled Sugilite Slab=Sugilithkopfsteinpflasterplatte
 
-Green Tourmaline Slab=Grüner Turmalinplatte
-Green Tourmaline Brick Slab=Grüner Turmalinziegelplatte
-Green Tourmaline Block Slab=Grüner Turmalinblockplatte
-Cracked Green Tourmaline Brick Slab=Gerissene grüne Turmalinziegelplatte
+Green Tourmaline Slab=Grüne Turmalinplatte
+Green Tourmaline Brick Slab=Grüne Turmalinziegelplatte
+Green Tourmaline Block Slab=Grüne Turmalinblockplatte
+Cracked Green Tourmaline Brick Slab=Rissige grüne Turmalinziegelplatte
 
 Paraiba Tourmaline Slab=Paraíba-Turmalinplatte
 Paraiba Tourmaline Brick Slab=Paraíba-Turmalinziegelplatte
 Paraiba Tourmaline Block Slab=Paraíba-Turmalinblockplatte
-Cracked Paraiba Tourmaline Brick Slab=Gerissene Paraíba-Turmalinziegelplatte
+Cracked Paraiba Tourmaline Brick Slab=Rissige Paraíba-Turmalinziegelplatte
 
 Pink Tourmaline Slab=Rosa Turmalinplatte
 Pink Tourmaline Brick Slab=Rosa Turmalinziegelplatte
 Pink Tourmaline Block Slab=Rosa Turmalinblockplatte
-Cracked Pink Tourmaline Brick Slab=Gerissene rosa Turmalinziegelplatte
+Cracked Pink Tourmaline Brick Slab=Rissige rosa Turmalinziegelplatte
 
 Travertine Slab=Travertinplatte
-Cobbled Travertine Slab=Gepflasterte Travertinplatte
+Cobbled Travertine Slab=Travertinkopfsteinpflasterplatte
 Travertine Brick Slab=Travertinziegelplatte
 Travertine Block Slab=Travertinblockplatte
 Cracked Travertine Brick Slab=Rissige Travertinziegelplatte
 
 Yellow Travertine Slab=Gelbe Travertinplatte
-Cobbled Yellow Travertine Slab=Gepflasterte Gelbe Travertinplatte
+Cobbled Yellow Travertine Slab=Gelbe Travertinkopfsteinpflasterplatte
 Yellow Travertine Brick Slab=Gelbe Travertinziegelplatte
 Yellow Travertine Block Slab=Gelbe Travertinblockplatte
-Cracked Yellow Travertine Brick Slab=Rissige Gelbe Travertinziegelplatte
+Cracked Yellow Travertine Brick Slab=Rissige gelbe Travertinziegelplatte
 
 Beige Tuff Slab=Beige Tuffplatte
-Cobbled Beige Tuff Slab=Gepflasterte Beige Tuffplatte
+Cobbled Beige Tuff Slab=Beige Tuffkopfsteinpflasterplatte
 Beige Tuff Block Slab=Beige Tuffblockplatte
 Beige Tuff Brick Slab=Beige Tuffziegelplatte
-Cracked Beige Tuff Brick Slab=Rissige Beige Tuffziegelplatte
+Cracked Beige Tuff Brick Slab=Rissige beige Tuffziegelplatte
 
 Grey Tuff Slab=Graue Tuffplatte
-Cobbled Grey Tuff Slab=Gepflasterte Graue Tuffplatte
+Cobbled Grey Tuff Slab=Graue Tuffkopfsteinpflasterplatte
 Grey Tuff Block Slab=Graue Tuffblockplatte
 Grey Tuff Brick Slab=Graue Tuffziegelplatte
-Cracked Grey Tuff Brick Slab=Rissige Graue Tuffziegelplatte
+Cracked Grey Tuff Brick Slab=Rissige graue Tuffziegelplatte
 
 Red Tuff Slab=Rote Tuffplatte
-Cobbled Red Tuff Slab=Gepflasterte Rote Tuffplatte
+Cobbled Red Tuff Slab=Rote Tuffkopfsteinpflasterplatte
 Red Tuff Block Slab=Rote Tuffblockplatte
 Red Tuff Brick Slab=Rote Tuffziegelplatte
-Cracked Red Tuff Brick Slab=Rissige Rote Tuffziegelplatte
+Cracked Red Tuff Brick Slab=Rissige rote Tuffziegelplatte
 
 Turquoise Slab=Türkisplatte
 Turquoise Brick Slab=Türkisziegelplatte
 Turquoise Block Slab=Türkisblockplatte
 Cracked Turquoise Brick Slab=Rissige Türkisziegelplatte
-Cobbled Turquoise Slab=Gepflasterte Türkisplatte
+Cobbled Turquoise Slab=Türkiskopfsteinpflasterplatte
 
 Vivianite Slab=Vivianitplatte
-Cobbled Vivianite Slab=Gepflasterte Vivianitplatte
 Vivianite Brick Slab=Vivianitziegelplatte
 Vivianite Block Slab=Vivianitblockplatte
 Cracked Vivianite Brick Slab=Rissige Vivianitziegelplatte
 
 
 
-Blue Agate Stair=Blaue Achat-Treppe
-Gray Agate Stair=Graue Achat-Treppe
-Green Agate Stair=Grüne Achat-Treppe
-Moss Agate Stair=Moosachat-Treppe
-Orange Agate Stair=Orange Achat-Treppe
-Purple Agate Stair=Lila Achat-Treppe
-Red Agate Stair=Rote Achat-Treppe
+Aegirine Stair=Ägirintreppe
 
-Amazonite Stair=Amazonit-Treppe
-Cobbled Amazonite Stair=Gepflasterte Amazonit-Treppe
-Amazonite Brick Stair=Amazonit-Ziegel-Treppe
-Amazonite Block Stair=Amazonit-Block-Treppe
-Cracked Amazonite Brick Stair=Rissige Amazonit-Ziegel-Treppe
+Blue Agate Stair=Blaue Achattreppe
+Gray Agate Stair=Graue Achattreppe
+Green Agate Stair=Grüne Achattreppe
+Moss Agate Stair=Moosachattreppe
+Orange Agate Stair=Orange Achattreppe
+Purple Agate Stair=Lila Achattreppe
+Red Agate Stair=Rote Achattreppe
 
-Amber Stair=Bernstein-Treppe
-Amber Brick Stair=Bernstein-Ziegel-Treppe
-Amber Block Stair=Bernstein-Block-Treppe
-Cracked Amber Brick Stair=Rissige Bernstein-Ziegel-Treppe
+Amazonite Stair=Amazonittreppe
+Cobbled Amazonite Stair=Amazonitkopfsteinpflastertreppe
+Amazonite Brick Stair=Amazonitziegeltreppe
+Amazonite Block Stair=Amazonitblocktreppe
+Cracked Amazonite Brick Stair=Rissige Amazonitziegeltreppe
 
-Amethyst Stair=Amethyst-Treppe
-Amethyst Brick Stair=Amethyst-Ziegel-Treppe
-Amethyst Block Stair=Amethyst-Block-Treppe
-Cracked Amethyst Brick Stair=Rissige Amethyst-Ziegel-Treppe
+Amber Stair=Bernsteintreppe
+Amber Brick Stair=Bernsteinziegeltreppe
+Amber Block Stair=Bernsteinblocktreppe
+Cracked Amber Brick Stair=Rissige Bernsteinziegeltreppe
 
-Andesite Stair=Andesit-Treppe
-Andesite Block Stair=Andesit-Block-Treppe
-Cobbled Andesite Stair=Gepflasterte Andesit-Treppe
-Andesite Brick Stair=Andesit-Ziegel-Treppe
-Cobbled Andesite Brick Stair=Gepflasterte Andesit-Ziegel-Treppe
+Amethyst Stair=Amethysttreppe
+Amethyst Brick Stair=Amethystziegeltreppe
+Amethyst Block Stair=Amethystblocktreppe
+Cracked Amethyst Brick Stair=Rissige Amethystziegeltreppe
 
-Basalt Stair=Basalt-Treppe
-Basalt Block Stair=Basalt-Block-Treppe
-Basalt Brick Stair=Basalt-Ziegel-Treppe
-Cracked Basalt Brick Stair=Rissige Basalt-Ziegel-Treppe
-Cobbled Basalt Stair=Gepflasterte Basalt-Treppe
-Basalt Tile Stairs=Basaltfliesentreppen
+Andesite Stair=Andesittreppe
+Andesite Block Stair=Andesitblocktreppe
+Cobbled Andesite Stair=Andesitkopfsteinpflastertreppe
+Andesite Brick Stair=Andesitziegeltreppe
+Cracked Andesite Brick Stair=Rissige Andesitziegeltreppe
 
-Black Moonstone Stair=Schwarze Mondstein-Treppe
-Black Moonstone Brick Stair=Schwarze Mondstein-Ziegel-Treppe
-Black Moonstone Block Stair=Schwarze Mondstein-Block-Treppe
-Cracked Black Moonstone Brick Stair=Rissige Schwarze Mondstein-Ziegel-Treppe
+Basalt Stair=Basalttreppe
+Basalt Block Stair=Basaltblocktreppe
+Basalt Brick Stair=Basaltziegeltreppe
+Cracked Basalt Brick Stair=Rissige Basaltziegeltreppe
+Cobbled Basalt Stair=Basaltkopfsteinpflastertreppe
+Basalt Tile Stair=Basaltfliesentreppe
 
-Calcite Stair=Calcit-Treppe
-Calcite Brick Stair=Calcit-Ziegel-Treppe
-Calcite Block Stair=Calcit-Block-Treppe
-Cracked Calcite Brick Stair=Rissige Calcit-Ziegel-Treppe
+Black Moonstone Stair=Schwarze Mondsteintreppe
+Black Moonstone Brick Stair=Schwarze Mondsteinziegeltreppe
+Black Moonstone Block Stair=Schwarze Mondsteinblocktreppe
+Cracked Black Moonstone Brick Stair=Rissige schwarze Mondsteinziegeltreppe
+
+Calcite Stair=Calcittreppe
+Calcite Brick Stair=Calcitziegeltreppe
+Calcite Block Stair=Calcitblocktreppe
+Cracked Calcite Brick Stair=Rissige Calcitziegeltreppe
 
 Grey Calcite Stair=Graue Calcittreppe
 Grey Calcite Brick Stair=Graue Calcitziegeltreppe
 Grey Calcite Block Stair=Graue Calcitblocktreppe
-Cracked Grey Calcite Brick Stair=Gerissene Treppe aus grauem Calcitziegel
+Cracked Grey Calcite Brick Stair=Rissige graue Calcitziegeltreppe
 
-Orange Calcite Stair=Orangefarbene Calcittreppe
-Orange Calcite Brick Stair=Orangefarbene Calcitziegeltreppe
-Orange Calcite Block Stair=Orangefarbene Calcitblocktreppe
-Cracked Orange Calcite Brick Stair=Gerissene Treppe aus orangefarbenem Calcitziegel
+Orange Calcite Stair=Orange Calcittreppe
+Orange Calcite Brick Stair=Orange Calcitziegeltreppe
+Orange Calcite Block Stair=Orange Calcitblocktreppe
+Cracked Orange Calcite Brick Stair=Rissige orange Calcitziegeltreppe
 
-Carnotite Stair=Carnotit-Treppe
-Carnotite Brick Stair=Carnotit-Ziegel-Treppe
-Carnotite Block Stair=Carnotit-Block-Treppe
-Cracked Carnotite Brick Stair=Rissige Carnotit-Ziegel-Treppe
-Cobbled Carnotite Stair=Gepflasterte Carnotit-Treppe
+Carnotite Stair=Carnotittreppe
+Carnotite Brick Stair=Carnotitziegeltreppe
+Carnotite Block Stair=Carnotitblocktreppe
+Cracked Carnotite Brick Stair=Rissige Carnotitziegeltreppe
+Cobbled Carnotite Stair=Carnotitkopfsteinpflastertreppe
 
-Celestine Stair=Cölestin-Treppe
-Celestine Brick Stair=Cölestin-Ziegel-Treppe
-Celestine Block Stair=Cölestin-Block-Treppe
-Cracked Celestine Brick Stair=Rissige Cölestin-Ziegel-Treppe
+Celestine Stair=Cölestintreppe
+Celestine Brick Stair=Cölestinziegeltreppe
+Celestine Block Stair=Cölestinblocktreppe
+Cracked Celestine Brick Stair=Rissige Cölestinziegeltreppe
 
 Chalcanthite Stair=Chalkanthittreppe
 Chalcanthite Brick Stair=Chalkanthitziegeltreppe
 Chalcanthite Block Stair=Chalkanthitblocktreppe
-Cracked Chalcanthite Brick Stair=Gerissene Chalkanthitziegeltreppe
-Cobbled Chalcanthite Stair=Gerumpelte Chalkanthittreppe
+Cracked Chalcanthite Brick Stair=Rissige Chalkanthitziegeltreppe
+Cobbled Chalcanthite Stair=Chalkanthitkopfsteinpflastertreppe
 
-Chrysoprase Stair=Chrysopras-Treppe
-Chrysoprase Brick Stair=Chrysopras-Ziegel-Treppe
-Chrysoprase Block Stair=Chrysopras-Block-Treppe
-Cracked Chrysoprase Brick Stair=Rissige Chrysopras-Ziegel-Treppe
+Chrysoprase Stair=Chrysoprastreppe
+Chrysoprase Brick Stair=Chrysoprasziegeltreppe
+Chrysoprase Block Stair=Chrysoprasblocktreppe
+Cracked Chrysoprase Brick Stair=Rissige Chrysoprasziegeltreppe
 
-Citrine Stair=Citrin-Treppe
-Citrine Brick Stair=Citrin-Ziegel-Treppe
-Citrine Block Stair=Citrin-Block-Treppe
-Cracked Citrine Brick Stair=Rissige Citrin-Ziegel-Treppe
+Citrine Stair=Citrintreppe
+Citrine Brick Stair=Citrinziegeltreppe
+Citrine Block Stair=Citrinblocktreppe
+Cracked Citrine Brick Stair=Rissige Citrinziegeltreppe
 
-Covellite Stair=Covellit-Treppe
-Covellite Brick Stair=Covellit-Ziegel-Treppe
-Covellite Block Stair=Covellit-Block-Treppe
-Cracked Covellite Brick Stair=Rissige Covellit-Ziegel-Treppe
-Cobbled Covellite Stair=Gepflasterte Covellit-Treppe
+Covellite Stair=Covellintreppe
+Covellite Brick Stair=Covellinziegeltreppe
+Covellite Block Stair=Covellinblocktreppe
+Cracked Covellite Brick Stair=Rissige Covellinziegeltreppe
+Cobbled Covellite Stair=Covellinkopfsteinpflastertreppe
 
-Crocoite Stair=Crocoit-Treppe
-Crocoite Brick Stair=Crocoit-Ziegel-Treppe
-Crocoite Block Stair=Crocoit-Block-Treppe
-Cracked Crocoite Brick Stair=Rissige Crocoit-Ziegel-Treppe
+Crocoite Stair=Krokoittreppe
+Crocoite Brick Stair=Krokoitziegeltreppe
+Crocoite Block Stair=Krokoitblocktreppe
+Cracked Crocoite Brick Stair=Rissige Krokoitziegeltreppe
 
-Diorite Stair=Diorit-Treppe
-Diorite Brick Stair=Diorit-Ziegel-Treppe
-Diorite Block Stair=Diorit-Block-Treppe
-Cracked Diorite Brick Stair=Rissige Diorit-Ziegel-Treppe
-Cobbled Diorite Stair=Gepflasterte Diorit-Treppe
+Diorite Stair=Diorittreppe
+Diorite Brick Stair=Dioritziegeltreppe
+Diorite Block Stair=Dioritblocktreppe
+Cracked Diorite Brick Stair=Rissige Dioritziegeltreppe
+Cobbled Diorite Stair=Dioritkopfsteinpflastertreppe
 
-Erythrite Stair=Erythrit-Treppe
-Erythrite Brick Stair=Erythrit-Ziegel-Treppe
-Erythrite Block Stair=Erythrit-Block-Treppe
-Cracked Erythrite Brick Stair=Rissige Erythrit-Ziegel-Treppe
+Erythrite Stair=Erythrintreppe
+Erythrite Brick Stair=Erythrinziegeltreppe
+Erythrite Block Stair=Erythrinblocktreppe
+Cracked Erythrite Brick Stair=Rissige Erythrinziegeltreppe
 
-Eudialite Stair=Eudialith-Treppe
-Eudialite Brick Stair=Eudialith-Ziegel-Treppe
-Eudialite Block Stair=Eudialith-Block-Treppe
-Cracked Eudialite Brick Stair=Rissige Eudialith-Ziegel-Treppe
+Eudialite Stair=Eudialyttreppe
+Eudialite Brick Stair=Eudialytziegeltreppe
+Eudialite Block Stair=Eudialytblocktreppe
+Cracked Eudialite Brick Stair=Rissige Eudialytziegeltreppe
 
-Fluorite Stair=Fluorit-Treppe
-Fluorite Brick Stair=Fluorit-Ziegel-Treppe
-Fluorite Block Stair=Fluorit-Block-Treppe
-Cracked Fluorite Brick Stair=Rissige Fluorit-Ziegel-Treppe
+Fluorite Stair=Fluorittreppe
+Fluorite Brick Stair=Fluoritziegeltreppe
+Fluorite Block Stair=Fluoritblocktreppe
+Cracked Fluorite Brick Stair=Rissige Fluoritziegeltreppe
 
-Gabbro Stair=Gabbro-Treppe
-Cobbled Gabbro Stair=Gepflasterte Gabbro-Treppe
-Gabbro Brick Stair=Gabbro-Ziegel-Treppe
-Gabbro Block Stair=Gabbro-Block-Treppe
-Cracked Gabbro Brick Stair=Rissige Gabbro-Ziegel-Treppe
+Gabbro Stair=Gabbrotreppe
+Cobbled Gabbro Stair=Gabbrokopfsteinpflastertreppe
+Gabbro Brick Stair=Gabbroziegeltreppe
+Gabbro Block Stair=Gabbroblocktreppe
+Cracked Gabbro Brick Stair=Rissige Gabbroziegeltreppe
 
-Galena Stair=Galenit-Treppe
-Galena Brick Stair=Galenit-Ziegel-Treppe
-Galena Block Stair=Galenit-Block-Treppe
-Cracked Galena Brick Stair=Rissige Galenit-Ziegel-Treppe
+Galena Stair=Galenittreppe
+Galena Brick Stair=Galenitziegeltreppe
+Galena Block Stair=Galenitblocktreppe
+Cracked Galena Brick Stair=Rissige Galenitziegeltreppe
 
-Black Granite Stair=Schwarze Granit-Treppe
-Black Granite Brick Stair=Schwarze Granit-Ziegel-Treppe
-Black Granite Block Stair=Schwarze Granit-Block-Treppe
-Cracked Black Granite Brick Stair=Rissige schwarze Granit-Ziegel-Treppe
-Cobbled Black Granite Stair=Gepflasterte schwarze Granit-Treppe
+Geyserite Stair=Geyserittreppe
+Geyserite Block Stair=Geyseritblocktreppe
+Cobbled Geyserite Stair=Geyseritkopfsteinpflastertreppe
+Geyserite Brick Stair=Geyseritziegeltreppe
+Cracked Geyserite Brick Stair=Rissige Geyseritziegeltreppe
 
-Blue Granite Stair=Blaue Granit-Treppe
-Blue Granite Brick Stair=Blaue Granit-Ziegel-Treppe
-Blue Granite Block Stair=Blaue Granit-Block-Treppe
-Cracked Blue Granite Brick Stair=Rissige blaue Granit-Ziegel-Treppe
-Cobbled Blue Granite Stair=Gepflasterte blaue Granit-Treppe
+Gneiss Stair=Gneistreppe
+Gneiss Block Stair=Gneisblocktreppe
+Cobbled Gneiss Stair=Gneiskopfsteinpflastertreppe
+Gneiss Brick Stair=Gneisziegeltreppe
+Cracked Gneiss Brick Stair=Rissige Gneisziegeltreppe
 
-Gray Granite Stair=Graue Granit-Treppe
-Gray Granite Brick Stair=Graue Granit-Ziegel-Treppe
-Gray Granite Block Stair=Graue Granit-Block-Treppe
-Cracked Gray Granite Brick Stair=Rissige graue Granit-Ziegel-Treppe
-Cobbled Gray Granite Stair=Gepflasterte graue Granit-Treppe
+Black Granite Stair=Schwarze Granittreppe
+Black Granite Brick Stair=Schwarze Granitziegeltreppe
+Black Granite Block Stair=Schwarze Granitblocktreppe
+Cracked Black Granite Brick Stair=Rissige schwarze Granitziegeltreppe
+Cobbled Black Granite Stair=Schwarze Granitkopfsteinpflastertreppe
 
-Green Granite Stair=Grüne Granit-Treppe
-Green Granite Brick Stair=Grüne Granit-Ziegel-Treppe
-Green Granite Block Stair=Grüne Granit-Block-Treppe
-Cracked Green Granite Brick Stair=Rissige grüne Granit-Ziegel-Treppe
-Cobbled Green Granite Stair=Gepflasterte grüne Granit-Treppe
+Blue Granite Stair=Blaue Granittreppe
+Blue Granite Brick Stair=Blaue Granitziegeltreppe
+Blue Granite Block Stair=Blaue Granitblocktreppe
+Cracked Blue Granite Brick Stair=Rissige blaue Granitziegeltreppe
+Cobbled Blue Granite Stair=Blaue Granitkopfsteinpflastertreppe
 
-Pink Granite Stair=Rosa Granit-Treppe
-Pink Granite Brick Stair=Rosa Granit-Ziegel-Treppe
-Pink Granite Block Stair=Rosa Granit-Block-Treppe
-Cracked Pink Granite Brick Stair=Rissige rosa Granit-Ziegel-Treppe
-Cobbled Pink Granite Stair=Gepflasterte rosa Granit-Treppe
+Gray Granite Stair=Graue Granittreppe
+Gray Granite Brick Stair=Graue Granitziegeltreppe
+Gray Granite Block Stair=Graue Granitblocktreppe
+Cracked Gray Granite Brick Stair=Rissige graue Granitziegeltreppe
+Cobbled Gray Granite Stair=Graue Granitkopfsteinpflastertreppe
 
-Red Granite Stair=Rote Granit-Treppe
-Red Granite Brick Stair=Rote Granit-Ziegel-Treppe
-Red Granite Block Stair=Rote Granit-Block-Treppe
-Cracked Red Granite Brick Stair=Rissige rote Granit-Ziegel-Treppe
-Cobbled Red Granite Stair=Gepflasterte rote Granit-Treppe
+Green Granite Stair=Grüne Granittreppe
+Green Granite Brick Stair=Grüne Granitziegeltreppe
+Green Granite Block Stair=Grüne Granitblocktreppe
+Cracked Green Granite Brick Stair=Rissige grüne Granitziegeltreppe
+Cobbled Green Granite Stair=Grüne Granitkopfsteinpflastertreppe
 
-White Granite Stair=Weiße Granit-Treppe
-White Granite Brick Stair=Weiße Granit-Ziegel-Treppe
-White Granite Block Stair=Weiße Granit-Block-Treppe
-Cracked White Granite Brick Stair=Rissige weiße Granit-Ziegel-Treppe
-Cobbled White Granite Stair=Gepflasterte weiße Granit-Treppe
+Pink Granite Stair=Rosa Granittreppe
+Pink Granite Brick Stair=Rosa Granitziegeltreppe
+Pink Granite Block Stair=Rosa Granitblocktreppe
+Cracked Pink Granite Brick Stair=Rissige rosa Granitziegeltreppe
+Cobbled Pink Granite Stair=Rosa Granitkopfsteinpflastertreppe
 
-Yellow Granite Stair=Gelbe Granit-Treppe
-Yellow Granite Brick Stair=Gelbe Granit-Ziegel-Treppe
-Yellow Granite Block Stair=Gelbe Granit-Block-Treppe
-Cracked Yellow Granite Brick Stair=Rissige gelbe Granit-Ziegel-Treppe
-Cobbled Yellow Granite Stair=Gepflasterte gelbe Granit-Treppe
+Red Granite Stair=Rote Granittreppe
+Red Granite Brick Stair=Rote Granitziegeltreppe
+Red Granite Block Stair=Rote Granitblocktreppe
+Cracked Red Granite Brick Stair=Rissige rote Granitziegeltreppe
+Cobbled Red Granite Stair=Rote Granitkopfsteinpflastertreppe
 
-Heliodor Stair=Heliodor-Treppe
-Heliodor Brick Stair=Heliodor-Ziegel-Treppe
-Heliodor Block Stair=Heliodor-Block-Treppe
-Cracked Heliodor Brick Stair=Rissige Heliodor-Ziegel-Treppe
+White Granite Stair=Weiße Granittreppe
+White Granite Brick Stair=Weiße Granitziegeltreppe
+White Granite Block Stair=Weiße Granitblocktreppe
+Cracked White Granite Brick Stair=Rissige weiße Granitziegeltreppe
+Cobbled White Granite Stair=Weiße Granitkopfsteinpflastertreppe
 
-Howlite Stair=Howlit-Treppe
-Howlite Brick Stair=Howlit-Ziegel-Treppe
-Howlite Block Stair=Howlit-Block-Treppe
-Cracked Howlite Brick Stair=Rissige Howlit-Ziegel-Treppe
-Cobbled Howlite Stair=Gepflasterte Howlit-Treppe
+Yellow Granite Stair=Gelbe Granittreppe
+Yellow Granite Brick Stair=Gelbe Granitziegeltreppe
+Yellow Granite Block Stair=Gelbe Granitblocktreppe
+Cracked Yellow Granite Brick Stair=Rissige gelbe Granitziegeltreppe
+Cobbled Yellow Granite Stair=Gelbe Granitkopfsteinpflastertreppe
 
-Ilvaite Stair=Ilvait-Treppe
-Ilvaite Brick Stair=Ilvait-Ziegel-Treppe
-Ilvaite Block Stair=Ilvait-Block-Treppe
-Cracked Ilvaite Brick Stair=Rissige Ilvait-Ziegel-Treppe
-Cobbled Ilvaite Stair=Gepflasterte Ilvait-Treppe
+Heliodor Stair=Heliodortreppe
+Heliodor Brick Stair=Heliodorziegeltreppe
+Heliodor Block Stair=Heliodorblocktreppe
+Cracked Heliodor Brick Stair=Rissige Heliodorziegeltreppe
 
-Jade Stair=Jade-Treppe
-Jade Brick Stair=Jade-Ziegel-Treppe
-Jade Block Stair=Jade-Block-Treppe
-Cracked Jade Brick Stair=Rissige Jade-Ziegel-Treppe
-Cobbled Jade Stair=Gepflasterte Jade-Treppe
+Howlite Stair=Howlithtreppe
+Howlite Brick Stair=Howlithziegeltreppe
+Howlite Block Stair=Howlithblocktreppe
+Cracked Howlite Brick Stair=Rissige Howlithziegeltreppe
+Cobbled Howlite Stair=Howlithkopfsteinpflastertreppe
+
+Ilvaite Stair=Ilvaittreppe
+Ilvaite Brick Stair=Ilvaitziegeltreppe
+Ilvaite Block Stair=Ilvaitblocktreppe
+Cracked Ilvaite Brick Stair=Rissige Ilvaitziegeltreppe
+Cobbled Ilvaite Stair=Ilvaitkopfsteinpflastertreppe
+
+Jade Stair=Jadetreppe
+Jade Brick Stair=Jadeziegeltreppe
+Jade Block Stair=Jadeblocktreppe
+Cracked Jade Brick Stair=Rissige Jadeziegeltreppe
+Cobbled Jade Stair=Jadekopfsteinpflastertreppe
 
 Red Jasper Stair=Rote Jaspistreppe
 Red Jasper Brick Stair=Rote Jaspisziegeltreppe
 Red Jasper Block Stair=Rote Jaspisblocktreppe
-Cracked Red Jasper Brick Stair=Gerissene rote Jaspisziegeltreppe
-Cobbled Red Jasper Stair=Gerumpelte rote Jaspistreppe
+Cracked Red Jasper Brick Stair=Rissige rote Jaspisziegeltreppe
+Cobbled Red Jasper Stair=Rote Jaspiskopfsteinpflastertreppe
 
-Kyanite Stair=Kyanit-Treppe
-Kyanite Brick Stair=Kyanit-Ziegel-Treppe
-Kyanite Block Stair=Kyanit-Block-Treppe
-Cracked Kyanite Brick Stair=Rissige Kyanit-Ziegel-Treppe
-Cobbled Kyanite Stair=Gepflasterte Kyanit-Treppe
+Kyanite Stair=Kyanittreppe
+Kyanite Brick Stair=Kyanitziegeltreppe
+Kyanite Block Stair=Kyanitblocktreppe
+Cracked Kyanite Brick Stair=Rissige Kyanitziegeltreppe
+Cobbled Kyanite Stair=Kyanitkopfsteinpflastertreppe
 
-Lapis Lazuli Stair=Lapislazuli-Treppe
-Lapis Lazuli Brick Stair=Lapislazuli-Ziegel-Treppe
-Lapis Lazuli Block Stair=Lapislazuli-Block-Treppe
-Cracked Lapis Lazuli Brick Stair=Rissige Lapislazuli-Ziegel-Treppe
+Lapis Lazuli Stair=Lapislazulitreppe
+Lapis Lazuli Brick Stair=Lapislazuliziegeltreppe
+Lapis Lazuli Block Stair=Lapislazuliblocktreppe
+Cracked Lapis Lazuli Brick Stair=Rissige Lapislazuliziegeltreppe
 
 Lepidolite Stair=Lepidolithtreppe
 Lepidolite Brick Stair=Lepidolithziegeltreppe
 Lepidolite Block Stair=Lepidolithblocktreppe
-Cracked Lepidolite Brick Stair=Gerissene Lepidolithziegeltreppe
-Cobbled Lepidolite Stair=Gerumpelte Lepidolithtreppe
+Cracked Lepidolite Brick Stair=Rissige Lepidolithziegeltreppe
+Cobbled Lepidolite Stair=Lepidolithkopfsteinpflastertreppe
 
-Blue Limestone Stair=Blaue Kalkstein-Treppe
-Blue Limestone Brick Stair=Blaue Kalkstein-Ziegel-Treppe
-Blue Limestone Block Stair=Blaue Kalkstein-Block-Treppe
-Cracked Blue Limestone Brick Stair=Rissige blaue Kalkstein-Ziegel-Treppe
-Cobbled Blue Limestone Stair=Gepflasterte blaue Kalkstein-Treppe
+Blue Limestone Stair=Blaue Kalksteintreppe
+Blue Limestone Brick Stair=Blaue Kalksteinziegeltreppe
+Blue Limestone Block Stair=Blaue Kalksteinblocktreppe
+Cracked Blue Limestone Brick Stair=Rissige blaue Kalksteinziegeltreppe
+Cobbled Blue Limestone Stair=Blaue Kalksteinkopfsteinpflastertreppe
 
-White Limestone Stair=Weiße Kalkstein-Treppe
-White Limestone Brick Stair=Weiße Kalkstein-Ziegel-Treppe
-White Limestone Block Stair=Weiße Kalkstein-Block-Treppe
-Cracked White Limestone Brick Stair=Rissige weiße Kalkstein-Ziegel-Treppe
-Cobbled White Limestone Stair=Gepflasterte weiße Kalkstein-Treppe
+White Limestone Stair=Weiße Kalksteintreppe
+White Limestone Brick Stair=Weiße Kalksteinziegeltreppe
+White Limestone Block Stair=Weiße Kalksteinblocktreppe
+Cracked White Limestone Brick Stair=Rissige weiße Kalksteinziegeltreppe
+Cobbled White Limestone Stair=Weiße Kalksteinkopfsteinpflastertreppe
 
-Marble Stair=Marmor-Treppe
-Marble Brick Stair=Marmor-Ziegel-Treppe
-Marble Block Stair=Marmor-Block-Treppe
-Cracked Marble Brick Stair=Rissige Marmor-Ziegel-Treppe
-Cobbled Marble Stair=Gepflasterte Marmor-Treppe
+Marble Stair=Marmortreppe
+Marble Brick Stair=Marmorziegeltreppe
+Marble Block Stair=Marmorblocktreppe
+Cracked Marble Brick Stair=Rissige Marmorziegeltreppe
+Cobbled Marble Stair=Marmorkopfsteinpflastertreppe
 
 Moonstone Stair=Mondsteintreppe
 Moonstone Brick Stair=Mondsteinziegeltreppe
 Moonstone Block Stair=Mondsteinblocktreppe
-Cracked Moonstone Brick Stair=Gerissene Mondsteinziegeltreppe
+Cracked Moonstone Brick Stair=Rissige Mondsteinziegeltreppe
 
-Morion Quartz Stair=Morionquarz-Treppe
-Morion Quartz Brick Stair=Morionquarz-Ziegel-Treppe
-Morion Quartz Block Stair=Morionquarz-Block-Treppe
-Cracked Morion Quartz Brick Stair=Rissige Morionquarz-Ziegel-Treppe
+Morion Quartz Stair=Moriontreppe
+Morion Quartz Brick Stair=Morionziegeltreppe
+Morion Quartz Block Stair=Morionblocktreppe
+Cracked Morion Quartz Brick Stair=Rissige Morionziegeltreppe
 
-Mudstone Stair=Schlammstein-Treppe
-Cobbled Mudstone Stair=Gepflasterte Schlammstein-Treppe
-Mudstone Brick Stair=Schlammstein-Ziegel-Treppe
-Mudstone Block Stair=Schlammstein-Block-Treppe
-Cracked Mudstone Brick Stair=Rissige Schlammstein-Ziegel-Treppe
+Mudstone Stair=Schlammsteintreppe
+Cobbled Mudstone Stair=Schlammsteinkopfsteinpflastertreppe
+Mudstone Brick Stair=Schlammsteinziegeltreppe
+Mudstone Block Stair=Schlammsteinblocktreppe
+Cracked Mudstone Brick Stair=Rissige Schlammsteinziegeltreppe
 
-Prasiolite Stair=Prasiolith-Treppe
-Prasiolite Brick Stair=Prasiolith-Ziegel-Treppe
-Prasiolite Block Stair=Prasiolith-Block-Treppe
-Cracked Prasiolite Brick Stair=Rissige Prasiolith-Ziegel-Treppe
+Prasiolite Stair=Prasiolithtreppe
+Prasiolite Brick Stair=Prasiolithziegeltreppe
+Prasiolite Block Stair=Prasiolithblocktreppe
+Cracked Prasiolite Brick Stair=Rissige Prasiolithziegeltreppe
 
-Pumice Stair=Bimsstein-Treppe
-Pumice Brick Stair=Bimsstein-Ziegel-Treppe
-Pumice Block Stair=Bimsstein-Block-Treppe
-Cracked Pumice Brick Stair=Rissige Bimsstein-Ziegel-Treppe
+Pumice Stair=Bimssteintreppe
+Pumice Brick Stair=Bimssteinziegeltreppe
+Pumice Block Stair=Bimssteinblocktreppe
+Cracked Pumice Brick Stair=Rissige Bimssteinziegeltreppe
 
-Pyrite Stair=Pyrit-Treppe
-Pyrite Brick Stair=Pyrit-Ziegel-Treppe
-Pyrite Block Stair=Pyrit-Block-Treppe
-Cracked Pyrite Brick Stair=Rissige Pyrit-Ziegel-Treppe
+Pyrite Stair=Pyrittreppe
+Pyrite Brick Stair=Pyritziegeltreppe
+Pyrite Block Stair=Pyritblocktreppe
+Cracked Pyrite Brick Stair=Rissige Pyritziegeltreppe
 
-Quartz Stair=Quarz-Treppe
-Quartz Brick Stair=Quarz-Ziegel-Treppe
-Quartz Block Stair=Quarz-Block-Treppe
-Cracked Quartz Brick Stair=Rissige Quarz-Ziegel-Treppe
+Quartz Stair=Quarztreppe
+Quartz Brick Stair=Quarzziegeltreppe
+Quartz Block Stair=Quarzblocktreppe
+Cracked Quartz Brick Stair=Rissige Quarzziegeltreppe
 
 Rhodonite Stair=Rhodonittreppe
 Rhodonite Brick Stair=Rhodonitziegeltreppe
 Rhodonite Block Stair=Rhodonitblocktreppe
-Cracked Rhodonite Brick Stair=Gerissene Rhodonitziegeltreppe
-Cobbled Rhodonite Stair=Gefaste Rhodonittreppe
+Cracked Rhodonite Brick Stair=Rissige Rhodonitziegeltreppe
+Cobbled Rhodonite Stair=Rhodonitkopfsteinpflastertreppe
 
-Rose Quartz Stair=Rosenquarz-Treppe
-Rose Quartz Brick Stair=Rosenquarz-Ziegel-Treppe
-Rose Quartz Block Stair=Rosenquarz-Block-Treppe
-Cracked Rose Quartz Brick Stair=Rissige Rosenquarz-Ziegel-Treppe
+Rose Quartz Stair=Rosenquarztreppe
+Rose Quartz Brick Stair=Rosenquarzziegeltreppe
+Rose Quartz Block Stair=Rosenquarzblocktreppe
+Cracked Rose Quartz Brick Stair=Rissige Rosenquarzziegeltreppe
 
-Scoria Stair=Skorie-Treppe
-Scoria Brick Stair=Skorie-Ziegel-Treppe
-Scoria Block Stair=Skorie-Block-Treppe
-Cracked Scoria Brick Stair=Rissige Skorie-Ziegel-Treppe
-Cobbled Scoria Stair=Gepflasterte Skorie-Treppe
+Scoria Stair=Schlacketreppe
+Scoria Brick Stair=Schlackeziegeltreppe
+Scoria Block Stair=Schlackeblocktreppe
+Cracked Scoria Brick Stair=Rissige Schlackeziegeltreppe
+Cobbled Scoria Stair=Schlackekopfsteinpflastertreppe
 
-Serpentine Stair=Serpentin-Treppe
-Cobbled Serpentine Stair=Gepflasterte Serpentin-Treppe
-Serpentine Brick Stair=Serpentin-Ziegel-Treppe
-Serpentine Block Stair=Serpentin-Block-Treppe
-Cracked Serpentine Brick Stair=Rissige Serpentin-Ziegel-Treppe
+Serpentine Stair=Serpentinittreppe
+Cobbled Serpentine Stair=Serpentinitkopfsteinpflastertreppe
+Serpentine Brick Stair=Serpentinitziegeltreppe
+Serpentine Block Stair=Serpentinitblocktreppe
+Cracked Serpentine Brick Stair=Rissige Serpentinitziegeltreppe
 
-Shale Stair=Schiefer-Treppe
-Shale Brick Stair=Schiefer-Ziegel-Treppe
-Shale Block Stair=Schiefer-Block-Treppe
-Cracked Shale Brick Stair=Rissige Schiefer-Ziegel-Treppe
-Cobbled Shale Stair=Gepflasterte Schiefer-Treppe
+Shale Stair=Tonschiefertreppe
+Shale Brick Stair=Tonschieferziegeltreppe
+Shale Block Stair=Tonschieferblocktreppe
+Cracked Shale Brick Stair=Rissige Tonschieferziegeltreppe
+Cobbled Shale Stair=Tonschieferkopfsteinpflastertreppe
 
-Slate Stair=Schiefer-Treppe
-Slate Brick Stair=Schiefer-Ziegel-Treppe
-Slate Block Stair=Schiefer-Block-Treppe
-Cracked Slate Brick Stair=Rissige Schiefer-Ziegel-Treppe
-Cobbled Slate Stair=Gepflasterte Schiefer-Treppe
-Slate Tile Stair=Schieferfliesen-Treppe
+Slate Stair=Schiefertreppe
+Slate Brick Stair=Schieferziegeltreppe
+Slate Block Stair=Schieferblocktreppe
+Cracked Slate Brick Stair=Rissige Schieferziegeltreppe
+Cobbled Slate Stair=Schieferkopfsteinpflastertreppe
+Slate Tile Stair=Schieferfliesentreppe
 
-Smokey Quartz Stair=Rauchquarz-Treppe
-Smokey Quartz Brick Stair=Rauchquarz-Ziegel-Treppe
-Smokey Quartz Block Stair=Rauchquarz-Block-Treppe
-Cracked Smokey Quartz Brick Stair=Rissige Rauchquarz-Ziegel-Treppe
+Smokey Quartz Stair=Rauchquarztreppe
+Smokey Quartz Brick Stair=Rauchquarzziegeltreppe
+Smokey Quartz Block Stair=Rauchquarzblocktreppe
+Cracked Smokey Quartz Brick Stair=Rissige Rauchquarzziegeltreppe
 
-Soapstone Stair=Speckstein-Treppe
-Soapstone Brick Stair=Speckstein-Ziegel-Treppe
-Soapstone Block Stair=Speckstein-Block-Treppe
-Cracked Soapstone Brick Stair=Rissige Speckstein-Ziegel-Treppe
+Soapstone Stair=Specksteintreppe
+Soapstone Brick Stair=Specksteinziegeltreppe
+Soapstone Block Stair=Specksteinblocktreppe
+Cracked Soapstone Brick Stair=Rissige Specksteinziegeltreppe
 
-Sodalite Stair=Sodalith-Treppe
-Cobbled Sodalite Stair=Gepflasterte Sodalith-Treppe
-Sodalite Brick Stair=Sodalith-Ziegel-Treppe
-Sodalite Block Stair=Sodalith-Block-Treppe
-Cracked Sodalite Brick Stair=Rissige Sodalith-Ziegel-Treppe
+Sodalite Stair=Sodalithtreppe
+Cobbled Sodalite Stair=Sodalithkopfsteinpflastertreppe
+Sodalite Brick Stair=Sodalithziegeltreppe
+Sodalite Block Stair=Sodalithblocktreppe
+Cracked Sodalite Brick Stair=Rissige Sodalithziegeltreppe
 
-Sugilite Stair=Sugilit-Treppe
-Sugilite Brick Stair=Sugilit-Ziegel-Treppe
-Sugilite Block Stair=Sugilit-Block-Treppe
-Cracked Sugilite Brick Stair=Rissige Sugilit-Ziegel-Treppe
-Cobbled Sugilite Stair=Gepflasterte Sugilit-Treppe
+Sugilite Stair=Sugilithtreppe
+Sugilite Brick Stair=Sugilithziegeltreppe
+Sugilite Block Stair=Sugilithblocktreppe
+Cracked Sugilite Brick Stair=Rissige Sugilithziegeltreppe
+Cobbled Sugilite Stair=Sugilithkopfsteinpflastertreppe
 
-Green Tourmaline Stair=Grüner Turmalintreppe
-Green Tourmaline Brick Stair=Grüner Turmalinziegeltreppe
-Green Tourmaline Block Stair=Grüner Turmalinblocktreppe
-Cracked Green Tourmaline Brick Stair=Gerissene grüne Turmalinziegeltreppe
+Green Tourmaline Stair=Grüne Turmalintreppe
+Green Tourmaline Brick Stair=Grüne Turmalinziegeltreppe
+Green Tourmaline Block Stair=Grüne Turmalinblocktreppe
+Cracked Green Tourmaline Brick Stair=Rissige grüne Turmalinziegeltreppe
 
-Paraiba Tourmaline Stair=Paraíba-Turmalinstufe
-Paraiba Tourmaline Brick Stair=Paraíba-Turmalinziegelstufe
-Paraiba Tourmaline Block Stair=Paraíba-Turmalinblockstufe
-Cracked Paraiba Tourmaline Brick Stair=Gerissene Paraíba-Turmalinziegelstufe
+Paraiba Tourmaline Stair=Paraíba-Turmalintreppe
+Paraiba Tourmaline Brick Stair=Paraíba-Turmalinziegeltreppe
+Paraiba Tourmaline Block Stair=Paraíba-Turmalinblocktreppe
+Cracked Paraiba Tourmaline Brick Stair=Rissige Paraíba-Turmalinziegeltreppe
 
-Pink Tourmaline Stair=Rosa Turmalinstufe
-Pink Tourmaline Brick Stair=Rosa Turmalinziegelstufe
-Pink Tourmaline Block Stair=Rosa Turmalinblockstufe
-Cracked Pink Tourmaline Brick Stair=Gerissene rosa Turmalinziegelstufe
+Pink Tourmaline Stair=Rosa Turmalintreppe
+Pink Tourmaline Brick Stair=Rosa Turmalinziegeltreppe
+Pink Tourmaline Block Stair=Rosa Turmalinblocktreppe
+Cracked Pink Tourmaline Brick Stair=Rissige rosa Turmalinziegeltreppe
 
-Travertine Stair=Travertin-Treppe
-Cobbled Travertine Stair=Gepflasterte Travertin-Treppe
-Travertine Brick Stair=Travertin-Ziegel-Treppe
-Travertine Block Stair=Travertin-Block-Treppe
-Cracked Travertine Brick Stair=Rissige Travertin-Ziegel-Treppe
+Travertine Stair=Travertintreppe
+Cobbled Travertine Stair=Travertinkopfsteinpflastertreppe
+Travertine Brick Stair=Travertinziegeltreppe
+Travertine Block Stair=Travertinblocktreppe
+Cracked Travertine Brick Stair=Rissige Travertinziegeltreppe
 
-Yellow Travertine Stair=Gelber Travertin-Treppe
-Cobbled Yellow Travertine Stair=Gepflasterte gelber Travertin-Treppe
-Yellow Travertine Brick Stair=Gelber Travertin-Ziegel-Treppe
-Yellow Travertine Block Stair=Gelber Travertin-Block-Treppe
-Cracked Yellow Travertine Brick Stair=Rissige gelber Travertin-Ziegel-Treppe
+Yellow Travertine Stair=Gelbe Travertintreppe
+Cobbled Yellow Travertine Stair=Gelbe Travertinkopfsteinpflastertreppe
+Yellow Travertine Brick Stair=Gelbe Travertinziegeltreppe
+Yellow Travertine Block Stair=Gelbe Travertinblocktreppe
+Cracked Yellow Travertine Brick Stair=Rissige gelbe Travertinziegeltreppe
 
-Beige Tuff Stair=Beige Tuff-Treppe
-Beige Tuff Brick Stair=Beige Tuff-Ziegel-Treppe
-Beige Tuff Block Stair=Beige Tuff-Block-Treppe
-Cracked Beige Tuff Brick Stair=Rissige Beige Tuff-Ziegel-Treppe
-Cobbled Beige Tuff Stair=Gepflasterte Beige Tuff-Treppe
+Beige Tuff Stair=Beige Tufftreppe
+Beige Tuff Brick Stair=Beige Tuffziegeltreppe
+Beige Tuff Block Stair=Beige Tuffblocktreppe
+Cracked Beige Tuff Brick Stair=Rissige beige Tuffziegeltreppe
+Cobbled Beige Tuff Stair=Beige Tuffkopfsteinpflastertreppe
 
-Grey Tuff Stair=Grauer Tuff-Treppe
-Grey Tuff Brick Stair=Grauer Tuff-Ziegel-Treppe
-Grey Tuff Block Stair=Grauer Tuff-Block-Treppe
-Cracked Grey Tuff Brick Stair=Rissige Grauer Tuff-Ziegel-Treppe
-Cobbled Grey Tuff Stair=Gepflasterte Grauer Tuff-Treppe
+Grey Tuff Stair=Graue Tufftreppe
+Grey Tuff Brick Stair=Graue Tuffziegeltreppe
+Grey Tuff Block Stair=Graue Tuffblocktreppe
+Cracked Grey Tuff Brick Stair=Rissige graue Tuffziegeltreppe
+Cobbled Grey Tuff Stair=Graue Tuffkopfsteinpflastertreppe
 
-Red Tuff Stair=Roter Tuff-Treppe
-Red Tuff Brick Stair=Roter Tuff-Ziegel-Treppe
-Red Tuff Block Stair=Roter Tuff-Block-Treppe
-Cracked Red Tuff Brick Stair=Rissige Roter Tuff-Ziegel-Treppe
-Cobbled Red Tuff Stair=Gepflasterte Roter Tuff-Treppe
+Red Tuff Stair=Rote Tufftreppe
+Red Tuff Brick Stair=Rote Tuffziegeltreppe
+Red Tuff Block Stair=Rote Tuffblocktreppe
+Cracked Red Tuff Brick Stair=Rissige rote Tuffziegeltreppe
+Cobbled Red Tuff Stair=Rote Tuffkopfsteinpflastertreppe
 
-Turquoise Stair=Türkis-Treppe
-Turquoise Brick Stair=Türkis-Ziegel-Treppe
-Turquoise Block Stair=Türkis-Block-Treppe
-Cracked Turquoise Brick Stair=Rissige Türkis-Ziegel-Treppe
-Cobbled Turquoise Stair=Gepflasterte Türkis-Treppe
+Turquoise Stair=Türkistreppe
+Turquoise Brick Stair=Türkisziegeltreppe
+Turquoise Block Stair=Türkisblocktreppe
+Cracked Turquoise Brick Stair=Rissige Türkisziegeltreppe
+Cobbled Turquoise Stair=Türkiskopfsteinpflastertreppe
 
-Vivianite Stair=Vivianit-Treppe
-Vivianite Brick Stair=Vivianit-Ziegel-Treppe
-Vivianite Block Stair=Vivianit-Block-Treppe
-Cracked Vivianite Brick Stair=Rissige Vivianit-Ziegel-Treppe
+Vivianite Stair=Vivianittreppe
+Vivianite Brick Stair=Vivianitziegeltreppe
+Vivianite Block Stair=Vivianitblocktreppe
+Cracked Vivianite Brick Stair=Rissige Vivianitziegeltreppe
 
 
 
-Inner Blue Agate Stair=Innere blaue Achat-Treppe
-Inner Gray Agate Stair=Innere graue Achat-Treppe
-Inner Green Agate Stair=Innere grüne Achat-Treppe
-Inner Moss Agate Stair=Innere Moosachat-Treppe
-Inner Orange Agate Stair=Innere orange Achat-Treppe
-Inner Purple Agate Stair=Innere violette Achat-Treppe
-Inner Red Agate Stair=Innere rote Achat-Treppe
+Inner Aegirine Stair=Innere Ägirintreppe
 
-Inner Amazonite Stair=Innere Amazonit-Treppe
-Inner Cobbled Amazonite Stair=Innere gepflasterte Amazonit-Treppe
-Inner Amazonite Brick Stair=Innere Amazonit-Ziegel-Treppe
-Inner Amazonite Block Stair=Innere Amazonit-Block-Treppe
-Inner Cracked Amazonite Brick Stair=Innere rissige Amazonit-Ziegel-Treppe
+Inner Blue Agate Stair=Innere blaue Achattreppe
+Inner Gray Agate Stair=Innere graue Achattreppe
+Inner Green Agate Stair=Innere grüne Achattreppe
+Inner Moss Agate Stair=Innere Moosachattreppe
+Inner Orange Agate Stair=Innere orange Achattreppe
+Inner Purple Agate Stair=Innere lila Achattreppe
+Inner Red Agate Stair=Innere rote Achattreppe
 
-Inner Amber Stair=Innere Bernstein-Treppe
-Inner Amber Brick Stair=Innere Bernstein-Ziegel-Treppe
-Inner Amber Block Stair=Innere Bernstein-Block-Treppe
-Inner Cracked Amber Brick Stair=Innere rissige Bernstein-Ziegel-Treppe
+Inner Amazonite Stair=Innere Amazonittreppe
+Inner Cobbled Amazonite Stair=Innere Amazonitkopfsteinpflastertreppe
+Inner Amazonite Brick Stair=Innere Amazonitziegeltreppe
+Inner Amazonite Block Stair=Innere Amazonitblocktreppe
+Inner Cracked Amazonite Brick Stair=Innere rissige Amazonitziegeltreppe
 
-Inner Amethyst Stair=Innere Amethyst-Treppe
-Inner Amethyst Brick Stair=Innere Amethyst-Ziegel-Treppe
-Inner Amethyst Block Stair=Innere Amethyst-Block-Treppe
-Inner Cracked Amethyst Brick Stair=Innere rissige Amethyst-Ziegel-Treppe
+Inner Amber Stair=Innere Bernsteintreppe
+Inner Amber Brick Stair=Innere Bernsteinziegeltreppe
+Inner Amber Block Stair=Innere Bernsteinblocktreppe
+Inner Cracked Amber Brick Stair=Innere rissige Bernsteinziegeltreppe
 
-Inner Andesite Stair=Innere Andesit-Treppe
-Inner Andesite Block Stair=Innere Andesit-Block-Treppe
-Inner Andesite Brick Stair=Innere Andesit-Ziegel-Treppe
-Inner Cracked Andesite Brick Stair=Innere rissige Andesit-Ziegel-Treppe
-Inner Cobbled Andesite Stair=Innere gepflasterte Andesit-Treppe
+Inner Amethyst Stair=Innere Amethysttreppe
+Inner Amethyst Brick Stair=Innere Amethystziegeltreppe
+Inner Amethyst Block Stair=Innere Amethystblocktreppe
+Inner Cracked Amethyst Brick Stair=Innere rissige Amethystziegeltreppe
 
-Inner Basalt Stair=Innere Basalt-Treppe
-Inner Basalt Block Stair=Innere Basalt-Block-Treppe
-Inner Basalt Brick Stair=Innere Basalt-Ziegel-Treppe
-Inner Cracked Basalt Brick Stair=Innere rissige Basalt-Ziegel-Treppe
-Inner Cobbled Basalt Stair=Innere gepflasterte Basalt-Treppe
-Inner Basalt Tile Stair=Innere Basaltfliesen-Treppe
+Inner Andesite Stair=Innere Andesittreppe
+Inner Andesite Block Stair=Innere Andesitblocktreppe
+Inner Andesite Brick Stair=Innere Andesitziegeltreppe
+Inner Cracked Andesite Brick Stair=Innere rissige Andesitziegeltreppe
+Inner Cobbled Andesite Stair=Innere Andesitkopfsteinpflastertreppe
 
-Inner Black Moonstone Stair=Innere schwarze Mondstein-Treppe
-Inner Black Moonstone Brick Stair=Innere schwarze Mondstein-Ziegel-Treppe
-Inner Black Moonstone Block Stair=Innere schwarze Mondstein-Block-Treppe
-Inner Cracked Black Moonstone Brick Stair=Innere rissige schwarze Mondstein-Ziegel-Treppe
+Inner Basalt Stair=Innere Basalttreppe
+Inner Basalt Block Stair=Innere Basaltblocktreppe
+Inner Basalt Brick Stair=Innere Basaltziegeltreppe
+Inner Cracked Basalt Brick Stair=Innere rissige Basaltziegeltreppe
+Inner Cobbled Basalt Stair=Innere Basaltkopfsteinpflastertreppe
+Inner Basalt Tile Stair=Innere Basaltfliesentreppe
 
-Inner Calcite Stair=Innere Calcit-Treppe
-Inner Calcite Brick Stair=Innere Calcit-Ziegel-Treppe
-Inner Calcite Block Stair=Innere Calcit-Block-Treppe
-Inner Cracked Calcite Brick Stair=Innere rissige Calcit-Ziegel-Treppe
+Inner Black Moonstone Stair=Innere schwarze Mondsteintreppe
+Inner Black Moonstone Brick Stair=Innere schwarze Mondsteinziegeltreppe
+Inner Black Moonstone Block Stair=Innere schwarze Mondsteinblocktreppe
+Inner Cracked Black Moonstone Brick Stair=Innere rissige schwarze Mondsteinziegeltreppe
+
+Inner Calcite Stair=Innere Calcittreppe
+Inner Calcite Brick Stair=Innere Calcitziegeltreppe
+Inner Calcite Block Stair=Innere Calcitblocktreppe
+Inner Cracked Calcite Brick Stair=Innere rissige Calcitziegeltreppe
 
 Inner Grey Calcite Stair=Innere graue Calcittreppe
 Inner Grey Calcite Brick Stair=Innere graue Calcitziegeltreppe
 Inner Grey Calcite Block Stair=Innere graue Calcitblocktreppe
-Inner Cracked Grey Calcite Brick Stair=Innere gerissene Treppe aus grauem Calcitziegel
+Inner Cracked Grey Calcite Brick Stair=Innere rissige graue Calcitziegeltreppe
 
-Inner Orange Calcite Stair=Innere orangefarbene Calcittreppe
-Inner Orange Calcite Brick Stair=Innere orangefarbene Calcitziegeltreppe
-Inner Orange Calcite Block Stair=Innere orangefarbene Calcitblocktreppe
-Inner Cracked Orange Calcite Brick Stair=Innere gerissene Treppe aus orangefarbenem Calcitziegel
+Inner Orange Calcite Stair=Innere orange Calcittreppe
+Inner Orange Calcite Brick Stair=Innere orange Calcitziegeltreppe
+Inner Orange Calcite Block Stair=Innere orange Calcitblocktreppe
+Inner Cracked Orange Calcite Brick Stair=Innere rissige orange Calcitziegeltreppe
 
-Inner Carnotite Stair=Innere Carnotit-Treppe
-Inner Carnotite Brick Stair=Innere Carnotit-Ziegel-Treppe
-Inner Carnotite Block Stair=Innere Carnotit-Block-Treppe
-Inner Cracked Carnotite Brick Stair=Innere rissige Carnotit-Ziegel-Treppe
-Inner Cobbled Carnotite Stair=Innere gepflasterte Carnotit-Treppe
+Inner Carnotite Stair=Innere Carnotittreppe
+Inner Carnotite Brick Stair=Innere Carnotitziegeltreppe
+Inner Carnotite Block Stair=Innere Carnotitblocktreppe
+Inner Cracked Carnotite Brick Stair=Innere rissige Carnotitziegeltreppe
+Inner Cobbled Carnotite Stair=Innere Carnotitkopfsteinpflastertreppe
 
-Inner Celestine Stair=Innere Celestin-Treppe
-Inner Celestine Brick Stair=Innere Celestin-Ziegel-Treppe
-Inner Celestine Block Stair=Innere Celestin-Block-Treppe
-Inner Cracked Celestine Brick Stair=Innere rissige Celestin-Ziegel-Treppe
+Inner Celestine Stair=Innere Cölestintreppe
+Inner Celestine Brick Stair=Innere Cölestinziegeltreppe
+Inner Celestine Block Stair=Innere Cölestinblocktreppe
+Inner Cracked Celestine Brick Stair=Innere rissige Cölestinziegeltreppe
 
 Inner Chalcanthite Stair=Innere Chalkanthittreppe
 Inner Chalcanthite Brick Stair=Innere Chalkanthitziegeltreppe
 Inner Chalcanthite Block Stair=Innere Chalkanthitblocktreppe
-Inner Cracked Chalcanthite Brick Stair=Innere gerissene Chalkanthitziegeltreppe
-Inner Cobbled Chalcanthite Stair=Innere gerumpelte Chalkanthittreppe
+Inner Cracked Chalcanthite Brick Stair=Innere rissige Chalkanthitziegeltreppe
+Inner Cobbled Chalcanthite Stair=Innere Chalkanthitkopfsteinpflastertreppe
 
-Inner Chrysoprase Stair=Innere Chrysopras-Treppe
-Inner Chrysoprase Brick Stair=Innere Chrysopras-Ziegel-Treppe
-Inner Chrysoprase Block Stair=Innere Chrysopras-Block-Treppe
-Inner Cracked Chrysoprase Brick Stair=Innere rissige Chrysopras-Ziegel-Treppe
+Inner Chrysoprase Stair=Innere Chrysoprastreppe
+Inner Chrysoprase Brick Stair=Innere Chrysoprasziegeltreppe
+Inner Chrysoprase Block Stair=Innere Chrysoprasblocktreppe
+Inner Cracked Chrysoprase Brick Stair=Innere rissige Chrysoprasziegeltreppe
 
-Inner Citrine Stair=Innere Citrin-Treppe
-Inner Citrine Brick Stair=Innere Citrin-Ziegel-Treppe
-Inner Citrine Block Stair=Innere Citrin-Block-Treppe
-Inner Cracked Citrine Brick Stair=Innere rissige Citrin-Ziegel-Treppe
+Inner Citrine Stair=Innere Citrintreppe
+Inner Citrine Brick Stair=Innere Citrinziegeltreppe
+Inner Citrine Block Stair=Innere Citrinblocktreppe
+Inner Cracked Citrine Brick Stair=Innere rissige Citrinziegeltreppe
 
-Inner Covellite Stair=Innere Covellit-Treppe
-Inner Covellite Brick Stair=Innere Covellit-Ziegel-Treppe
-Inner Covellite Block Stair=Innere Covellit-Block-Treppe
-Inner Cracked Covellite Brick Stair=Innere rissige Covellit-Ziegel-Treppe
-Inner Cobbled Covellite Stair=Innere gepflasterte Covellit-Treppe
+Inner Covellite Stair=Innere Covellintreppe
+Inner Covellite Brick Stair=Innere Covellinziegeltreppe
+Inner Covellite Block Stair=Innere Covellinblocktreppe
+Inner Cracked Covellite Brick Stair=Innere rissige Covellinziegeltreppe
+Inner Cobbled Covellite Stair=Innere Covellinkopfsteinpflastertreppe
 
-Inner Crocoite Stair=Innere Crocoit-Treppe
-Inner Crocoite Brick Stair=Innere Crocoit-Ziegel-Treppe
-Inner Crocoite Block Stair=Innere Crocoit-Block-Treppe
-Inner Cracked Crocoite Brick Stair=Innere rissige Crocoit-Ziegel-Treppe
+Inner Crocoite Stair=Innere Krokoittreppe
+Inner Crocoite Brick Stair=Innere Krokoitziegeltreppe
+Inner Crocoite Block Stair=Innere Krokoitblocktreppe
+Inner Cracked Crocoite Brick Stair=Innere rissige Krokoitziegeltreppe
 
-Inner Diorite Stair=Innere Diorit-Treppe
-Inner Diorite Brick Stair=Innere Diorit-Ziegel-Treppe
-Inner Diorite Block Stair=Innere Diorit-Block-Treppe
-Inner Cracked Diorite Brick Stair=Innere rissige Diorit-Ziegel-Treppe
-Inner Cobbled Diorite Stair=Innere gepflasterte Diorit-Treppe
+Inner Diorite Stair=Innere Diorittreppe
+Inner Diorite Brick Stair=Innere Dioritziegeltreppe
+Inner Diorite Block Stair=Innere Dioritblocktreppe
+Inner Cracked Diorite Brick Stair=Innere rissige Dioritziegeltreppe
+Inner Cobbled Diorite Stair=Innere Dioritkopfsteinpflastertreppe
 
-Inner Erythrite Stair=Innere Erythrit-Treppe
-Inner Erythrite Brick Stair=Innere Erythrit-Ziegel-Treppe
-Inner Erythrite Block Stair=Innere Erythrit-Block-Treppe
-Inner Cracked Erythrite Brick Stair=Innere rissige Erythrit-Ziegel-Treppe
+Inner Erythrite Stair=Innere Erythrintreppe
+Inner Erythrite Brick Stair=Innere Erythrinziegeltreppe
+Inner Erythrite Block Stair=Innere Erythrinblocktreppe
+Inner Cracked Erythrite Brick Stair=Innere rissige Erythrinziegeltreppe
 
-Inner Eudialite Stair=Innere Eudialit-Treppe
-Inner Eudialite Brick Stair=Innere Eudialit-Ziegel-Treppe
-Inner Eudialite Block Stair=Innere Eudialit-Block-Treppe
-Inner Cracked Eudialite Brick Stair=Innere rissige Eudialit-Ziegel-Treppe
+Inner Eudialite Stair=Innere Eudialyttreppe
+Inner Eudialite Brick Stair=Innere Eudialytziegeltreppe
+Inner Eudialite Block Stair=Innere Eudialytblocktreppe
+Inner Cracked Eudialite Brick Stair=Innere rissige Eudialytziegeltreppe
 
-Inner Fluorite Stair=Innere Fluorit-Treppe
-Inner Fluorite Brick Stair=Innere Fluorit-Ziegel-Treppe
-Inner Fluorite Block Stair=Innere Fluorit-Block-Treppe
-Inner Cracked Fluorite Brick Stair=Innere rissige Fluorit-Ziegel-Treppe
+Inner Fluorite Stair=Innere Fluorittreppe
+Inner Fluorite Brick Stair=Innere Fluoritziegeltreppe
+Inner Fluorite Block Stair=Innere Fluoritblocktreppe
+Inner Cracked Fluorite Brick Stair=Innere rissige Fluoritziegeltreppe
 
-Inner Gabbro Stair=Innere Gabbro-Treppe
-Inner Cobbled Gabbro Stair=Innere gepflasterte Gabbro-Treppe
-Inner Gabbro Brick Stair=Innere Gabbro-Ziegel-Treppe
-Inner Gabbro Block Stair=Innere Gabbro-Block-Treppe
-Inner Cracked Gabbro Brick Stair=Innere rissige Gabbro-Ziegel-Treppe
+Inner Gabbro Stair=Innere Gabbrotreppe
+Inner Cobbled Gabbro Stair=Innere Gabbrokopfsteinpflastertreppe
+Inner Gabbro Brick Stair=Innere Gabbroziegeltreppe
+Inner Gabbro Block Stair=Innere Gabbroblocktreppe
+Inner Cracked Gabbro Brick Stair=Innere rissige Gabbroziegeltreppe
 
-Inner Galena Stair=Innere Galenit-Treppe
-Inner Galena Brick Stair=Innere Galenit-Ziegel-Treppe
-Inner Galena Block Stair=Innere Galenit-Block-Treppe
-Inner Cracked Galena Brick Stair=Innere rissige Galenit-Ziegel-Treppe
+Inner Galena Stair=Innere Galenittreppe
+Inner Galena Brick Stair=Innere Galenitziegeltreppe
+Inner Galena Block Stair=Innere Galenitblocktreppe
+Inner Cracked Galena Brick Stair=Innere rissige Galenitziegeltreppe
 
-Inner Black Granite Stair=Innere schwarze Granit-Treppe
-Inner Black Granite Brick Stair=Innere schwarze Granit-Ziegel-Treppe
-Inner Black Granite Block Stair=Innere schwarze Granit-Block-Treppe
-Inner Cracked Black Granite Brick Stair=Innere rissige schwarze Granit-Ziegel-Treppe
-Inner Cobbled Black Granite Stair=Innere gepflasterte schwarze Granit-Treppe
+Inner Geyserite Stair=Innere Geyserittreppe
+Inner Geyserite Block Stair=Innere Geyseritblocktreppe
+Inner Cobbled Geyserite Stair=Innere Geyseritkopfsteinpflastertreppe
+Inner Geyserite Brick Stair=Innere Geyseritziegeltreppe
+Inner Cracked Geyserite Brick Stair=Innere rissige Geyseritziegeltreppe
 
-Inner Blue Granite Stair=Innere blaue Granit-Treppe
-Inner Blue Granite Brick Stair=Innere blaue Granit-Ziegel-Treppe
-Inner Blue Granite Block Stair=Innere blaue Granit-Block-Treppe
-Inner Cracked Blue Granite Brick Stair=Innere rissige blaue Granit-Ziegel-Treppe
-Inner Cobbled Blue Granite Stair=Innere gepflasterte blaue Granit-Treppe
+Inner Gneiss Stair=Innere Gneistreppe
+Inner Gneiss Block Stair=Innere Gneisblocktreppe
+Inner Cobbled Gneiss Stair=Innere Gneiskopfsteinpflastertreppe
+Inner Gneiss Brick Stair=Innere Gneisziegeltreppe
+Inner Cracked Gneiss Brick Stair=Innere rissige Gneisziegeltreppe
 
-Inner Gray Granite Stair=Innere graue Granit-Treppe
-Inner Gray Granite Brick Stair=Innere graue Granit-Ziegel-Treppe
-Inner Gray Granite Block Stair=Innere graue Granit-Block-Treppe
-Inner Cracked Gray Granite Brick Stair=Innere rissige graue Granit-Ziegel-Treppe
-Inner Cobbled Gray Granite Stair=Innere gepflasterte graue Granit-Treppe
+Inner Black Granite Stair=Innere schwarze Granittreppe
+Inner Black Granite Brick Stair=Innere schwarze Granitziegeltreppe
+Inner Black Granite Block Stair=Innere schwarze Granitblocktreppe
+Inner Cracked Black Granite Brick Stair=Innere rissige schwarze Granitziegeltreppe
+Inner Cobbled Black Granite Stair=Innere schwarze Granitkopfsteinpflastertreppe
 
-Inner Green Granite Stair=Innere grüne Granit-Treppe
-Inner Green Granite Brick Stair=Innere grüne Granit-Ziegel-Treppe
-Inner Green Granite Block Stair=Innere grüne Granit-Block-Treppe
-Inner Cracked Green Granite Brick Stair=Innere rissige grüne Granit-Ziegel-Treppe
-Inner Cobbled Green Granite Stair=Innere gepflasterte grüne Granit-Treppe
+Inner Blue Granite Stair=Innere blaue Granittreppe
+Inner Blue Granite Brick Stair=Innere blaue Granitziegeltreppe
+Inner Blue Granite Block Stair=Innere blaue Granitblocktreppe
+Inner Cracked Blue Granite Brick Stair=Innere rissige blaue Granitziegeltreppe
+Inner Cobbled Blue Granite Stair=Innere blaue Granitkopfsteinpflastertreppe
 
-Inner Pink Granite Stair=Innere rosa Granit-Treppe
-Inner Pink Granite Brick Stair=Innere rosa Granit-Ziegel-Treppe
-Inner Pink Granite Block Stair=Innere rosa Granit-Block-Treppe
-Inner Cracked Pink Granite Brick Stair=Innere rissige rosa Granit-Ziegel-Treppe
-Inner Cobbled Pink Granite Stair=Innere gepflasterte rosa Granit-Treppe
+Inner Gray Granite Stair=Innere graue Granittreppe
+Inner Gray Granite Brick Stair=Innere graue Granitziegeltreppe
+Inner Gray Granite Block Stair=Innere graue Granitblocktreppe
+Inner Cracked Gray Granite Brick Stair=Innere rissige graue Granitziegeltreppe
+Inner Cobbled Gray Granite Stair=Innere graue Granitkopfsteinpflastertreppe
 
-Inner Red Granite Stair=Innere rote Granit-Treppe
-Inner Red Granite Brick Stair=Innere rote Granit-Ziegel-Treppe
-Inner Red Granite Block Stair=Innere rote Granit-Block-Treppe
-Inner Cracked Red Granite Brick Stair=Innere rissige rote Granit-Ziegel-Treppe
-Inner Cobbled Red Granite Stair=Innere gepflasterte rote Granit-Treppe
+Inner Green Granite Stair=Innere grüne Granittreppe
+Inner Green Granite Brick Stair=Innere grüne Granitziegeltreppe
+Inner Green Granite Block Stair=Innere grüne Granitblocktreppe
+Inner Cracked Green Granite Brick Stair=Innere rissige grüne Granitziegeltreppe
+Inner Cobbled Green Granite Stair=Innere grüne Granitkopfsteinpflastertreppe
 
-Inner White Granite Stair=Innere weiße Granit-Treppe
-Inner White Granite Brick Stair=Innere weiße Granit-Ziegel-Treppe
-Inner White Granite Block Stair=Innere weiße Granit-Block-Treppe
-Inner Cracked White Granite Brick Stair=Innere rissige weiße Granit-Ziegel-Treppe
-Inner Cobbled White Granite Stair=Innere gepflasterte weiße Granit-Treppe
+Inner Pink Granite Stair=Innere rosa Granittreppe
+Inner Pink Granite Brick Stair=Innere rosa Granitziegeltreppe
+Inner Pink Granite Block Stair=Innere rosa Granitblocktreppe
+Inner Cracked Pink Granite Brick Stair=Innere rissige rosa Granitziegeltreppe
+Inner Cobbled Pink Granite Stair=Innere rosa Granitkopfsteinpflastertreppe
 
-Inner Yellow Granite Stair=Innere gelbe Granit-Treppe
-Inner Yellow Granite Brick Stair=Innere gelbe Granit-Ziegel-Treppe
-Inner Yellow Granite Block Stair=Innere gelbe Granit-Block-Treppe
-Inner Cracked Yellow Granite Brick Stair=Innere rissige gelbe Granit-Ziegel-Treppe
-Inner Cobbled Yellow Granite Stair=Innere gepflasterte gelbe Granit-Treppe
+Inner Red Granite Stair=Innere rote Granittreppe
+Inner Red Granite Brick Stair=Innere rote Granitziegeltreppe
+Inner Red Granite Block Stair=Innere rote Granitblocktreppe
+Inner Cracked Red Granite Brick Stair=Innere rissige rote Granitziegeltreppe
+Inner Cobbled Red Granite Stair=Innere rote Granitkopfsteinpflastertreppe
 
-Inner Heliodor Stair=Innere Heliodor-Treppe
-Inner Heliodor Brick Stair=Innere Heliodor-Ziegel-Treppe
-Inner Heliodor Block Stair=Innere Heliodor-Block-Treppe
-Inner Cracked Heliodor Brick Stair=Innere rissige Heliodor-Ziegel-Treppe
+Inner White Granite Stair=Innere weiße Granittreppe
+Inner White Granite Brick Stair=Innere weiße Granitziegeltreppe
+Inner White Granite Block Stair=Innere weiße Granitblocktreppe
+Inner Cracked White Granite Brick Stair=Innere rissige weiße Granitziegeltreppe
+Inner Cobbled White Granite Stair=Innere weiße Granitkopfsteinpflastertreppe
 
-Inner Howlite Stair=Innere Howlite-Treppe
-Inner Howlite Brick Stair=Innere Howlite-Ziegel-Treppe
-Inner Howlite Block Stair=Innere Howlite-Block-Treppe
-Inner Cracked Howlite Brick Stair=Innere rissige Howlite-Ziegel-Treppe
-Inner Cobbled Howlite Stair=Innere gepflasterte Howlite-Treppe
+Inner Yellow Granite Stair=Innere gelbe Granittreppe
+Inner Yellow Granite Brick Stair=Innere gelbe Granitziegeltreppe
+Inner Yellow Granite Block Stair=Innere gelbe Granitblocktreppe
+Inner Cracked Yellow Granite Brick Stair=Innere rissige gelbe Granitziegeltreppe
+Inner Cobbled Yellow Granite Stair=Innere gelbe Granitkopfsteinpflastertreppe
 
-Inner Ilvaite Stair=Innere Ilvaite-Treppe
-Inner Ilvaite Brick Stair=Innere Ilvaite-Ziegel-Treppe
-Inner Ilvaite Block Stair=Innere Ilvaite-Block-Treppe
-Inner Cracked Ilvaite Brick Stair=Innere rissige Ilvaite-Ziegel-Treppe
-Inner Cobbled Ilvaite Stair=Innere gepflasterte Ilvaite-Treppe
+Inner Heliodor Stair=Innere Heliodortreppe
+Inner Heliodor Brick Stair=Innere Heliodorziegeltreppe
+Inner Heliodor Block Stair=Innere Heliodorblocktreppe
+Inner Cracked Heliodor Brick Stair=Innere rissige Heliodorziegeltreppe
 
-Inner Jade Stair=Innere Jade-Treppe
-Inner Jade Brick Stair=Innere Jade-Ziegel-Treppe
-Inner Jade Block Stair=Innere Jade-Block-Treppe
-Inner Cracked Jade Brick Stair=Innere rissige Jade-Ziegel-Treppe
-Inner Cobbled Jade Stair=Innere gepflasterte Jade-Treppe
+Inner Howlite Stair=Innere Howlithtreppe
+Inner Howlite Brick Stair=Innere Howlithziegeltreppe
+Inner Howlite Block Stair=Innere Howlithblocktreppe
+Inner Cracked Howlite Brick Stair=Innere rissige Howlithziegeltreppe
+Inner Cobbled Howlite Stair=Innere Howlithkopfsteinpflastertreppe
+
+Inner Ilvaite Stair=Innere Ilvaittreppe
+Inner Ilvaite Brick Stair=Innere Ilvaitziegeltreppe
+Inner Ilvaite Block Stair=Innere Ilvaitblocktreppe
+Inner Cracked Ilvaite Brick Stair=Innere rissige Ilvaitziegeltreppe
+Inner Cobbled Ilvaite Stair=Innere Ilvaitkopfsteinpflastertreppe
+
+Inner Jade Stair=Innere Jadetreppe
+Inner Jade Brick Stair=Innere Jadeziegeltreppe
+Inner Jade Block Stair=Innere Jadeblocktreppe
+Inner Cracked Jade Brick Stair=Innere rissige Jadeziegeltreppe
+Inner Cobbled Jade Stair=Innere Jadekopfsteinpflastertreppe
 
 Inner Red Jasper Stair=Innere rote Jaspistreppe
 Inner Red Jasper Brick Stair=Innere rote Jaspisziegeltreppe
 Inner Red Jasper Block Stair=Innere rote Jaspisblocktreppe
-Inner Cracked Red Jasper Brick Stair=Innere gerissene rote Jaspisziegeltreppe
-Inner Cobbled Red Jasper Stair=Innere gerumpelte rote Jaspistreppe
+Inner Cracked Red Jasper Brick Stair=Innere rissige rote Jaspisziegeltreppe
+Inner Cobbled Red Jasper Stair=Innere rote Jaspiskopfsteinpflastertreppe
 
-Inner Kyanite Stair=Innere Kyanit-Treppe
-Inner Kyanite Brick Stair=Innere Kyanit-Ziegel-Treppe
-Inner Kyanite Block Stair=Innere Kyanit-Block-Treppe
-Inner Cracked Kyanite Brick Stair=Innere rissige Kyanit-Ziegel-Treppe
-Inner Cobbled Kyanite Stair=Innere gepflasterte Kyanit-Treppe
+Inner Kyanite Stair=Innere Kyanittreppe
+Inner Kyanite Brick Stair=Innere Kyanitziegeltreppe
+Inner Kyanite Block Stair=Innere Kyanitblocktreppe
+Inner Cracked Kyanite Brick Stair=Innere rissige Kyanitziegeltreppe
+Inner Cobbled Kyanite Stair=Innere Kyanitkopfsteinpflastertreppe
 
-Inner Lapis Lazuli Stair=Innere Lapislazuli-Treppe
-Inner Lapis Lazuli Brick Stair=Innere Lapislazuli-Ziegel-Treppe
-Inner Lapis Lazuli Block Stair=Innere Lapislazuli-Block-Treppe
-Inner Cracked Lapis Lazuli Brick Stair=Innere rissige Lapislazuli-Ziegel-Treppe
+Inner Lapis Lazuli Stair=Innere Lapislazulitreppe
+Inner Lapis Lazuli Brick Stair=Innere Lapislazuliziegeltreppe
+Inner Lapis Lazuli Block Stair=Innere Lapislazuliblocktreppe
+Inner Cracked Lapis Lazuli Brick Stair=Innere rissige Lapislazuliziegeltreppe
 
 Inner Lepidolite Stair=Innere Lepidolithtreppe
 Inner Lepidolite Brick Stair=Innere Lepidolithziegeltreppe
 Inner Lepidolite Block Stair=Innere Lepidolithblocktreppe
-Inner Cracked Lepidolite Brick Stair=Innere gerissene Lepidolithziegeltreppe
-Inner Cobbled Lepidolite Stair=Innere gerumpelte Lepidolithtreppe
+Inner Cracked Lepidolite Brick Stair=Innere rissige Lepidolithziegeltreppe
+Inner Cobbled Lepidolite Stair=Innere Lepidolithkopfsteinpflastertreppe
 
-Inner Blue Limestone Stair=Innere blaue Kalkstein-Treppe
-Inner Blue Limestone Brick Stair=Innere blaue Kalkstein-Ziegel-Treppe
-Inner Blue Limestone Block Stair=Innere blaue Kalkstein-Block-Treppe
-Inner Cracked Blue Limestone Brick Stair=Innere rissige blaue Kalkstein-Ziegel-Treppe
-Inner Cobbled Blue Limestone Stair=Innere gepflasterte blaue Kalkstein-Treppe
+Inner Blue Limestone Stair=Innere blaue Kalksteintreppe
+Inner Blue Limestone Brick Stair=Innere blaue Kalksteinziegeltreppe
+Inner Blue Limestone Block Stair=Innere blaue Kalksteinblocktreppe
+Inner Cracked Blue Limestone Brick Stair=Innere rissige blaue Kalksteinziegeltreppe
+Inner Cobbled Blue Limestone Stair=Innere blaue Kalksteinkopfsteinpflastertreppe
 
-Inner White Limestone Stair=Innere weiße Kalkstein-Treppe
-Inner White Limestone Brick Stair=Innere weiße Kalkstein-Ziegel-Treppe
-Inner White Limestone Block Stair=Innere weiße Kalkstein-Block-Treppe
-Inner Cracked White Limestone Brick Stair=Innere rissige weiße Kalkstein-Ziegel-Treppe
-Inner Cobbled White Limestone Stair=Innere gepflasterte weiße Kalkstein-Treppe
+Inner White Limestone Stair=Innere weiße Kalksteintreppe
+Inner White Limestone Brick Stair=Innere weiße Kalksteinziegeltreppe
+Inner White Limestone Block Stair=Innere weiße Kalksteinblocktreppe
+Inner Cracked White Limestone Brick Stair=Innere rissige weiße Kalksteinziegeltreppe
+Inner Cobbled White Limestone Stair=Innere weiße Kalksteinkopfsteinpflastertreppe
 
-Inner Marble Stair=Innere Marmor-Treppe
-Inner Marble Brick Stair=Innere Marmor-Ziegel-Treppe
-Inner Marble Block Stair=Innere Marmor-Block-Treppe
-Inner Cracked Marble Brick Stair=Innere rissige Marmor-Ziegel-Treppe
-Inner Cobbled Marble Stair=Innere gepflasterte Marmor-Treppe
+Inner Marble Stair=Innere Marmortreppe
+Inner Marble Brick Stair=Innere Marmorziegeltreppe
+Inner Marble Block Stair=Innere Marmorblocktreppe
+Inner Cracked Marble Brick Stair=Innere rissige Marmorziegeltreppe
+Inner Cobbled Marble Stair=Innere Marmorkopfsteinpflastertreppe
 
 Inner Moonstone Stair=Innere Mondsteintreppe
 Inner Moonstone Brick Stair=Innere Mondsteinziegeltreppe
 Inner Moonstone Block Stair=Innere Mondsteinblocktreppe
-Inner Cracked Moonstone Brick Stair=Innere gerissene Mondsteinziegeltreppe
+Inner Cracked Moonstone Brick Stair=Innere rissige Mondsteinziegeltreppe
 
-Inner Morion Quartz Stair=Innere Morion-Quarz-Treppe
-Inner Morion Quartz Brick Stair=Innere Morion-Quarz-Ziegel-Treppe
-Inner Morion Quartz Block Stair=Innere Morion-Quarz-Block-Treppe
-Inner Cracked Morion Quartz Brick Stair=Innere rissige Morion-Quarz-Ziegel-Treppe
+Inner Morion Quartz Stair=Innere Moriontreppe
+Inner Morion Quartz Brick Stair=Innere Morionziegeltreppe
+Inner Morion Quartz Block Stair=Innere Morionblocktreppe
+Inner Cracked Morion Quartz Brick Stair=Innere rissige Morionziegeltreppe
 
-Inner Mudstone Stair=Innere Schiefer-Treppe
-Inner Cobbled Mudstone Stair=Innere gepflasterte Schiefer-Treppe
-Inner Mudstone Brick Stair=Innere Schiefer-Ziegel-Treppe
-Inner Mudstone Block Stair=Innere Schiefer-Block-Treppe
-Inner Cracked Mudstone Brick Stair=Innere rissige Schiefer-Ziegel-Treppe
+Inner Mudstone Stair=Innere Schlammsteintreppe
+Inner Cobbled Mudstone Stair=Innere Schlammsteinkopfsteinpflastertreppe
+Inner Mudstone Brick Stair=Innere Schlammsteinziegeltreppe
+Inner Mudstone Block Stair=Innere Schlammsteinblocktreppe
+Inner Cracked Mudstone Brick Stair=Innere rissige Schlammsteinziegeltreppe
 
-Inner Prasiolite Stair=Innere Prasiolith-Treppe
-Inner Prasiolite Brick Stair=Innere Prasiolith-Ziegel-Treppe
-Inner Prasiolite Block Stair=Innere Prasiolith-Block-Treppe
-Inner Cracked Prasiolite Brick Stair=Innere rissige Prasiolith-Ziegel-Treppe
+Inner Prasiolite Stair=Innere Prasiolithtreppe
+Inner Prasiolite Brick Stair=Innere Prasiolithziegeltreppe
+Inner Prasiolite Block Stair=Innere Prasiolithblocktreppe
+Inner Cracked Prasiolite Brick Stair=Innere rissige Prasiolithziegeltreppe
 
-Inner Pumice Stair=Innere Bimsstein-Treppe
-Inner Pumice Brick Stair=Innere Bimsstein-Ziegel-Treppe
-Inner Pumice Block Stair=Innere Bimsstein-Block-Treppe
-Inner Cracked Pumice Brick Stair=Innere rissige Bimsstein-Ziegel-Treppe
+Inner Pumice Stair=Innere Bimssteintreppe
+Inner Pumice Brick Stair=Innere Bimssteinziegeltreppe
+Inner Pumice Block Stair=Innere Bimssteinblocktreppe
+Inner Cracked Pumice Brick Stair=Innere rissige Bimssteinziegeltreppe
 
-Inner Pyrite Stair=Innere Pyrit-Treppe
-Inner Pyrite Brick Stair=Innere Pyrit-Ziegel-Treppe
-Inner Pyrite Block Stair=Innere Pyrit-Block-Treppe
-Inner Cracked Pyrite Brick Stair=Innere rissige Pyrit-Ziegel-Treppe
+Inner Pyrite Stair=Innere Pyrittreppe
+Inner Pyrite Brick Stair=Innere Pyritziegeltreppe
+Inner Pyrite Block Stair=Innere Pyritblocktreppe
+Inner Cracked Pyrite Brick Stair=Innere rissige Pyritziegeltreppe
 
-Inner Quartz Stair=Innere Quarz-Treppe
-Inner Quartz Brick Stair=Innere Quarz-Ziegel-Treppe
-Inner Quartz Block Stair=Innere Quarz-Block-Treppe
-Inner Cracked Quartz Brick Stair=Innere rissige Quarz-Ziegel-Treppe
+Inner Quartz Stair=Innere Quarztreppe
+Inner Quartz Brick Stair=Innere Quarzziegeltreppe
+Inner Quartz Block Stair=Innere Quarzblocktreppe
+Inner Cracked Quartz Brick Stair=Innere rissige Quarzziegeltreppe
 
 Inner Rhodonite Stair=Innere Rhodonittreppe
 Inner Rhodonite Brick Stair=Innere Rhodonitziegeltreppe
 Inner Rhodonite Block Stair=Innere Rhodonitblocktreppe
-Inner Cracked Rhodonite Brick Stair=Innere gerissene Rhodonitziegeltreppe
-Inner Cobbled Rhodonite Stair=Innere gefaste Rhodonittreppe
+Inner Cracked Rhodonite Brick Stair=Innere rissige Rhodonitziegeltreppe
+Inner Cobbled Rhodonite Stair=Innere Rhodonitkopfsteinpflastertreppe
 
-Inner Rose Quartz Stair=Innere Rosenquarz-Treppe
-Inner Rose Quartz Brick Stair=Innere Rosenquarz-Ziegel-Treppe
-Inner Rose Quartz Block Stair=Innere Rosenquarz-Block-Treppe
-Inner Cracked Rose Quartz Brick Stair=Innere rissige Rosenquarz-Ziegel-Treppe
+Inner Rose Quartz Stair=Innere Rosenquarztreppe
+Inner Rose Quartz Brick Stair=Innere Rosenquarzziegeltreppe
+Inner Rose Quartz Block Stair=Innere Rosenquarzblocktreppe
+Inner Cracked Rose Quartz Brick Stair=Innere rissige Rosenquarzziegeltreppe
 
-Inner Scoria Stair=Innere Scoria-Treppe
-Inner Scoria Brick Stair=Innere Scoria-Ziegel-Treppe
-Inner Scoria Block Stair=Innere Scoria-Block-Treppe
-Inner Cracked Scoria Brick Stair=Innere rissige Scoria-Ziegel-Treppe
-Inner Cobbled Scoria Stair=Innere gepflasterte Scoria-Treppe
+Inner Scoria Stair=Innere Schlacketreppe
+Inner Scoria Brick Stair=Innere Schlackeziegeltreppe
+Inner Scoria Block Stair=Innere Schlackeblocktreppe
+Inner Cracked Scoria Brick Stair=Innere rissige Schlackeziegeltreppe
+Inner Cobbled Scoria Stair=Innere Schlackekopfsteinpflastertreppe
 
-Inner Serpentine Stair=Innere Serpentin-Treppe
-Inner Cobbled Serpentine Stair=Innere gepflasterte Serpentin-Treppe
-Inner Serpentine Brick Stair=Innere Serpentin-Ziegel-Treppe
-Inner Serpentine Block Stair=Innere Serpentin-Block-Treppe
-Inner Cracked Serpentine Brick Stair=Innere rissige Serpentin-Ziegel-Treppe
+Inner Serpentine Stair=Innere Serpentinittreppe
+Inner Cobbled Serpentine Stair=Innere Serpentinitkopfsteinpflastertreppe
+Inner Serpentine Brick Stair=Innere Serpentinitziegeltreppe
+Inner Serpentine Block Stair=Innere Serpentinitblocktreppe
+Inner Cracked Serpentine Brick Stair=Innere rissige Serpentinitziegeltreppe
 
-Inner Shale Stair=Innere Schiefer-Treppe
-Inner Shale Brick Stair=Innere Schiefer-Ziegel-Treppe
-Inner Shale Block Stair=Innere Schiefer-Block-Treppe
-Inner Cracked Shale Brick Stair=Innere rissige Schiefer-Ziegel-Treppe
-Inner Cobbled Shale Stair=Innere gepflasterte Schiefer-Treppe
+Inner Shale Stair=Innere Tonschiefertreppe
+Inner Shale Brick Stair=Innere Tonschieferziegeltreppe
+Inner Shale Block Stair=Innere Tonschieferblocktreppe
+Inner Cracked Shale Brick Stair=Innere rissige Tonschieferziegeltreppe
+Inner Cobbled Shale Stair=Innere Tonschieferkopfsteinpflastertreppe
 
-Inner Slate Stair=Innere Schiefer-Treppe
-Inner Slate Brick Stair=Innere Schiefer-Ziegel-Treppe
-Inner Slate Block Stair=Innere Schiefer-Block-Treppe
-Inner Cracked Slate Brick Stair=Innere rissige Schiefer-Ziegel-Treppe
-Inner Cobbled Slate Stair=Innere gepflasterte Schiefer-Treppe
-Inner Slate Tile Stair=Innere Schieferfliesen-Treppe
+Inner Slate Stair=Innere Schiefertreppe
+Inner Slate Brick Stair=Innere Schieferziegeltreppe
+Inner Slate Block Stair=Innere Schieferblocktreppe
+Inner Cracked Slate Brick Stair=Innere rissige Schieferziegeltreppe
+Inner Cobbled Slate Stair=Innere Schieferkopfsteinpflastertreppe
+Inner Slate Tile Stair=Innere Schieferfliesentreppe
 
-Inner Smokey Quartz Stair=Innere Rauchquarz-Treppe
-Inner Smokey Quartz Brick Stair=Innere Rauchquarz-Ziegel-Treppe
-Inner Smokey Quartz Block Stair=Innere Rauchquarz-Block-Treppe
-Inner Cracked Smokey Quartz Brick Stair=Innere rissige Rauchquarz-Ziegel-Treppe
+Inner Smokey Quartz Stair=Innere Rauchquarztreppe
+Inner Smokey Quartz Brick Stair=Innere Rauchquarzziegeltreppe
+Inner Smokey Quartz Block Stair=Innere Rauchquarzblocktreppe
+Inner Cracked Smokey Quartz Brick Stair=Innere rissige Rauchquarzziegeltreppe
 
-Inner Soapstone Stair=Innere Speckstein-Treppe
-Inner Soapstone Brick Stair=Innere Speckstein-Ziegel-Treppe
-Inner Soapstone Block Stair=Innere Speckstein-Block-Treppe
-Inner Cracked Soapstone Brick Stair=Innere rissige Speckstein-Ziegel-Treppe
+Inner Soapstone Stair=Innere Specksteintreppe
+Inner Soapstone Brick Stair=Innere Specksteinziegeltreppe
+Inner Soapstone Block Stair=Innere Specksteinblocktreppe
+Inner Cracked Soapstone Brick Stair=Innere rissige Specksteinziegeltreppe
 
-Inner Sodalite Stair=Innere Sodalith-Treppe
-Inner Cobbled Sodalite Stair=Innere gepflasterte Sodalith-Treppe
-Inner Sodalite Brick Stair=Innere Sodalith-Ziegel-Treppe
-Inner Sodalite Block Stair=Innere Sodalith-Block-Treppe
-Inner Cracked Sodalite Brick Stair=Innere rissige Sodalith-Ziegel-Treppe
+Inner Sodalite Stair=Innere Sodalithtreppe
+Inner Cobbled Sodalite Stair=Innere Sodalithkopfsteinpflastertreppe
+Inner Sodalite Brick Stair=Innere Sodalithziegeltreppe
+Inner Sodalite Block Stair=Innere Sodalithblocktreppe
+Inner Cracked Sodalite Brick Stair=Innere rissige Sodalithziegeltreppe
 
-Inner Sugilite Stair=Innere Sugilith-Treppe
-Inner Sugilite Brick Stair=Innere Sugilith-Ziegel-Treppe
-Inner Sugilite Block Stair=Innere Sugilith-Block-Treppe
-Inner Cracked Sugilite Brick Stair=Innere rissige Sugilith-Ziegel-Treppe
-Inner Cobbled Sugilite Stair=Innere gepflasterte Sugilith-Treppe
+Inner Sugilite Stair=Innere Sugilithtreppe
+Inner Sugilite Brick Stair=Innere Sugilithziegeltreppe
+Inner Sugilite Block Stair=Innere Sugilithblocktreppe
+Inner Cracked Sugilite Brick Stair=Innere rissige Sugilithziegeltreppe
+Inner Cobbled Sugilite Stair=Innere Sugilithkopfsteinpflastertreppe
 
 Inner Green Tourmaline Stair=Innere grüne Turmalintreppe
-Inner Green Tourmaline Brick Stair=Innere grüner Turmalinziegeltreppe
-Inner Green Tourmaline Block Stair=Innere grüner Turmalinblocktreppe
-Inner Cracked Green Tourmaline Brick Stair=Innere gerissene grüne Turmalinziegeltreppe
+Inner Green Tourmaline Brick Stair=Innere grüne Turmalinziegeltreppe
+Inner Green Tourmaline Block Stair=Innere grüne Turmalinblocktreppe
+Inner Cracked Green Tourmaline Brick Stair=Innere rissige grüne Turmalinziegeltreppe
 
-Inner Paraiba Tourmaline Stair=Innere Paraíba-Turmalinstufe
-Inner Paraiba Tourmaline Brick Stair=Innere Paraíba-Turmalinziegelstufe
-Inner Paraiba Tourmaline Block Stair=Innere Paraíba-Turmalinblockstufe
-Inner Cracked Paraiba Tourmaline Brick Stair=Innere gerissene Paraíba-Turmalinziegelstufe
+Inner Paraiba Tourmaline Stair=Innere Paraíba-Turmalintreppe
+Inner Paraiba Tourmaline Brick Stair=Innere Paraíba-Turmalinziegeltreppe
+Inner Paraiba Tourmaline Block Stair=Innere Paraíba-Turmalinblocktreppe
+Inner Cracked Paraiba Tourmaline Brick Stair=Innere rissige Paraíba-Turmalinziegeltreppe
 
-Inner Pink Tourmaline Stair=Innere rosa Turmalinstufe
-Inner Pink Tourmaline Brick Stair=Innere rosa Turmalinziegelstufe
-Inner Pink Tourmaline Block Stair=Innere rosa Turmalinblockstufe
-Inner Cracked Pink Tourmaline Brick Stair=Innere gerissene rosa Turmalinziegelstufe
+Inner Pink Tourmaline Stair=Innere rosa Turmalintreppe
+Inner Pink Tourmaline Brick Stair=Innere rosa Turmalinziegeltreppe
+Inner Pink Tourmaline Block Stair=Innere rosa Turmalinblocktreppe
+Inner Cracked Pink Tourmaline Brick Stair=Innere rissige rosa Turmalinziegeltreppe
 
-Inner Travertine Stair=Innere Travertin-Treppe
-Inner Cobbled Travertine Stair=Innere gepflasterte Travertin-Treppe
-Inner Travertine Brick Stair=Innere Travertin-Ziegel-Treppe
-Inner Travertine Block Stair=Innere Travertin-Block-Treppe
-Inner Cracked Travertine Brick Stair=Innere rissige Travertin-Ziegel-Treppe
+Inner Travertine Stair=Innere Travertintreppe
+Inner Cobbled Travertine Stair=Innere Travertinkopfsteinpflastertreppe
+Inner Travertine Brick Stair=Innere Travertinziegeltreppe
+Inner Travertine Block Stair=Innere Travertinblocktreppe
+Inner Cracked Travertine Brick Stair=Innere rissige Travertinziegeltreppe
 
-Inner Yellow Travertine Stair=Innere gelbe Travertin-Treppe
-Inner Cobbled Yellow Travertine Stair=Innere gepflasterte gelbe Travertin-Treppe
-Inner Yellow Travertine Brick Stair=Innere gelbe Travertin-Ziegel-Treppe
-Inner Yellow Travertine Block Stair=Innere gelbe Travertin-Block-Treppe
-Inner Cracked Yellow Travertine Brick Stair=Innere rissige gelbe Travertin-Ziegel-Treppe
+Inner Yellow Travertine Stair=Innere gelbe Travertintreppe
+Inner Cobbled Yellow Travertine Stair=Innere gelbe Travertinkopfsteinpflastertreppe
+Inner Yellow Travertine Brick Stair=Innere gelbe Travertinziegeltreppe
+Inner Yellow Travertine Block Stair=Innere gelbe Travertinblocktreppe
+Inner Cracked Yellow Travertine Brick Stair=Innere rissige gelbe Travertinziegeltreppe
 
-Inner Beige Tuff Stair=Innere beige Tuff-Treppe
-Inner Cobbled Beige Tuff Stair=Innere gepflasterte beige Tuff-Treppe
-Inner Beige Tuff Brick Stair=Innere beige Tuff-Ziegel-Treppe
-Inner Beige Tuff Block Stair=Innere beige Tuff-Block-Treppe
-Inner Cracked Beige Tuff Brick Stair=Innere rissige beige Tuff-Ziegel-Treppe
+Inner Beige Tuff Stair=Innere beige Tufftreppe
+Inner Cobbled Beige Tuff Stair=Innere beige Tuffkopfsteinpflastertreppe
+Inner Beige Tuff Brick Stair=Innere beige Tuffziegeltreppe
+Inner Beige Tuff Block Stair=Innere beige Tuffblocktreppe
+Inner Cracked Beige Tuff Brick Stair=Innere rissige beige Tuffziegeltreppe
 
-Inner Grey Tuff Stair=Innere graue Tuff-Treppe
-Inner Cobbled Grey Tuff Stair=Innere gepflasterte graue Tuff-Treppe
-Inner Grey Tuff Brick Stair=Innere graue Tuff-Ziegel-Treppe
-Inner Grey Tuff Block Stair=Innere graue Tuff-Block-Treppe
-Inner Cracked Grey Tuff Brick Stair=Innere rissige graue Tuff-Ziegel-Treppe
+Inner Grey Tuff Stair=Innere graue Tufftreppe
+Inner Cobbled Grey Tuff Stair=Innere graue Tuffkopfsteinpflastertreppe
+Inner Grey Tuff Brick Stair=Innere graue Tuffziegeltreppe
+Inner Grey Tuff Block Stair=Innere graue Tuffblocktreppe
+Inner Cracked Grey Tuff Brick Stair=Innere rissige graue Tuffziegeltreppe
 
-Inner Red Tuff Stair=Innere rote Tuff-Treppe
-Inner Cobbled Red Tuff Stair=Innere gepflasterte rote Tuff-Treppe
-Inner Red Tuff Brick Stair=Innere rote Tuff-Ziegel-Treppe
-Inner Red Tuff Block Stair=Innere rote Tuff-Block-Treppe
-Inner Cracked Red Tuff Brick Stair=Innere rissige rote Tuff-Ziegel-Treppe
+Inner Red Tuff Stair=Innere rote Tufftreppe
+Inner Cobbled Red Tuff Stair=Innere rote Tuffkopfsteinpflastertreppe
+Inner Red Tuff Brick Stair=Innere rote Tuffziegeltreppe
+Inner Red Tuff Block Stair=Innere rote Tuffblocktreppe
+Inner Cracked Red Tuff Brick Stair=Innere rissige rote Tuffziegeltreppe
 
-Inner Turquoise Stair=Innere Türkis-Treppe
-Inner Turquoise Brick Stair=Innere Türkis-Ziegel-Treppe
-Inner Turquoise Block Stair=Innere Türkis-Block-Treppe
-Inner Cracked Turquoise Brick Stair=Innere rissige Türkis-Ziegel-Treppe
-Inner Cobbled Turquoise Stair=Innere gepflasterte Türkis-Treppe
+Inner Turquoise Stair=Innere Türkistreppe
+Inner Turquoise Brick Stair=Innere Türkisziegeltreppe
+Inner Turquoise Block Stair=Innere Türkisblocktreppe
+Inner Cracked Turquoise Brick Stair=Innere rissige Türkisziegeltreppe
+Inner Cobbled Turquoise Stair=Innere Türkiskopfsteinpflastertreppe
 
-Inner Vivianite Stair=Innere Vivianit-Treppe
-Inner Vivianite Brick Stair=Innere Vivianit-Ziegel-Treppe
-Inner Vivianite Block Stair=Innere Vivianit-Block-Treppe
-Inner Cracked Vivianite Brick Stair=Innere rissige Vivianit-Ziegel-Treppe
+Inner Vivianite Stair=Innere Vivianittreppe
+Inner Vivianite Brick Stair=Innere Vivianitziegeltreppe
+Inner Vivianite Block Stair=Innere Vivianitblocktreppe
+Inner Cracked Vivianite Brick Stair=Innere rissige Vivianitziegeltreppe
 
 
 
-Outer Blue Agate Stair=Äußere blaue Achat-Treppe
-Outer Gray Agate Stair=Äußere graue Achat-Treppe
-Outer Green Agate Stair=Äußere grüne Achat-Treppe
-Outer Moss Agate Stair=Äußere Moosachat-Treppe
-Outer Orange Agate Stair=Äußere orange Achat-Treppe
-Outer Purple Agate Stair=Äußere violette Achat-Treppe
-Outer Red Agate Stair=Äußere rote Achat-Treppe
+Outer Aegirine Stair=Äußere Ägirintreppe
 
-Outer Amazonite Stair=Äußere Amazonit-Treppe
-Outer Cobbled Amazonite Stair=Äußere gepflasterte Amazonit-Treppe
-Outer Amazonite Brick Stair=Äußere Amazonit-Ziegel-Treppe
-Outer Amazonite Block Stair=Äußere Amazonit-Block-Treppe
-Outer Cracked Amazonite Brick Stair=Äußere rissige Amazonit-Ziegel-Treppe
+Outer Blue Agate Stair=Äußere blaue Achattreppe
+Outer Gray Agate Stair=Äußere graue Achattreppe
+Outer Green Agate Stair=Äußere grüne Achattreppe
+Outer Moss Agate Stair=Äußere Moosachattreppe
+Outer Orange Agate Stair=Äußere orange Achattreppe
+Outer Purple Agate Stair=Äußere lila Achattreppe
+Outer Red Agate Stair=Äußere rote Achattreppe
 
-Outer Amber Stair=Äußere Bernstein-Treppe
-Outer Amber Brick Stair=Äußere Bernstein-Ziegel-Treppe
-Outer Amber Block Stair=Äußere Bernstein-Block-Treppe
-Outer Cracked Amber Brick Stair=Äußere rissige Bernstein-Ziegel-Treppe
+Outer Amazonite Stair=Äußere Amazonittreppe
+Outer Cobbled Amazonite Stair=Äußere Amazonitkopfsteinpflastertreppe
+Outer Amazonite Brick Stair=Äußere Amazonitziegeltreppe
+Outer Amazonite Block Stair=Äußere Amazonitblocktreppe
+Outer Cracked Amazonite Brick Stair=Äußere rissige Amazonitziegeltreppe
 
-Outer Amethyst Stair=Äußere Amethyst-Treppe
-Outer Amethyst Brick Stair=Äußere Amethyst-Ziegel-Treppe
-Outer Amethyst Block Stair=Äußere Amethyst-Block-Treppe
-Outer Cracked Amethyst Brick Stair=Äußere rissige Amethyst-Ziegel-Treppe
+Outer Amber Stair=Äußere Bernsteintreppe
+Outer Amber Brick Stair=Äußere Bernsteinziegeltreppe
+Outer Amber Block Stair=Äußere Bernsteinblocktreppe
+Outer Cracked Amber Brick Stair=Äußere rissige Bernsteinziegeltreppe
 
-Outer Andesite Stair=Äußere Andesit-Treppe
-Outer Andesite Block Stair=Äußere Andesit-Block-Treppe
-Outer Andesite Brick Stair=Äußere Andesit-Ziegel-Treppe
-Outer Cracked Andesite Brick Stair=Äußere rissige Andesit-Ziegel-Treppe
-Outer Cobbled Andesite Stair=Äußere gepflasterte Andesit-Treppe
+Outer Amethyst Stair=Äußere Amethysttreppe
+Outer Amethyst Brick Stair=Äußere Amethystziegeltreppe
+Outer Amethyst Block Stair=Äußere Amethystblocktreppe
+Outer Cracked Amethyst Brick Stair=Äußere rissige Amethystziegeltreppe
 
-Outer Basalt Stair=Äußere Basalt-Treppe
-Outer Basalt Block Stair=Äußere Basalt-Block-Treppe
-Outer Basalt Brick Stair=Äußere Basalt-Ziegel-Treppe
-Outer Cracked Basalt Brick Stair=Äußere rissige Basalt-Ziegel-Treppe
-Outer Cobbled Basalt Stair=Äußere gepflasterte Basalt-Treppe
-Outer Basalt Tile Stair=Äußere Basaltfliesen-Treppe
+Outer Andesite Stair=Äußere Andesittreppe
+Outer Andesite Block Stair=Äußere Andesitblocktreppe
+Outer Andesite Brick Stair=Äußere Andesitziegeltreppe
+Outer Cracked Andesite Brick Stair=Äußere rissige Andesitziegeltreppe
+Outer Cobbled Andesite Stair=Äußere Andesitkopfsteinpflastertreppe
 
-Outer Black Moonstone Stair=Äußere schwarze Mondstein-Treppe
-Outer Black Moonstone Brick Stair=Äußere schwarze Mondstein-Ziegel-Treppe
-Outer Black Moonstone Block Stair=Äußere schwarze Mondstein-Block-Treppe
-Outer Cracked Black Moonstone Brick Stair=Äußere rissige schwarze Mondstein-Ziegel-Treppe
+Outer Basalt Stair=Äußere Basalttreppe
+Outer Basalt Block Stair=Äußere Basaltblocktreppe
+Outer Basalt Brick Stair=Äußere Basaltziegeltreppe
+Outer Cracked Basalt Brick Stair=Äußere rissige Basaltziegeltreppe
+Outer Cobbled Basalt Stair=Äußere Basaltkopfsteinpflastertreppe
+Outer Basalt Tile Stair=Äußere Basaltfliesentreppe
 
-Outer Calcite Stair=Äußere Calcit-Treppe
-Outer Calcite Brick Stair=Äußere Calcit-Ziegel-Treppe
-Outer Calcite Block Stair=Äußere Calcit-Block-Treppe
-Outer Cracked Calcite Brick Stair=Äußere rissige Calcit-Ziegel-Treppe
+Outer Black Moonstone Stair=Äußere schwarze Mondsteintreppe
+Outer Black Moonstone Brick Stair=Äußere schwarze Mondsteinziegeltreppe
+Outer Black Moonstone Block Stair=Äußere schwarze Mondsteinblocktreppe
+Outer Cracked Black Moonstone Brick Stair=Äußere rissige schwarze Mondsteinziegeltreppe
+
+Outer Calcite Stair=Äußere Calcittreppe
+Outer Calcite Brick Stair=Äußere Calcitziegeltreppe
+Outer Calcite Block Stair=Äußere Calcitblocktreppe
+Outer Cracked Calcite Brick Stair=Äußere rissige Calcitziegeltreppe
 
 Outer Grey Calcite Stair=Äußere graue Calcittreppe
 Outer Grey Calcite Brick Stair=Äußere graue Calcitziegeltreppe
 Outer Grey Calcite Block Stair=Äußere graue Calcitblocktreppe
-Outer Cracked Grey Calcite Brick Stair=Äußere gerissene Treppe aus grauem Calcitziegel
+Outer Cracked Grey Calcite Brick Stair=Äußere rissige graue Calcitziegeltreppe
 
-Outer Orange Calcite Stair=Äußere orangefarbene Calcittreppe
-Outer Orange Calcite Brick Stair=Äußere orangefarbene Calcitziegeltreppe
-Outer Orange Calcite Block Stair=Äußere orangefarbene Calcitblocktreppe
-Outer Cracked Orange Calcite Brick Stair=Äußere gerissene Treppe aus orangefarbenem Calcitziegel
+Outer Orange Calcite Stair=Äußere orange Calcittreppe
+Outer Orange Calcite Brick Stair=Äußere orange Calcitziegeltreppe
+Outer Orange Calcite Block Stair=Äußere orange Calcitblocktreppe
+Outer Cracked Orange Calcite Brick Stair=Äußere rissige orange Calcitziegeltreppe
 
-Outer Carnotite Stair=Äußere Carnotit-Treppe
-Outer Carnotite Brick Stair=Äußere Carnotit-Ziegel-Treppe
-Outer Carnotite Block Stair=Äußere Carnotit-Block-Treppe
-Outer Cracked Carnotite Brick Stair=Äußere rissige Carnotit-Ziegel-Treppe
-Outer Cobbled Carnotite Stair=Äußere gepflasterte Carnotit-Treppe
+Outer Carnotite Stair=Äußere Carnotittreppe
+Outer Carnotite Brick Stair=Äußere Carnotitziegeltreppe
+Outer Carnotite Block Stair=Äußere Carnotitblocktreppe
+Outer Cracked Carnotite Brick Stair=Äußere rissige Carnotitziegeltreppe
+Outer Cobbled Carnotite Stair=Äußere Carnotitkopfsteinpflastertreppe
 
-Outer Celestine Stair=Äußere Celestin-Treppe
-Outer Celestine Brick Stair=Äußere Celestin-Ziegel-Treppe
-Outer Celestine Block Stair=Äußere Celestin-Block-Treppe
-Outer Cracked Celestine Brick Stair=Äußere rissige Celestin-Ziegel-Treppe
+Outer Celestine Stair=Äußere Cölestintreppe
+Outer Celestine Brick Stair=Äußere Cölestinziegeltreppe
+Outer Celestine Block Stair=Äußere Cölestinblocktreppe
+Outer Cracked Celestine Brick Stair=Äußere rissige Cölestinziegeltreppe
 
 Outer Chalcanthite Stair=Äußere Chalkanthittreppe
 Outer Chalcanthite Brick Stair=Äußere Chalkanthitziegeltreppe
 Outer Chalcanthite Block Stair=Äußere Chalkanthitblocktreppe
-Outer Cracked Chalcanthite Brick Stair=Äußere gerissene Chalkanthitziegeltreppe
-Outer Cobbled Chalcanthite Stair=Äußere gerumpelte Chalkanthittreppe
+Outer Cracked Chalcanthite Brick Stair=Äußere rissige Chalkanthitziegeltreppe
+Outer Cobbled Chalcanthite Stair=Äußere Chalkanthitkopfsteinpflastertreppe
 
-Outer Chrysoprase Stair=Äußere Chrysopras-Treppe
-Outer Chrysoprase Brick Stair=Äußere Chrysopras-Ziegel-Treppe
-Outer Chrysoprase Block Stair=Äußere Chrysopras-Block-Treppe
-Outer Cracked Chrysoprase Brick Stair=Äußere rissige Chrysopras-Ziegel-Treppe
+Outer Chrysoprase Stair=Äußere Chrysoprastreppe
+Outer Chrysoprase Brick Stair=Äußere Chrysoprasziegeltreppe
+Outer Chrysoprase Block Stair=Äußere Chrysoprasblocktreppe
+Outer Cracked Chrysoprase Brick Stair=Äußere rissige Chrysoprasziegeltreppe
 
-Outer Citrine Stair=Äußere Citrin-Treppe
-Outer Citrine Brick Stair=Äußere Citrin-Ziegel-Treppe
-Outer Citrine Block Stair=Äußere Citrin-Block-Treppe
-Outer Cracked Citrine Brick Stair=Äußere rissige Citrin-Ziegel-Treppe
+Outer Citrine Stair=Äußere Citrintreppe
+Outer Citrine Brick Stair=Äußere Citrinziegeltreppe
+Outer Citrine Block Stair=Äußere Citrinblocktreppe
+Outer Cracked Citrine Brick Stair=Äußere rissige Citrinziegeltreppe
 
-Outer Covellite Stair=Äußere Covellit-Treppe
-Outer Covellite Brick Stair=Äußere Covellit-Ziegel-Treppe
-Outer Covellite Block Stair=Äußere Covellit-Block-Treppe
-Outer Cracked Covellite Brick Stair=Äußere rissige Covellit-Ziegel-Treppe
-Outer Cobbled Covellite Stair=Äußere gepflasterte Covellit-Treppe
+Outer Covellite Stair=Äußere Covellintreppe
+Outer Covellite Brick Stair=Äußere Covellinziegeltreppe
+Outer Covellite Block Stair=Äußere Covellinblocktreppe
+Outer Cracked Covellite Brick Stair=Äußere rissige Covellinziegeltreppe
+Outer Cobbled Covellite Stair=Äußere Covellinkopfsteinpflastertreppe
 
-Outer Crocoite Stair=Äußere Crocoit-Treppe
-Outer Crocoite Brick Stair=Äußere Crocoit-Ziegel-Treppe
-Outer Crocoite Block Stair=Äußere Crocoit-Block-Treppe
-Outer Cracked Crocoite Brick Stair=Äußere rissige Crocoit-Ziegel-Treppe
+Outer Crocoite Stair=Äußere Krokoittreppe
+Outer Crocoite Brick Stair=Äußere Krokoitziegeltreppe
+Outer Crocoite Block Stair=Äußere Krokoitblocktreppe
+Outer Cracked Crocoite Brick Stair=Äußere rissige Krokoitziegeltreppe
 
-Outer Diorite Stair=Äußere Diorit-Treppe
-Outer Diorite Brick Stair=Äußere Diorit-Ziegel-Treppe
-Outer Diorite Block Stair=Äußere Diorit-Block-Treppe
-Outer Cracked Diorite Brick Stair=Äußere rissige Diorit-Ziegel-Treppe
-Outer Cobbled Diorite Stair=Äußere gepflasterte Diorit-Treppe
+Outer Diorite Stair=Äußere Diorittreppe
+Outer Diorite Brick Stair=Äußere Dioritziegeltreppe
+Outer Diorite Block Stair=Äußere Dioritblocktreppe
+Outer Cracked Diorite Brick Stair=Äußere rissige Dioritziegeltreppe
+Outer Cobbled Diorite Stair=Äußere Dioritkopfsteinpflastertreppe
 
-Outer Erythrite Stair=Äußere Erythrit-Treppe
-Outer Erythrite Brick Stair=Äußere Erythrit-Ziegel-Treppe
-Outer Erythrite Block Stair=Äußere Erythrit-Block-Treppe
-Outer Cracked Erythrite Brick Stair=Äußere rissige Erythrit-Ziegel-Treppe
+Outer Erythrite Stair=Äußere Erythrintreppe
+Outer Erythrite Brick Stair=Äußere Erythrinziegeltreppe
+Outer Erythrite Block Stair=Äußere Erythrinblocktreppe
+Outer Cracked Erythrite Brick Stair=Äußere rissige Erythrinziegeltreppe
 
-Outer Eudialite Stair=Äußere Eudialit-Treppe
-Outer Eudialite Brick Stair=Äußere Eudialit-Ziegel-Treppe
-Outer Eudialite Block Stair=Äußere Eudialit-Block-Treppe
-Outer Cracked Eudialite Brick Stair=Äußere rissige Eudialit-Ziegel-Treppe
+Outer Eudialite Stair=Äußere Eudialyttreppe
+Outer Eudialite Brick Stair=Äußere Eudialytziegeltreppe
+Outer Eudialite Block Stair=Äußere Eudialytblocktreppe
+Outer Cracked Eudialite Brick Stair=Äußere rissige Eudialytziegeltreppe
 
-Outer Fluorite Stair=Äußere Fluorit-Treppe
-Outer Fluorite Brick Stair=Äußere Fluorit-Ziegel-Treppe
-Outer Fluorite Block Stair=Äußere Fluorit-Block-Treppe
-Outer Cracked Fluorite Brick Stair=Äußere rissige Fluorit-Ziegel-Treppe
+Outer Fluorite Stair=Äußere Fluorittreppe
+Outer Fluorite Brick Stair=Äußere Fluoritziegeltreppe
+Outer Fluorite Block Stair=Äußere Fluoritblocktreppe
+Outer Cracked Fluorite Brick Stair=Äußere rissige Fluoritziegeltreppe
 
-Outer Gabbro Stair=Äußere Gabbro-Treppe
-Outer Cobbled Gabbro Stair=Äußere gepflasterte Gabbro-Treppe
-Outer Gabbro Brick Stair=Äußere Gabbro-Ziegel-Treppe
-Outer Gabbro Block Stair=Äußere Gabbro-Block-Treppe
-Outer Cracked Gabbro Brick Stair=Äußere rissige Gabbro-Ziegel-Treppe
+Outer Gabbro Stair=Äußere Gabbrotreppe
+Outer Cobbled Gabbro Stair=Äußere Gabbrokopfsteinpflastertreppe
+Outer Gabbro Brick Stair=Äußere Gabbroziegeltreppe
+Outer Gabbro Block Stair=Äußere Gabbroblocktreppe
+Outer Cracked Gabbro Brick Stair=Äußere rissige Gabbroziegeltreppe
 
-Outer Galena Stair=Äußere Galenit-Treppe
-Outer Galena Brick Stair=Äußere Galenit-Ziegel-Treppe
-Outer Galena Block Stair=Äußere Galenit-Block-Treppe
-Outer Cracked Galena Brick Stair=Äußere rissige Galenit-Ziegel-Treppe
+Outer Galena Stair=Äußere Galenittreppe
+Outer Galena Brick Stair=Äußere Galenitziegeltreppe
+Outer Galena Block Stair=Äußere Galenitblocktreppe
+Outer Cracked Galena Brick Stair=Äußere rissige Galenitziegeltreppe
 
-Outer Black Granite Stair=Äußere schwarze Granit-Treppe
-Outer Black Granite Brick Stair=Äußere schwarze Granit-Ziegel-Treppe
-Outer Black Granite Block Stair=Äußere schwarze Granit-Block-Treppe
-Outer Cracked Black Granite Brick Stair=Äußere rissige schwarze Granit-Ziegel-Treppe
-Outer Cobbled Black Granite Stair=Äußere gepflasterte schwarze Granit-Treppe
+Outer Geyserite Stair=Äußere Geyserittreppe
+Outer Geyserite Block Stair=Äußere Geyseritblocktreppe
+Outer Cobbled Geyserite Stair=Äußere Geyseritkopfsteinpflastertreppe
+Outer Geyserite Brick Stair=Äußere Geyseritziegeltreppe
+Outer Cracked Geyserite Brick Stair=Äußere rissige Geyseritziegeltreppe
 
-Outer Blue Granite Stair=Äußere blaue Granit-Treppe
-Outer Blue Granite Brick Stair=Äußere blaue Granit-Ziegel-Treppe
-Outer Blue Granite Block Stair=Äußere blaue Granit-Block-Treppe
-Outer Cracked Blue Granite Brick Stair=Äußere rissige blaue Granit-Ziegel-Treppe
-Outer Cobbled Blue Granite Stair=Äußere gepflasterte blaue Granit-Treppe
+Outer Gneiss Stair=Äußere Gneistreppe
+Outer Gneiss Block Stair=Äußere Gneisblocktreppe
+Outer Cobbled Gneiss Stair=Äußere Gneiskopfsteinpflastertreppe
+Outer Gneiss Brick Stair=Äußere Gneisziegeltreppe
+Outer Cracked Gneiss Brick Stair=Äußere rissige Gneisziegeltreppe
 
-Outer Gray Granite Stair=Äußere graue Granit-Treppe
-Outer Gray Granite Brick Stair=Äußere graue Granit-Ziegel-Treppe
-Outer Gray Granite Block Stair=Äußere graue Granit-Block-Treppe
-Outer Cracked Gray Granite Brick Stair=Äußere rissige graue Granit-Ziegel-Treppe
-Outer Cobbled Gray Granite Stair=Äußere gepflasterte graue Granit-Treppe
+Outer Black Granite Stair=Äußere schwarze Granittreppe
+Outer Black Granite Brick Stair=Äußere schwarze Granitziegeltreppe
+Outer Black Granite Block Stair=Äußere schwarze Granitblocktreppe
+Outer Cracked Black Granite Brick Stair=Äußere rissige schwarze Granitziegeltreppe
+Outer Cobbled Black Granite Stair=Äußere schwarze Granitkopfsteinpflastertreppe
 
-Outer Green Granite Stair=Äußere grüne Granit-Treppe
-Outer Green Granite Brick Stair=Äußere grüne Granit-Ziegel-Treppe
-Outer Green Granite Block Stair=Äußere grüne Granit-Block-Treppe
-Outer Cracked Green Granite Brick Stair=Äußere rissige grüne Granit-Ziegel-Treppe
-Outer Cobbled Green Granite Stair=Äußere gepflasterte grüne Granit-Treppe
+Outer Blue Granite Stair=Äußere blaue Granittreppe
+Outer Blue Granite Brick Stair=Äußere blaue Granitziegeltreppe
+Outer Blue Granite Block Stair=Äußere blaue Granitblocktreppe
+Outer Cracked Blue Granite Brick Stair=Äußere rissige blaue Granitziegeltreppe
+Outer Cobbled Blue Granite Stair=Äußere blaue Granitkopfsteinpflastertreppe
 
-Outer Pink Granite Stair=Äußere rosa Granit-Treppe
-Outer Pink Granite Brick Stair=Äußere rosa Granit-Ziegel-Treppe
-Outer Pink Granite Block Stair=Äußere rosa Granit-Block-Treppe
-Outer Cracked Pink Granite Brick Stair=Äußere rissige rosa Granit-Ziegel-Treppe
-Outer Cobbled Pink Granite Stair=Äußere gepflasterte rosa Granit-Treppe
+Outer Gray Granite Stair=Äußere graue Granittreppe
+Outer Gray Granite Brick Stair=Äußere graue Granitziegeltreppe
+Outer Gray Granite Block Stair=Äußere graue Granitblocktreppe
+Outer Cracked Gray Granite Brick Stair=Äußere rissige graue Granitziegeltreppe
+Outer Cobbled Gray Granite Stair=Äußere graue Granitkopfsteinpflastertreppe
 
-Outer Red Granite Stair=Äußere rote Granit-Treppe
-Outer Red Granite Brick Stair=Äußere rote Granit-Ziegel-Treppe
-Outer Red Granite Block Stair=Äußere rote Granit-Block-Treppe
-Outer Cracked Red Granite Brick Stair=Äußere rissige rote Granit-Ziegel-Treppe
-Outer Cobbled Red Granite Stair=Äußere gepflasterte rote Granit-Treppe
+Outer Green Granite Stair=Äußere grüne Granittreppe
+Outer Green Granite Brick Stair=Äußere grüne Granitziegeltreppe
+Outer Green Granite Block Stair=Äußere grüne Granitblocktreppe
+Outer Cracked Green Granite Brick Stair=Äußere rissige grüne Granitziegeltreppe
+Outer Cobbled Green Granite Stair=Äußere grüne Granitkopfsteinpflastertreppe
 
-Outer White Granite Stair=Äußere weiße Granit-Treppe
-Outer White Granite Brick Stair=Äußere weiße Granit-Ziegel-Treppe
-Outer White Granite Block Stair=Äußere weiße Granit-Block-Treppe
-Outer Cracked White Granite Brick Stair=Äußere rissige weiße Granit-Ziegel-Treppe
-Outer Cobbled White Granite Stair=Äußere gepflasterte weiße Granit-Treppe
+Outer Pink Granite Stair=Äußere rosa Granittreppe
+Outer Pink Granite Brick Stair=Äußere rosa Granitziegeltreppe
+Outer Pink Granite Block Stair=Äußere rosa Granitblocktreppe
+Outer Cracked Pink Granite Brick Stair=Äußere rissige rosa Granitziegeltreppe
+Outer Cobbled Pink Granite Stair=Äußere rosa Granitkopfsteinpflastertreppe
 
-Outer Yellow Granite Stair=Äußere gelbe Granit-Treppe
-Outer Yellow Granite Brick Stair=Äußere gelbe Granit-Ziegel-Treppe
-Outer Yellow Granite Block Stair=Äußere gelbe Granit-Block-Treppe
-Outer Cracked Yellow Granite Brick Stair=Äußere rissige gelbe Granit-Ziegel-Treppe
-Outer Cobbled Yellow Granite Stair=Äußere gepflasterte gelbe Granit-Treppe
+Outer Red Granite Stair=Äußere rote Granittreppe
+Outer Red Granite Brick Stair=Äußere rote Granitziegeltreppe
+Outer Red Granite Block Stair=Äußere rote Granitblocktreppe
+Outer Cracked Red Granite Brick Stair=Äußere rissige rote Granitziegeltreppe
+Outer Cobbled Red Granite Stair=Äußere rote Granitkopfsteinpflastertreppe
 
-Outer Heliodor Stair=Äußere Heliodor-Treppe
-Outer Heliodor Brick Stair=Äußere Heliodor-Ziegel-Treppe
-Outer Heliodor Block Stair=Äußere Heliodor-Block-Treppe
-Outer Cracked Heliodor Brick Stair=Äußere rissige Heliodor-Ziegel-Treppe
+Outer White Granite Stair=Äußere weiße Granittreppe
+Outer White Granite Brick Stair=Äußere weiße Granitziegeltreppe
+Outer White Granite Block Stair=Äußere weiße Granitblocktreppe
+Outer Cracked White Granite Brick Stair=Äußere rissige weiße Granitziegeltreppe
+Outer Cobbled White Granite Stair=Äußere weiße Granitkopfsteinpflastertreppe
 
-Outer Howlite Stair=Äußere Howlite-Treppe
-Outer Howlite Brick Stair=Äußere Howlite-Ziegel-Treppe
-Outer Howlite Block Stair=Äußere Howlite-Block-Treppe
-Outer Cracked Howlite Brick Stair=Äußere rissige Howlite-Ziegel-Treppe
-Outer Cobbled Howlite Stair=Äußere gepflasterte Howlite-Treppe
+Outer Yellow Granite Stair=Äußere gelbe Granittreppe
+Outer Yellow Granite Brick Stair=Äußere gelbe Granitziegeltreppe
+Outer Yellow Granite Block Stair=Äußere gelbe Granitblocktreppe
+Outer Cracked Yellow Granite Brick Stair=Äußere rissige gelbe Granitziegeltreppe
+Outer Cobbled Yellow Granite Stair=Äußere gelbe Granitkopfsteinpflastertreppe
 
-Outer Ilvaite Stair=Äußere Ilvaite-Treppe
-Outer Ilvaite Brick Stair=Äußere Ilvaite-Ziegel-Treppe
-Outer Ilvaite Block Stair=Äußere Ilvaite-Block-Treppe
-Outer Cracked Ilvaite Brick Stair=Äußere rissige Ilvaite-Ziegel-Treppe
-Outer Cobbled Ilvaite Stair=Äußere gepflasterte Ilvaite-Treppe
+Outer Heliodor Stair=Äußere Heliodortreppe
+Outer Heliodor Brick Stair=Äußere Heliodorziegeltreppe
+Outer Heliodor Block Stair=Äußere Heliodorblocktreppe
+Outer Cracked Heliodor Brick Stair=Äußere rissige Heliodorziegeltreppe
 
-Outer Jade Stair=Äußere Jade-Treppe
-Outer Jade Brick Stair=Äußere Jade-Ziegel-Treppe
-Outer Jade Block Stair=Äußere Jade-Block-Treppe
-Outer Cracked Jade Brick Stair=Äußere rissige Jade-Ziegel-Treppe
-Outer Cobbled Jade Stair=Äußere gepflasterte Jade-Treppe
+Outer Howlite Stair=Äußere Howlithtreppe
+Outer Howlite Brick Stair=Äußere Howlithziegeltreppe
+Outer Howlite Block Stair=Äußere Howlithblocktreppe
+Outer Cracked Howlite Brick Stair=Äußere rissige Howlithziegeltreppe
+Outer Cobbled Howlite Stair=Äußere Howlithkopfsteinpflastertreppe
+
+Outer Ilvaite Stair=Äußere Ilvaittreppe
+Outer Ilvaite Brick Stair=Äußere Ilvaitziegeltreppe
+Outer Ilvaite Block Stair=Äußere Ilvaitblocktreppe
+Outer Cracked Ilvaite Brick Stair=Äußere rissige Ilvaitziegeltreppe
+Outer Cobbled Ilvaite Stair=Äußere Ilvaitkopfsteinpflastertreppe
+
+Outer Jade Stair=Äußere Jadetreppe
+Outer Jade Brick Stair=Äußere Jadeziegeltreppe
+Outer Jade Block Stair=Äußere Jadeblocktreppe
+Outer Cracked Jade Brick Stair=Äußere rissige Jadeziegeltreppe
+Outer Cobbled Jade Stair=Äußere Jadekopfsteinpflastertreppe
 
 Outer Red Jasper Stair=Äußere rote Jaspistreppe
 Outer Red Jasper Brick Stair=Äußere rote Jaspisziegeltreppe
 Outer Red Jasper Block Stair=Äußere rote Jaspisblocktreppe
-Outer Cracked Red Jasper Brick Stair=Äußere gerissene rote Jaspisziegeltreppe
-Outer Cobbled Red Jasper Stair=Äußere gerumpelte rote Jaspistreppe
+Outer Cracked Red Jasper Brick Stair=Äußere rissige rote Jaspisziegeltreppe
+Outer Cobbled Red Jasper Stair=Äußere rote Jaspiskopfsteinpflastertreppe
 
-Outer Kyanite Stair=Äußere Kyanit-Treppe
-Outer Kyanite Brick Stair=Äußere Kyanit-Ziegel-Treppe
-Outer Kyanite Block Stair=Äußere Kyanit-Block-Treppe
-Outer Cracked Kyanite Brick Stair=Äußere rissige Kyanit-Ziegel-Treppe
-Outer Cobbled Kyanite Stair=Äußere gepflasterte Kyanit-Treppe
+Outer Kyanite Stair=Äußere Kyanittreppe
+Outer Kyanite Brick Stair=Äußere Kyanitziegeltreppe
+Outer Kyanite Block Stair=Äußere Kyanitblocktreppe
+Outer Cracked Kyanite Brick Stair=Äußere rissige Kyanitziegeltreppe
+Outer Cobbled Kyanite Stair=Äußere Kyanitkopfsteinpflastertreppe
 
-Outer Lapis Lazuli Stair=Äußere Lapislazuli-Treppe
-Outer Lapis Lazuli Brick Stair=Äußere Lapislazuli-Ziegel-Treppe
-Outer Lapis Lazuli Block Stair=Äußere Lapislazuli-Block-Treppe
-Outer Cracked Lapis Lazuli Brick Stair=Äußere rissige Lapislazuli-Ziegel-Treppe
+Outer Lapis Lazuli Stair=Äußere Lapislazulitreppe
+Outer Lapis Lazuli Brick Stair=Äußere Lapislazuliziegeltreppe
+Outer Lapis Lazuli Block Stair=Äußere Lapislazuliblocktreppe
+Outer Cracked Lapis Lazuli Brick Stair=Äußere rissige Lapislazuliziegeltreppe
 
 Outer Lepidolite Stair=Äußere Lepidolithtreppe
 Outer Lepidolite Brick Stair=Äußere Lepidolithziegeltreppe
 Outer Lepidolite Block Stair=Äußere Lepidolithblocktreppe
-Outer Cracked Lepidolite Brick Stair=Äußere gerissene Lepidolithziegeltreppe
-Outer Cobbled Lepidolite Stair=Äußere gerumpelte Lepidolithtreppe
+Outer Cracked Lepidolite Brick Stair=Äußere rissige Lepidolithziegeltreppe
+Outer Cobbled Lepidolite Stair=Äußere Lepidolithkopfsteinpflastertreppe
 
-Outer Blue Limestone Stair=Äußere blaue Kalkstein-Treppe
-Outer Blue Limestone Brick Stair=Äußere blaue Kalkstein-Ziegel-Treppe
-Outer Blue Limestone Block Stair=Äußere blaue Kalkstein-Block-Treppe
-Outer Cracked Blue Limestone Brick Stair=Äußere rissige blaue Kalkstein-Ziegel-Treppe
-Outer Cobbled Blue Limestone Stair=Äußere gepflasterte blaue Kalkstein-Treppe
+Outer Blue Limestone Stair=Äußere blaue Kalksteintreppe
+Outer Blue Limestone Brick Stair=Äußere blaue Kalksteinziegeltreppe
+Outer Blue Limestone Block Stair=Äußere blaue Kalksteinblocktreppe
+Outer Cracked Blue Limestone Brick Stair=Äußere rissige blaue Kalksteinziegeltreppe
+Outer Cobbled Blue Limestone Stair=Äußere blaue Kalksteinkopfsteinpflastertreppe
 
-Outer White Limestone Stair=Äußere weiße Kalkstein-Treppe
-Outer White Limestone Brick Stair=Äußere weiße Kalkstein-Ziegel-Treppe
-Outer White Limestone Block Stair=Äußere weiße Kalkstein-Block-Treppe
-Outer Cracked White Limestone Brick Stair=Äußere rissige weiße Kalkstein-Ziegel-Treppe
-Outer Cobbled White Limestone Stair=Äußere gepflasterte weiße Kalkstein-Treppe
+Outer White Limestone Stair=Äußere weiße Kalksteintreppe
+Outer White Limestone Brick Stair=Äußere weiße Kalksteinziegeltreppe
+Outer White Limestone Block Stair=Äußere weiße Kalksteinblocktreppe
+Outer Cracked White Limestone Brick Stair=Äußere rissige weiße Kalksteinziegeltreppe
+Outer Cobbled White Limestone Stair=Äußere weiße Kalksteinkopfsteinpflastertreppe
 
-Outer Marble Stair=Äußere Marmor-Treppe
-Outer Marble Brick Stair=Äußere Marmor-Ziegel-Treppe
-Outer Marble Block Stair=Äußere Marmor-Block-Treppe
-Outer Cracked Marble Brick Stair=Äußere rissige Marmor-Ziegel-Treppe
-Outer Cobbled Marble Stair=Äußere gepflasterte Marmor-Treppe
+Outer Marble Stair=Äußere Marmortreppe
+Outer Marble Brick Stair=Äußere Marmorziegeltreppe
+Outer Marble Block Stair=Äußere Marmorblocktreppe
+Outer Cracked Marble Brick Stair=Äußere rissige Marmorziegeltreppe
+Outer Cobbled Marble Stair=Äußere Marmorkopfsteinpflastertreppe
 
 Outer Moonstone Stair=Äußere Mondsteintreppe
 Outer Moonstone Brick Stair=Äußere Mondsteinziegeltreppe
 Outer Moonstone Block Stair=Äußere Mondsteinblocktreppe
-Outer Cracked Moonstone Brick Stair=Äußere gerissene Mondsteinziegeltreppe
+Outer Cracked Moonstone Brick Stair=Äußere rissige Mondsteinziegeltreppe
 
-Outer Morion Quartz Stair=Äußere Morion-Quarz-Treppe
-Outer Morion Quartz Brick Stair=Äußere Morion-Quarz-Ziegel-Treppe
-Outer Morion Quartz Block Stair=Äußere Morion-Quarz-Block-Treppe
-Outer Cracked Morion Quartz Brick Stair=Äußere rissige Morion-Quarz-Ziegel-Treppe
+Outer Morion Quartz Stair=Äußere Moriontreppe
+Outer Morion Quartz Brick Stair=Äußere Morionziegeltreppe
+Outer Morion Quartz Block Stair=Äußere Morionblocktreppe
+Outer Cracked Morion Quartz Brick Stair=Äußere rissige Morionziegeltreppe
 
-Outer Mudstone Stair=Äußere Schiefer-Treppe
-Outer Cobbled Mudstone Stair=Äußere gepflasterte Schiefer-Treppe
-Outer Mudstone Brick Stair=Äußere Schiefer-Ziegel-Treppe
-Outer Mudstone Block Stair=Äußere Schiefer-Block-Treppe
-Outer Cracked Mudstone Brick Stair=Äußere rissige Schiefer-Ziegel-Treppe
+Outer Mudstone Stair=Äußere Schlammsteintreppe
+Outer Cobbled Mudstone Stair=Äußere Schlammsteinkopfsteinpflastertreppe
+Outer Mudstone Brick Stair=Äußere Schlammsteinziegeltreppe
+Outer Mudstone Block Stair=Äußere Schlammsteinblocktreppe
+Outer Cracked Mudstone Brick Stair=Äußere rissige Schlammsteinziegeltreppe
 
-Outer Prasiolite Stair=Äußere Prasiolith-Treppe
-Outer Prasiolite Brick Stair=Äußere Prasiolith-Ziegel-Treppe
-Outer Prasiolite Block Stair=Äußere Prasiolith-Block-Treppe
-Outer Cracked Prasiolite Brick Stair=Äußere rissige Prasiolith-Ziegel-Treppe
+Outer Prasiolite Stair=Äußere Prasiolithtreppe
+Outer Prasiolite Brick Stair=Äußere Prasiolithziegeltreppe
+Outer Prasiolite Block Stair=Äußere Prasiolithblocktreppe
+Outer Cracked Prasiolite Brick Stair=Äußere rissige Prasiolithziegeltreppe
 
-Outer Pumice Stair=Äußere Bimsstein-Treppe
-Outer Pumice Brick Stair=Äußere Bimsstein-Ziegel-Treppe
-Outer Pumice Block Stair=Äußere Bimsstein-Block-Treppe
-Outer Cracked Pumice Brick Stair=Äußere rissige Bimsstein-Ziegel-Treppe
+Outer Pumice Stair=Äußere Bimssteintreppe
+Outer Pumice Brick Stair=Äußere Bimssteinziegeltreppe
+Outer Pumice Block Stair=Äußere Bimssteinblocktreppe
+Outer Cracked Pumice Brick Stair=Äußere rissige Bimssteinziegeltreppe
 
-Outer Pyrite Stair=Äußere Pyrit-Treppe
-Outer Pyrite Brick Stair=Äußere Pyrit-Ziegel-Treppe
-Outer Pyrite Block Stair=Äußere Pyrit-Block-Treppe
-Outer Cracked Pyrite Brick Stair=Äußere rissige Pyrit-Ziegel-Treppe
+Outer Pyrite Stair=Äußere Pyrittreppe
+Outer Pyrite Brick Stair=Äußere Pyritziegeltreppe
+Outer Pyrite Block Stair=Äußere Pyritblocktreppe
+Outer Cracked Pyrite Brick Stair=Äußere rissige Pyritziegeltreppe
 
-Outer Quartz Stair=Äußere Quarz-Treppe
-Outer Quartz Brick Stair=Äußere Quarz-Ziegel-Treppe
-Outer Quartz Block Stair=Äußere Quarz-Block-Treppe
-Outer Cracked Quartz Brick Stair=Äußere rissige Quarz-Ziegel-Treppe
+Outer Quartz Stair=Äußere Quarztreppe
+Outer Quartz Brick Stair=Äußere Quarzziegeltreppe
+Outer Quartz Block Stair=Äußere Quarzblocktreppe
+Outer Cracked Quartz Brick Stair=Äußere rissige Quarzziegeltreppe
 
 Outer Rhodonite Stair=Äußere Rhodonittreppe
 Outer Rhodonite Brick Stair=Äußere Rhodonitziegeltreppe
 Outer Rhodonite Block Stair=Äußere Rhodonitblocktreppe
-Outer Cracked Rhodonite Brick Stair=Äußere gerissene Rhodonitziegeltreppe
-Outer Cobbled Rhodonite Stair=Äußere gefaste Rhodonittreppe
+Outer Cracked Rhodonite Brick Stair=Äußere rissige Rhodonitziegeltreppe
+Outer Cobbled Rhodonite Stair=Äußere Rhodonitkopfsteinpflastertreppe
 
-Outer Rose Quartz Stair=Äußere Rosenquarz-Treppe
-Outer Rose Quartz Brick Stair=Äußere Rosenquarz-Ziegel-Treppe
-Outer Rose Quartz Block Stair=Äußere Rosenquarz-Block-Treppe
-Outer Cracked Rose Quartz Brick Stair=Äußere rissige Rosenquarz-Ziegel-Treppe
+Outer Rose Quartz Stair=Äußere Rosenquarztreppe
+Outer Rose Quartz Brick Stair=Äußere Rosenquarzziegeltreppe
+Outer Rose Quartz Block Stair=Äußere Rosenquarzblocktreppe
+Outer Cracked Rose Quartz Brick Stair=Äußere rissige Rosenquarzziegeltreppe
 
-Outer Scoria Stair=Äußere Scoria-Treppe
-Outer Scoria Brick Stair=Äußere Scoria-Ziegel-Treppe
-Outer Scoria Block Stair=Äußere Scoria-Block-Treppe
-Outer Cracked Scoria Brick Stair=Äußere rissige Scoria-Ziegel-Treppe
-Outer Cobbled Scoria Stair=Äußere gepflasterte Scoria-Treppe
+Outer Scoria Stair=Äußere Schlacketreppe
+Outer Scoria Brick Stair=Äußere Schlackeziegeltreppe
+Outer Scoria Block Stair=Äußere Schlackeblocktreppe
+Outer Cracked Scoria Brick Stair=Äußere rissige Schlackeziegeltreppe
+Outer Cobbled Scoria Stair=Äußere Schlackekopfsteinpflastertreppe
 
-Outer Serpentine Stair=Äußere Serpentin-Treppe
-Outer Cobbled Serpentine Stair=Äußere gepflasterte Serpentin-Treppe
-Outer Serpentine Brick Stair=Äußere Serpentin-Ziegel-Treppe
-Outer Serpentine Block Stair=Äußere Serpentin-Block-Treppe
-Outer Cracked Serpentine Brick Stair=Äußere rissige Serpentin-Ziegel-Treppe
+Outer Serpentine Stair=Äußere Serpentinittreppe
+Outer Cobbled Serpentine Stair=Äußere Serpentinitkopfsteinpflastertreppe
+Outer Serpentine Brick Stair=Äußere Serpentinitziegeltreppe
+Outer Serpentine Block Stair=Äußere Serpentinitblocktreppe
+Outer Cracked Serpentine Brick Stair=Äußere rissige Serpentinitziegeltreppe
 
-Outer Shale Stair=Äußere Schiefer-Treppe
-Outer Shale Brick Stair=Äußere Schiefer-Ziegel-Treppe
-Outer Shale Block Stair=Äußere Schiefer-Block-Treppe
-Outer Cracked Shale Brick Stair=Äußere rissige Schiefer-Ziegel-Treppe
-Outer Cobbled Shale Stair=Äußere gepflasterte Schiefer-Treppe
+Outer Shale Stair=Äußere Tonschiefertreppe
+Outer Shale Brick Stair=Äußere Tonschieferziegeltreppe
+Outer Shale Block Stair=Äußere Tonschieferblocktreppe
+Outer Cracked Shale Brick Stair=Äußere rissige Tonschieferziegeltreppe
+Outer Cobbled Shale Stair=Äußere Tonschieferkopfsteinpflastertreppe
 
-Outer Slate Stair=Äußere Schiefer-Treppe
-Outer Slate Brick Stair=Äußere Schiefer-Ziegel-Treppe
-Outer Slate Block Stair=Äußere Schiefer-Block-Treppe
-Outer Cracked Slate Brick Stair=Äußere rissige Schiefer-Ziegel-Treppe
-Outer Cobbled Slate Stair=Äußere gepflasterte Schiefer-Treppe
-Outer Slate Tile Stair=Äußere Schieferfliesen-Treppe
+Outer Slate Stair=Äußere Schiefertreppe
+Outer Slate Brick Stair=Äußere Schieferziegeltreppe
+Outer Slate Block Stair=Äußere Schieferblocktreppe
+Outer Cracked Slate Brick Stair=Äußere rissige Schieferziegeltreppe
+Outer Cobbled Slate Stair=Äußere Schieferkopfsteinpflastertreppe
+Outer Slate Tile Stair=Äußere Schieferfliesentreppe
 
-Outer Smokey Quartz Stair=Äußere Rauchquarz-Treppe
-Outer Smokey Quartz Brick Stair=Äußere Rauchquarz-Ziegel-Treppe
-Outer Smokey Quartz Block Stair=Äußere Rauchquarz-Block-Treppe
-Outer Cracked Smokey Quartz Brick Stair=Äußere rissige Rauchquarz-Ziegel-Treppe
+Outer Smokey Quartz Stair=Äußere Rauchquarztreppe
+Outer Smokey Quartz Brick Stair=Äußere Rauchquarzziegeltreppe
+Outer Smokey Quartz Block Stair=Äußere Rauchquarzblocktreppe
+Outer Cracked Smokey Quartz Brick Stair=Äußere rissige Rauchquarzziegeltreppe
 
-Outer Soapstone Stair=Äußere Speckstein-Treppe
-Outer Soapstone Brick Stair=Äußere Speckstein-Ziegel-Treppe
-Outer Soapstone Block Stair=Äußere Speckstein-Block-Treppe
-Outer Cracked Soapstone Brick Stair=Äußere rissige Speckstein-Ziegel-Treppe
+Outer Soapstone Stair=Äußere Specksteintreppe
+Outer Soapstone Brick Stair=Äußere Specksteinziegeltreppe
+Outer Soapstone Block Stair=Äußere Specksteinblocktreppe
+Outer Cracked Soapstone Brick Stair=Äußere rissige Specksteinziegeltreppe
 
-Outer Sodalite Stair=Äußere Sodalith-Treppe
-Outer Cobbled Sodalite Stair=Äußere gepflasterte Sodalith-Treppe
-Outer Sodalite Brick Stair=Äußere Sodalith-Ziegel-Treppe
-Outer Sodalite Block Stair=Äußere Sodalith-Block-Treppe
-Outer Cracked Sodalite Brick Stair=Äußere rissige Sodalith-Ziegel-Treppe
+Outer Sodalite Stair=Äußere Sodalithtreppe
+Outer Cobbled Sodalite Stair=Äußere Sodalithkopfsteinpflastertreppe
+Outer Sodalite Brick Stair=Äußere Sodalithziegeltreppe
+Outer Sodalite Block Stair=Äußere Sodalithblocktreppe
+Outer Cracked Sodalite Brick Stair=Äußere rissige Sodalithziegeltreppe
 
-Outer Sugilite Stair=Äußere Sugilith-Treppe
-Outer Sugilite Brick Stair=Äußere Sugilith-Ziegel-Treppe
-Outer Sugilite Block Stair=Äußere Sugilith-Block-Treppe
-Outer Cracked Sugilite Brick Stair=Äußere rissige Sugilith-Ziegel-Treppe
-Outer Cobbled Sugilite Stair=Äußere gepflasterte Sugilith-Treppe
+Outer Sugilite Stair=Äußere Sugilithtreppe
+Outer Sugilite Brick Stair=Äußere Sugilithziegeltreppe
+Outer Sugilite Block Stair=Äußere Sugilithblocktreppe
+Outer Cracked Sugilite Brick Stair=Äußere rissige Sugilithziegeltreppe
+Outer Cobbled Sugilite Stair=Äußere Sugilithkopfsteinpflastertreppe
 
 Outer Green Tourmaline Stair=Äußere grüne Turmalintreppe
-Outer Green Tourmaline Brick Stair=Äußere grüner Turmalinziegeltreppe
-Outer Green Tourmaline Block Stair=Äußere grüner Turmalinblocktreppe
-Outer Cracked Green Tourmaline Brick Stair=Äußere gerissene grüne Turmalinziegeltreppe
+Outer Green Tourmaline Brick Stair=Äußere grüne Turmalinziegeltreppe
+Outer Green Tourmaline Block Stair=Äußere grüne Turmalinblocktreppe
+Outer Cracked Green Tourmaline Brick Stair=Äußere rissige grüne Turmalinziegeltreppe
 
-Outer Paraiba Tourmaline Stair=Äußere Paraíba-Turmalinstufe
-Outer Paraiba Tourmaline Brick Stair=Äußere Paraíba-Turmalinziegelstufe
-Outer Paraiba Tourmaline Block Stair=Äußere Paraíba-Turmalinblockstufe
-Outer Cracked Paraiba Tourmaline Brick Stair=Äußere gerissene Paraíba-Turmalinziegelstufe
+Outer Paraiba Tourmaline Stair=Äußere Paraíba-Turmalintreppe
+Outer Paraiba Tourmaline Brick Stair=Äußere Paraíba-Turmalinziegeltreppe
+Outer Paraiba Tourmaline Block Stair=Äußere Paraíba-Turmalinblocktreppe
+Outer Cracked Paraiba Tourmaline Brick Stair=Äußere rissige Paraíba-Turmalinziegeltreppe
 
-Outer Pink Tourmaline Stair=Äußere rosa Turmalinstufe
-Outer Pink Tourmaline Brick Stair=Äußere rosa Turmalinziegelstufe
-Outer Pink Tourmaline Block Stair=Äußere rosa Turmalinblockstufe
-Outer Cracked Pink Tourmaline Brick Stair=Äußere gerissene rosa Turmalinziegelstufe
+Outer Pink Tourmaline Stair=Äußere rosa Turmalintreppe
+Outer Pink Tourmaline Brick Stair=Äußere rosa Turmalinziegeltreppe
+Outer Pink Tourmaline Block Stair=Äußere rosa Turmalinblocktreppe
+Outer Cracked Pink Tourmaline Brick Stair=Äußere rissige rosa Turmalinziegeltreppe
 
-Outer Travertine Stair=Äußere Travertin-Treppe
-Outer Cobbled Travertine Stair=Äußere gepflasterte Travertin-Treppe
-Outer Travertine Brick Stair=Äußere Travertin-Ziegel-Treppe
-Outer Travertine Block Stair=Äußere Travertin-Block-Treppe
-Outer Cracked Travertine Brick Stair=Äußere rissige Travertin-Ziegel-Treppe
+Outer Travertine Stair=Äußere Travertintreppe
+Outer Cobbled Travertine Stair=Äußere Travertinkopfsteinpflastertreppe
+Outer Travertine Brick Stair=Äußere Travertinziegeltreppe
+Outer Travertine Block Stair=Äußere Travertinblocktreppe
+Outer Cracked Travertine Brick Stair=Äußere rissige Travertinziegeltreppe
 
-Outer Yellow Travertine Stair=Äußere gelbe Travertin-Treppe
-Outer Cobbled Yellow Travertine Stair=Äußere gepflasterte gelbe Travertin-Treppe
-Outer Yellow Travertine Brick Stair=Äußere gelbe Travertin-Ziegel-Treppe
-Outer Yellow Travertine Block Stair=Äußere gelbe Travertin-Block-Treppe
-Outer Cracked Yellow Travertine Brick Stair=Äußere rissige gelbe Travertin-Ziegel-Treppe
+Outer Yellow Travertine Stair=Äußere gelbe Travertintreppe
+Outer Cobbled Yellow Travertine Stair=Äußere gelbe Travertinkopfsteinpflastertreppe
+Outer Yellow Travertine Brick Stair=Äußere gelbe Travertinziegeltreppe
+Outer Yellow Travertine Block Stair=Äußere gelbe Travertinblocktreppe
+Outer Cracked Yellow Travertine Brick Stair=Äußere rissige gelbe Travertinziegeltreppe
 
-Outer Beige Tuff Stair=Äußere beige Tuff-Treppe
-Outer Cobbled Beige Tuff Stair=Äußere gepflasterte beige Tuff-Treppe
-Outer Beige Tuff Brick Stair=Äußere beige Tuff-Ziegel-Treppe
-Outer Beige Tuff Block Stair=Äußere beige Tuff-Block-Treppe
-Outer Cracked Beige Tuff Brick Stair=Äußere rissige beige Tuff-Ziegel-Treppe
+Outer Beige Tuff Stair=Äußere beige Tufftreppe
+Outer Cobbled Beige Tuff Stair=Äußere beige Tuffkopfsteinpflastertreppe
+Outer Beige Tuff Brick Stair=Äußere beige Tuffziegeltreppe
+Outer Beige Tuff Block Stair=Äußere beige Tuffblocktreppe
+Outer Cracked Beige Tuff Brick Stair=Äußere rissige beige Tuffziegeltreppe
 
-Outer Grey Tuff Stair=Äußere graue Tuff-Treppe
-Outer Cobbled Grey Tuff Stair=Äußere gepflasterte graue Tuff-Treppe
-Outer Grey Tuff Brick Stair=Äußere graue Tuff-Ziegel-Treppe
-Outer Grey Tuff Block Stair=Äußere graue Tuff-Block-Treppe
-Outer Cracked Grey Tuff Brick Stair=Äußere rissige graue Tuff-Ziegel-Treppe
+Outer Grey Tuff Stair=Äußere graue Tufftreppe
+Outer Cobbled Grey Tuff Stair=Äußere graue Tuffkopfsteinpflastertreppe
+Outer Grey Tuff Brick Stair=Äußere graue Tuffziegeltreppe
+Outer Grey Tuff Block Stair=Äußere graue Tuffblocktreppe
+Outer Cracked Grey Tuff Brick Stair=Äußere rissige graue Tuffziegeltreppe
 
-Outer Red Tuff Stair=Äußere rote Tuff-Treppe
-Outer Cobbled Red Tuff Stair=Äußere gepflasterte rote Tuff-Treppe
-Outer Red Tuff Brick Stair=Äußere rote Tuff-Ziegel-Treppe
-Outer Red Tuff Block Stair=Äußere rote Tuff-Block-Treppe
-Outer Cracked Red Tuff Brick Stair=Äußere rissige rote Tuff-Ziegel-Treppe
+Outer Red Tuff Stair=Äußere rote Tufftreppe
+Outer Cobbled Red Tuff Stair=Äußere rote Tuffkopfsteinpflastertreppe
+Outer Red Tuff Brick Stair=Äußere rote Tuffziegeltreppe
+Outer Red Tuff Block Stair=Äußere rote Tuffblocktreppe
+Outer Cracked Red Tuff Brick Stair=Äußere rissige rote Tuffziegeltreppe
 
-Outer Turquoise Stair=Äußere Türkis-Treppe
-Outer Turquoise Brick Stair=Äußere Türkis-Ziegel-Treppe
-Outer Turquoise Block Stair=Äußere Türkis-Block-Treppe
-Outer Cracked Turquoise Brick Stair=Äußere rissige Türkis-Ziegel-Treppe
-Outer Cobbled Turquoise Stair=Äußere gepflasterte Türkis-Treppe
+Outer Turquoise Stair=Äußere Türkistreppe
+Outer Turquoise Brick Stair=Äußere Türkisziegeltreppe
+Outer Turquoise Block Stair=Äußere Türkisblocktreppe
+Outer Cracked Turquoise Brick Stair=Äußere rissige Türkisziegeltreppe
+Outer Cobbled Turquoise Stair=Äußere Türkiskopfsteinpflastertreppe
 
-Outer Vivianite Stair=Äußere Vivianit-Treppe
-Outer Vivianite Brick Stair=Äußere Vivianit-Ziegel-Treppe
-Outer Vivianite Block Stair=Äußere Vivianit-Block-Treppe
-Outer Cracked Vivianite Brick Stair=Äußere rissige Vivianit-Ziegel-Treppe
+Outer Vivianite Stair=Äußere Vivianittreppe
+Outer Vivianite Brick Stair=Äußere Vivianitziegeltreppe
+Outer Vivianite Block Stair=Äußere Vivianitblocktreppe
+Outer Cracked Vivianite Brick Stair=Äußere rissige Vivianitziegeltreppe
 
 ### nodes_glowing.lua ###
 
 Glowing Apatite=Leuchtender Apatit
 Glowing Apatite Block=Leuchtender Apatitblock
-Cobbled Glowing Apatite=Gepflasterter leuchtender Apatit
+Cobbled Glowing Apatite=Leuchtendes Apatitkopfsteinpflaster
 Glowing Apatite Brick=Leuchtender Apatitziegel
 Cracked Glowing Apatite Brick=Rissiger leuchtender Apatitziegel
 
 Glowing Calcite=Leuchtender Calcit
 Glowing Calcite Block=Leuchtender Calcitblock
-Cobbled Glowing Calcite=Gepflasterter leuchtender Calcit
+Cobbled Glowing Calcite=Leuchtendes Calcitkopfsteinpflaster
 Glowing Calcite Brick=Leuchtender Calcitziegel
 Cracked Glowing Calcite Brick=Rissiger leuchtender Calcitziegel
 
 Glowing Esperite=Leuchtender Esperit
 Glowing Esperite Block=Leuchtender Esperitblock
-Cobbled Glowing Esperite=Gepflasterter leuchtender Esperit
+Cobbled Glowing Esperite=Leuchtendes Esperitkopfsteinpflaster
 Glowing Esperite Brick=Leuchtender Esperitziegel
 Cracked Glowing Esperite Brick=Rissiger leuchtender Esperitziegel
 
 Glowing Fluorite=Leuchtender Fluorit
 Glowing Fluorite Block=Leuchtender Fluoritblock
-Cobbled Glowing Fluorite=Gepflasterter leuchtender Fluorit
+Cobbled Glowing Fluorite=Leuchtendes Fluoritkopfsteinpflaster
 Glowing Fluorite Brick=Leuchtender Fluoritziegel
 Cracked Glowing Fluorite Brick=Rissiger leuchtender Fluoritziegel
 
 Glowing Selenite=Leuchtender Selenit
 Glowing Selenite Block=Leuchtender Selenitblock
-Cobbled Glowing Selenite=Gepflasterter leuchtender Selenit
+Cobbled Glowing Selenite=Leuchtendes Selenitkopfsteinpflaster
 Glowing Selenite Brick=Leuchtender Selenitziegel
 Cracked Glowing Selenite Brick=Rissiger leuchtender Selenitziegel
 
 Glowing Sodalite=Leuchtender Sodalith
 Glowing Sodalite Block=Leuchtender Sodalithblock
-Cobbled Glowing Sodalite=Gepflasterter leuchtender Sodalith
+Cobbled Glowing Sodalite=Leuchtendes Sodalithkopfsteinpflaster
 Glowing Sodalite Brick=Leuchtender Sodalithziegel
 Cracked Glowing Sodalite Brick=Rissiger leuchtender Sodalithziegel
 
-Glowing Willemite=Leuchtender Willemite
-Glowing Willemite Block=Leuchtender Willemiteblock
-Cobbled Glowing Willemite=Gepflasterter leuchtender Willemite
-Glowing Willemite Brick=Leuchtender Willemiteziegel
-Cracked Glowing Willemite Brick=Rissiger leuchtender Willemiteziegel
+Glowing Willemite=Leuchtender Willemit
+Glowing Willemite Block=Leuchtender Willemitblock
+Cobbled Glowing Willemite=Leuchtendes Willemitkopfsteinpflaster
+Glowing Willemite Brick=Leuchtender Willemitziegel
+Cracked Glowing Willemite Brick=Rissiger leuchtender Willemitziegel
 
 ### nodes_crystal.lua ###
 
-Budding Amazonite=Sprießender Amazonit
-Amazonite Crystal=Amazonit Kristall
+Budding Aegirine=Knospender Ägirin
+Aegirine Crystal=Ägirinkristall
 
-Budding Amber=Sprießendes Bernstein
-Amber Crystal=Bernstein Kristall
+Budding Amazonite=Knospender Amazonit
+Amazonite Crystal=Amazonitkristall
 
-Budding Amethyst=Sprießender Amethyst
-Amethyst Crystal=Amethyst Kristall
+Budding Amber=Knospender Bernstein
+Amber Crystal=Bernsteinkristall
 
-Budding Celestine=Sprießende Cölestin
-Celestine Crystal=Cölestin Kristall
+Budding Amethyst=Knospender Amethyst
+Amethyst Crystal=Amethystkristall
 
-Budding Chalcanthite=Sprießende Chalkanthit
-Chalcanthite Crystal=Chalkanthit Kristall
+Budding Celestine=Knospender Cölestin
+Celestine Crystal=Cölestinkristall
 
-Budding Citrine=Sprießender Citrin
-Citrine Crystal=Citrin Kristall
+Budding Chalcanthite=Knospender Chalkanthit
+Chalcanthite Crystal=Chalkanthitkristall
 
-Budding Crocoite=Sprießender Crocoit
-Crocoite Crystal=Crocoit Kristall
+Budding Citrine=Knospender Citrin
+Citrine Crystal=Citrinkristall
 
-Budding Eudialite=Sprießender Eudialit
-Eudialite Crystal=Eudialit Kristall
+Budding Crocoite=Knospender Krokoit
+Crocoite Crystal=Krokoitkristall
 
-Budding Heliodor=Sprießender Heliodor
-Heliodor Crystal=Heliodor Kristall
+Budding Eudialite=Knospender Eudialyt
+Eudialite Crystal=Eudialytkristall
 
-Budding Kyanite=Sprießender Kyanit
-Kyanite Crystal=Kyanit Kristall
+Budding Heliodor=Knospender Heliodor
+Heliodor Crystal=Heliodorkristall
 
-Budding Moonstone=Sprießender Mondstein
-Moonstone Crystal=Mondstein Kristall
+Budding Kyanite=Knospender Kyanit
+Kyanite Crystal=Kyanitkristall
 
-Budding Morion Quartz=Sprießender Morion Quarz
-Morion Quartz Crystal=Morion Quarz Kristall
+Budding Moonstone=Knospender Mondstein
+Moonstone Crystal=Mondsteinkristall
 
-Budding Prasiolite=Sprießender Prasiolith
-Prasiolite Crystal=Prasiolith Kristall
+Budding Morion Quartz=Knospender Morion
+Morion Quartz Crystal=Morionkristall
 
-Budding Quartz=Sprießender Quarz
-Quartz Crystal=Quarz Kristall
+Budding Prasiolite=Knospender Prasiolith
+Prasiolite Crystal=Prasiolithkristall
 
-Budding Rose Quartz=Sprießender Rosenquarz
-Rose Quartz Crystal=Rosenquarz Kristall
+Budding Quartz=Knospender Quarz
+Quartz Crystal=Quarzkristall
 
-Budding Smokey Quartz=Sprießender Rauchquarz
-Smokey Quartz Crystal=Rauchquarz Kristall
+Budding Rose Quartz=Knospender Rosenquarz
+Rose Quartz Crystal=Rosenquarzkristall
 
-Budding Green Tourmaline=Sprießender Grüner Turmalin
-Green Tourmaline Crystal=Grüner Turmalin Kristall
+Budding Smokey Quartz=Knospender Rauchquarz
+Smokey Quartz Crystal=Rauchquarzkristall
 
-Budding Paraiba Tourmaline=Sprießender Paraiba Turmalin
-Paraiba Tourmaline Crystal=Paraiba Turmalin Kristall
+Budding Green Tourmaline=Knospender grüner Turmalin
+Green Tourmaline Crystal=Grüner Turmalinkristall
 
-Budding Pink Tourmaline=Sprießender Rosa Turmalin
-Pink Tourmaline Crystal=Rosa Turmalin Kristall
+Budding Paraiba Tourmaline=Knospender Paraíba-Turmalin
+Paraiba Tourmaline Crystal=Paraíba-Turmalinkristall
 
-Budding Vivianite=Sprießende Vivianit
-Vivianite Crystal=Vivianit Kristall
+Budding Pink Tourmaline=Knospender rosa Turmalin
+Pink Tourmaline Crystal=Rosa Turmalinkristall
+
+Budding Vivianite=Knospender Vivianit
+Vivianite Crystal=Vivianitkristall
+
+# Added in 1.5.0: Pyroxene and Hematite
+Budding Pyroxene=Knospender Pyroxen
+Cracked Hematite Brick=Rissiger Hämatitziegel
+Cracked Hematite Brick Slab=Rissige Hämatitziegelplatte
+Cracked Hematite Brick Stair=Rissige Hämatitziegeltreppe
+Cracked Hematite Brick Wall=Rissige Hämatitziegelmauer
+Cracked Pyroxene Brick=Rissiger Pyroxenziegel
+Hematite=Hämatit
+Hematite Block=Hämatitblock
+Hematite Block Slab=Hämatitblockplatte
+Hematite Block Stair=Hämatitblocktreppe
+Hematite Block Wall=Hämatitblockmauer
+Hematite Brick=Hämatitziegel
+Hematite Brick Slab=Hämatitziegelplatte
+Hematite Brick Stair=Hämatitziegeltreppe
+Hematite Brick Wall=Hämatitziegelmauer
+Hematite Slab=Hämatitplatte
+Hematite Stair=Hämatittreppe
+Hematite Wall=Hämatitmauer
+Inner Cracked Hematite Brick Stair=Innere rissige Hämatitziegeltreppe
+Inner Hematite Block Stair=Innere Hämatitblocktreppe
+Inner Hematite Brick Stair=Innere Hämatitziegeltreppe
+Inner Hematite Stair=Innere Hämatittreppe
+Inner Pyroxene Stair=Innere Pyroxentreppe
+Outer Cracked Hematite Brick Stair=Äußere rissige Hämatitziegeltreppe
+Outer Hematite Block Stair=Äußere Hämatitblocktreppe
+Outer Hematite Brick Stair=Äußere Hämatitziegeltreppe
+Outer Hematite Stair=Äußere Hämatittreppe
+Outer Pyroxene Stair=Äußere Pyroxentreppe
+Pyroxene=Pyroxen
+Pyroxene Block=Pyroxenblock
+Pyroxene Brick=Pyroxenziegel
+Pyroxene Brick Wall=Pyroxenziegelmauer
+Pyroxene Crystal=Pyroxenkristall
+Pyroxene Slab=Pyroxenplatte
+Pyroxene Stair=Pyroxentreppe
+Pyroxene Wall=Pyroxenmauer
+
+# Added in 1.6.0: Flowstones
+Calcite Stalactite=Calcitstalaktit
+Calcite Stalagmite=Calcitstalagmit
+Grey Calcite Stalactite=Grauer Calcitstalaktit
+Grey Calcite Stalagmite=Grauer Calcitstalagmit
+Orange Calcite Stalactite=Oranger Calcitstalaktit
+Orange Calcite Stalagmite=Oranger Calcitstalagmit
+Geyserite Stalactite=Geyseritstalaktit
+Geyserite Stalagmite=Geyseritstalagmit
+Blue Limestone Stalactite=Blauer Kalksteinstalaktit
+Blue Limestone Stalagmite=Blauer Kalksteinstalagmit
+White Limestone Stalactite=Weißer Kalksteinstalaktit
+White Limestone Stalagmite=Weißer Kalksteinstalagmit
+Travertine Stalactite=Travertinstalaktit
+Travertine Stalagmite=Travertinstalagmit
+Yellow Travertine Stalactite=Gelber Travertinstalaktit
+Yellow Travertine Stalagmite=Gelber Travertinstalagmit
+
+# Added in 1.6.0: the missing stairs, slabs and walls
+Aegirine Block Slab=Ägirinblockplatte
+Aegirine Block Stair=Ägirinblocktreppe
+Aegirine Block Wall=Ägirinblockmauer
+Aegirine Brick Slab=Ägirinziegelplatte
+Aegirine Brick Stair=Ägirinziegeltreppe
+Cracked Aegirine Brick Slab=Rissige Ägirinziegelplatte
+Cracked Aegirine Brick Stair=Rissige Ägirinziegeltreppe
+Cracked Aegirine Brick Wall=Rissige Ägirinziegelmauer
+Cracked Pyroxene Brick Slab=Rissige Pyroxenziegelplatte
+Cracked Pyroxene Brick Stair=Rissige Pyroxenziegeltreppe
+Cracked Pyroxene Brick Wall=Rissige Pyroxenziegelmauer
+Inner Aegirine Block Stair=Innere Ägirinblocktreppe
+Inner Aegirine Brick Stair=Innere Ägirinziegeltreppe
+Inner Cracked Aegirine Brick Stair=Innere rissige Ägirinziegeltreppe
+Inner Cracked Pyroxene Brick Stair=Innere rissige Pyroxenziegeltreppe
+Inner Pyroxene Block Stair=Innere Pyroxenblocktreppe
+Inner Pyroxene Brick Stair=Innere Pyroxenziegeltreppe
+Outer Aegirine Block Stair=Äußere Ägirinblocktreppe
+Outer Aegirine Brick Stair=Äußere Ägirinziegeltreppe
+Outer Cracked Aegirine Brick Stair=Äußere rissige Ägirinziegeltreppe
+Outer Cracked Pyroxene Brick Stair=Äußere rissige Pyroxenziegeltreppe
+Outer Pyroxene Block Stair=Äußere Pyroxenblocktreppe
+Outer Pyroxene Brick Stair=Äußere Pyroxenziegeltreppe
+Pyroxene Block Slab=Pyroxenblockplatte
+Pyroxene Block Stair=Pyroxenblocktreppe
+Pyroxene Block Wall=Pyroxenblockmauer
+Pyroxene Brick Slab=Pyroxenziegelplatte
+Pyroxene Brick Stair=Pyroxenziegeltreppe

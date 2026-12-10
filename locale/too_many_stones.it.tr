@@ -1,0 +1,2650 @@
+# textdomain: too_many_stones
+
+Too Many Stones=Troppe Pietre
+90 stones that will spawn in most games. Supports English, Español, Français, Deutsch, Pусский, Português, 日本語, Kiswahili, 简体中文, 繁體中文, Italiano, Nederlands, 한국어=90 pietre che appariranno nella maggior parte dei giochi. Supporta English, Español, Français, Deutsch, Pусский, Português, 日本語, Kiswahili, 简体中文, 繁體中文, Italiano, Nederlands, 한국어
+
+### nodes.lua ###
+
+Aegirine=Egirina
+Aegirine Block=Blocco di egirina
+Aegirine Brick=Mattone di egirina
+Cracked Aegirine Brick=Mattone di egirina incrinato
+
+Blue Agate=Agata blu
+Gray Agate=Agata grigia
+Green Agate=Agata verde
+Moss Agate=Agata muschiata
+Orange Agate=Agata arancione
+Purple Agate=Agata viola
+Red Agate=Agata rossa
+
+Amazonite=Amazzonite
+Amazonite Block=Blocco di amazzonite
+Cobbled Amazonite=Ciottoli di amazzonite
+Amazonite Brick=Mattone di amazzonite
+Cracked Amazonite Brick=Mattone di amazzonite incrinato
+
+Amber=Ambra
+Amber Block=Blocco di ambra
+Amber Brick=Mattone di ambra
+Cracked Amber Brick=Mattone di ambra incrinato
+
+Amethyst=Ametista
+Amethyst Block=Blocco di ametista
+Amethyst Brick=Mattone di ametista
+Cracked Amethyst Brick=Mattone di ametista incrinato
+
+Andesite=Andesite
+Andesite Block=Blocco di andesite
+Andesite Brick=Mattone di andesite
+Cracked Andesite Brick=Mattone di andesite incrinato
+Cobbled Andesite=Ciottoli di andesite
+
+Basalt=Basalto
+Basalt Block=Blocco di basalto
+Basalt Brick=Mattone di basalto
+Cracked Basalt Brick=Mattone di basalto incrinato
+Cobbled Basalt=Ciottoli di basalto
+Basalt Tile=Piastrella di basalto
+
+Columnar Basalt=Basalto colonnare
+
+Batch=Miscela per vetro
+
+Black Moonstone=Pietra di luna nera
+Black Moonstone Block=Blocco di pietra di luna nera
+Black Moonstone Brick=Mattone di pietra di luna nera
+Cracked Black Moonstone Brick=Mattone di pietra di luna nera incrinato
+
+Black Opal=Opale nero
+
+Calcite=Calcite
+Calcite Block=Blocco di calcite
+Calcite Brick=Mattone di calcite
+Cracked Calcite Brick=Mattone di calcite incrinato
+
+Grey Calcite=Calcite grigia
+Grey Calcite Block=Blocco di calcite grigia
+Grey Calcite Brick=Mattone di calcite grigia
+Cracked Grey Calcite Brick=Mattone di calcite grigia incrinato
+
+Orange Calcite=Calcite arancione
+Orange Calcite Block=Blocco di calcite arancione
+Orange Calcite Brick=Mattone di calcite arancione
+Cracked Orange Calcite Brick=Mattone di calcite arancione incrinato
+
+Carnotite=Carnotite
+Carnotite Block=Blocco di carnotite
+Carnotite Brick=Mattone di carnotite
+Cracked Carnotite Brick=Mattone di carnotite incrinato
+Cobbled Carnotite=Ciottoli di carnotite
+
+Celestine=Celestina
+Celestine Block=Blocco di celestina
+Celestine Brick=Mattone di celestina
+Cracked Celestine Brick=Mattone di celestina incrinato
+
+Chalcanthite=Calcantite
+Chalcanthite Block=Blocco di calcantite
+Chalcanthite Brick=Mattone di calcantite
+Cracked Chalcanthite Brick=Mattone di calcantite incrinato
+Cobbled Chalcanthite=Ciottoli di calcantite
+
+Chrysoprase=Crisoprasio
+Chrysoprase Block=Blocco di crisoprasio
+Chrysoprase Brick=Mattone di crisoprasio
+Cracked Chrysoprase Brick=Mattone di crisoprasio incrinato
+
+Citrine=Citrino
+Citrine Block=Blocco di citrino
+Citrine Brick=Mattone di citrino
+Cracked Citrine Brick=Mattone di citrino incrinato
+
+Covellite=Covellite
+Covellite Block=Blocco di covellite
+Covellite Brick=Mattone di covellite
+Cracked Covellite Brick=Mattone di covellite incrinato
+Cobbled Covellite=Ciottoli di covellite
+
+Crocoite=Crocoite
+Crocoite Block=Blocco di crocoite
+Crocoite Brick=Mattone di crocoite
+Cracked Crocoite Brick=Mattone di crocoite incrinato
+
+Diorite=Diorite
+Diorite Block=Blocco di diorite
+Diorite Brick=Mattone di diorite
+Cracked Diorite Brick=Mattone di diorite incrinato
+Cobbled Diorite=Ciottoli di diorite
+
+Erythrite=Eritrite
+Erythrite Block=Blocco di eritrite
+Erythrite Brick=Mattone di eritrite
+Cracked Erythrite Brick=Mattone di eritrite incrinato
+
+Eudialite=Eudialite
+Eudialite Block=Blocco di eudialite
+Eudialite Brick=Mattone di eudialite
+Cracked Eudialite Brick=Mattone di eudialite incrinato
+
+Fluorite=Fluorite
+Fluorite Block=Blocco di fluorite
+Fluorite Brick=Mattone di fluorite
+Cracked Fluorite Brick=Mattone di fluorite incrinato
+
+Fire Opal=Opale di fuoco
+
+Gabbro=Gabbro
+Gabbro Block=Blocco di gabbro
+Cobbled Gabbro=Ciottoli di gabbro
+Gabbro Brick=Mattone di gabbro
+Cracked Gabbro Brick=Mattone di gabbro incrinato
+
+Galena=Galena
+Galena Block=Blocco di galena
+Galena Brick=Mattone di galena
+Cracked Galena Brick=Mattone di galena incrinato
+
+Geyserite=Geyserite
+Geyserite Block=Blocco di geyserite
+Cobbled Geyserite=Ciottoli di geyserite
+Geyserite Brick=Mattone di geyserite
+Cracked Geyserite Brick=Mattone di geyserite incrinato
+
+Gneiss=Gneiss
+Gneiss Block=Blocco di gneiss
+Cobbled Gneiss=Ciottoli di gneiss
+Gneiss Brick=Mattone di gneiss
+Cracked Gneiss Brick=Mattone di gneiss incrinato
+
+Black Granite=Granito nero
+Black Granite Block=Blocco di granito nero
+Black Granite Brick=Mattone di granito nero
+Cracked Black Granite Brick=Mattone di granito nero incrinato
+Cobbled Black Granite=Ciottoli di granito nero
+
+Blue Granite=Granito blu
+Blue Granite Block=Blocco di granito blu
+Blue Granite Brick=Mattone di granito blu
+Cracked Blue Granite Brick=Mattone di granito blu incrinato
+Cobbled Blue Granite=Ciottoli di granito blu
+
+Gray Granite=Granito grigio
+Gray Granite Block=Blocco di granito grigio
+Gray Granite Brick=Mattone di granito grigio
+Cracked Gray Granite Brick=Mattone di granito grigio incrinato
+Cobbled Gray Granite=Ciottoli di granito grigio
+
+Green Granite=Granito verde
+Green Granite Block=Blocco di granito verde
+Green Granite Brick=Mattone di granito verde
+Cracked Green Granite Brick=Mattone di granito verde incrinato
+Cobbled Green Granite=Ciottoli di granito verde
+
+Pink Granite=Granito rosa
+Pink Granite Block=Blocco di granito rosa
+Pink Granite Brick=Mattone di granito rosa
+Cracked Pink Granite Brick=Mattone di granito rosa incrinato
+Cobbled Pink Granite=Ciottoli di granito rosa
+
+Red Granite=Granito rosso
+Red Granite Block=Blocco di granito rosso
+Red Granite Brick=Mattone di granito rosso
+Cracked Red Granite Brick=Mattone di granito rosso incrinato
+Cobbled Red Granite=Ciottoli di granito rosso
+
+White Granite=Granito bianco
+White Granite Block=Blocco di granito bianco
+White Granite Brick=Mattone di granito bianco
+Cracked White Granite Brick=Mattone di granito bianco incrinato
+Cobbled White Granite=Ciottoli di granito bianco
+
+Yellow Granite=Granito giallo
+Yellow Granite Block=Blocco di granito giallo
+Yellow Granite Brick=Mattone di granito giallo
+Cracked Yellow Granite Brick=Mattone di granito giallo incrinato
+Cobbled Yellow Granite=Ciottoli di granito giallo
+
+Heliodor=Eliodoro
+Heliodor Block=Blocco di eliodoro
+Heliodor Brick=Mattone di eliodoro
+Cracked Heliodor Brick=Mattone di eliodoro incrinato
+
+Howlite=Howlite
+Howlite Block=Blocco di howlite
+Howlite Brick=Mattone di howlite
+Cracked Howlite Brick=Mattone di howlite incrinato
+Cobbled Howlite=Ciottoli di howlite
+
+Ilvaite=Ilvaite
+Ilvaite Block=Blocco di ilvaite
+Ilvaite Brick=Mattone di ilvaite
+Cracked Ilvaite Brick=Mattone di ilvaite incrinato
+Cobbled Ilvaite=Ciottoli di ilvaite
+
+Jade=Giada
+Jade Block=Blocco di giada
+Jade Brick=Mattone di giada
+Cracked Jade Brick=Mattone di giada incrinato
+Cobbled Jade=Ciottoli di giada
+
+Red Jasper=Diaspro rosso
+Picture Jasper=Diaspro paesaggio
+Red Jasper Block=Blocco di diaspro rosso
+Red Jasper Brick=Mattone di diaspro rosso
+Cracked Red Jasper Brick=Mattone di diaspro rosso incrinato
+Cobbled Red Jasper=Ciottoli di diaspro rosso
+
+Kyanite=Cianite
+Kyanite Block=Blocco di cianite
+Kyanite Brick=Mattone di cianite
+Cracked Kyanite Brick=Mattone di cianite incrinato
+Cobbled Kyanite=Ciottoli di cianite
+
+Lapis Lazuli=Lapislazzuli
+Lapis Lazuli Block=Blocco di lapislazzuli
+Lapis Lazuli Brick=Mattone di lapislazzuli
+Cracked Lapis Lazuli Brick=Mattone di lapislazzuli incrinato
+
+Lepidolite=Lepidolite
+Lepidolite Block=Blocco di lepidolite
+Lepidolite Brick=Mattone di lepidolite
+Cracked Lepidolite Brick=Mattone di lepidolite incrinato
+Cobbled Lepidolite=Ciottoli di lepidolite
+
+Blue Limestone=Calcare blu
+Blue Limestone Block=Blocco di calcare blu
+Blue Limestone Brick=Mattone di calcare blu
+Cracked Blue Limestone Brick=Mattone di calcare blu incrinato
+Cobbled Blue Limestone=Ciottoli di calcare blu
+
+White Limestone=Calcare bianco
+White Limestone Block=Blocco di calcare bianco
+White Limestone Brick=Mattone di calcare bianco
+Cracked White Limestone Brick=Mattone di calcare bianco incrinato
+Cobbled White Limestone=Ciottoli di calcare bianco
+
+Marble=Marmo
+Marble Block=Blocco di marmo
+Marble Brick=Mattone di marmo
+Cracked Marble Brick=Mattone di marmo incrinato
+Cobbled Marble=Ciottoli di marmo
+
+Moonstone=Pietra di luna
+Moonstone Block=Blocco di pietra di luna
+Moonstone Brick=Mattone di pietra di luna
+Cracked Moonstone Brick=Mattone di pietra di luna incrinato
+
+Morion Quartz=Quarzo morione
+Morion Quartz Block=Blocco di quarzo morione
+Morion Quartz Brick=Mattone di quarzo morione
+Cracked Morion Quartz Brick=Mattone di quarzo morione incrinato
+
+Mudstone=Argillite
+Mudstone Block=Blocco di argillite
+Cobbled Mudstone=Ciottoli di argillite
+Mudstone Brick=Mattone di argillite
+Cracked Mudstone Brick=Mattone di argillite incrinato
+
+Opal=Opale
+
+Prasiolite=Prasiolite
+Prasiolite Block=Blocco di prasiolite
+Prasiolite Brick=Mattone di prasiolite
+Cracked Prasiolite Brick=Mattone di prasiolite incrinato
+
+Pumice=Pomice
+Pumice Block=Blocco di pomice
+Pumice Brick=Mattone di pomice
+Cracked Pumice Brick=Mattone di pomice incrinato
+
+Pyrite=Pirite
+Pyrite Block=Blocco di pirite
+Pyrite Brick=Mattone di pirite
+Cracked Pyrite Brick=Mattone di pirite incrinato
+
+Quartz=Quarzo
+Quartz Block=Blocco di quarzo
+Quartz Brick=Mattone di quarzo
+Cracked Quartz Brick=Mattone di quarzo incrinato
+
+Rhodonite=Rodonite
+Rhodonite Block=Blocco di rodonite
+Rhodonite Brick=Mattone di rodonite
+Cracked Rhodonite Brick=Mattone di rodonite incrinato
+Cobbled Rhodonite=Ciottoli di rodonite
+
+Rose Quartz=Quarzo rosa
+Rose Quartz Block=Blocco di quarzo rosa
+Rose Quartz Brick=Mattone di quarzo rosa
+Cracked Rose Quartz Brick=Mattone di quarzo rosa incrinato
+
+Scoria=Scoria
+Scoria Block=Blocco di scoria
+Scoria Brick=Mattone di scoria
+Cracked Scoria Brick=Mattone di scoria incrinato
+Cobbled Scoria=Ciottoli di scoria
+
+Serpentine=Serpentino
+Serpentine Block=Blocco di serpentino
+Cobbled Serpentine=Ciottoli di serpentino
+Serpentine Brick=Mattone di serpentino
+Cracked Serpentine Brick=Mattone di serpentino incrinato
+
+Shale=Scisto argilloso
+Shale Block=Blocco di scisto argilloso
+Shale Brick=Mattone di scisto argilloso
+Cracked Shale Brick=Mattone di scisto argilloso incrinato
+Cobbled Shale=Ciottoli di scisto argilloso
+
+Slate=Ardesia
+Slate Block=Blocco di ardesia
+Slate Brick=Mattone di ardesia
+Cracked Slate Brick=Mattone di ardesia incrinato
+Cobbled Slate=Ciottoli di ardesia
+Slate Tile=Piastrella di ardesia
+
+Smokey Quartz=Quarzo affumicato
+Smokey Quartz Block=Blocco di quarzo affumicato
+Smokey Quartz Brick=Mattone di quarzo affumicato
+Cracked Smokey Quartz Brick=Mattone di quarzo affumicato incrinato
+
+Soapstone=Steatite
+Soapstone Block=Blocco di steatite
+Soapstone Brick=Mattone di steatite
+Cracked Soapstone Brick=Mattone di steatite incrinato
+
+Sodalite=Sodalite
+Sodalite Block=Blocco di sodalite
+Cobbled Sodalite=Ciottoli di sodalite
+Sodalite Brick=Mattone di sodalite
+Cracked Sodalite Brick=Mattone di sodalite incrinato
+
+Sugilite=Sugilite
+Sugilite Block=Blocco di sugilite
+Sugilite Brick=Mattone di sugilite
+Cracked Sugilite Brick=Mattone di sugilite incrinato
+Cobbled Sugilite=Ciottoli di sugilite
+
+Green Tourmaline=Tormalina verde
+Green Tourmaline Block=Blocco di tormalina verde
+Green Tourmaline Brick=Mattone di tormalina verde
+Cracked Green Tourmaline Brick=Mattone di tormalina verde incrinato
+
+Paraiba Tourmaline=Tormalina Paraíba
+Paraiba Tourmaline Block=Blocco di tormalina Paraíba
+Paraiba Tourmaline Brick=Mattone di tormalina Paraíba
+Cracked Paraiba Tourmaline Brick=Mattone di tormalina Paraíba incrinato
+
+Pink Tourmaline=Tormalina rosa
+Pink Tourmaline Block=Blocco di tormalina rosa
+Pink Tourmaline Brick=Mattone di tormalina rosa
+Cracked Pink Tourmaline Brick=Mattone di tormalina rosa incrinato
+
+Travertine=Travertino
+Travertine Block=Blocco di travertino
+Cobbled Travertine=Ciottoli di travertino
+Travertine Brick=Mattone di travertino
+Cracked Travertine Brick=Mattone di travertino incrinato
+
+Yellow Travertine=Travertino giallo
+Yellow Travertine Block=Blocco di travertino giallo
+Cobbled Yellow Travertine=Ciottoli di travertino giallo
+Yellow Travertine Brick=Mattone di travertino giallo
+Cracked Yellow Travertine Brick=Mattone di travertino giallo incrinato
+
+Beige Tuff=Tufo beige
+Beige Tuff Block=Blocco di tufo beige
+Cobbled Beige Tuff=Ciottoli di tufo beige
+Beige Tuff Brick=Mattone di tufo beige
+Cracked Beige Tuff Brick=Mattone di tufo beige incrinato
+
+Grey Tuff=Tufo grigio
+Grey Tuff Block=Blocco di tufo grigio
+Cobbled Grey Tuff=Ciottoli di tufo grigio
+Grey Tuff Brick=Mattone di tufo grigio
+Cracked Grey Tuff Brick=Mattone di tufo grigio incrinato
+
+Red Tuff=Tufo rosso
+Red Tuff Block=Blocco di tufo rosso
+Cobbled Red Tuff=Ciottoli di tufo rosso
+Red Tuff Brick=Mattone di tufo rosso
+Cracked Red Tuff Brick=Mattone di tufo rosso incrinato
+
+Turquoise=Turchese
+Sandstone Turquoise Ore=Minerale di turchese nell'arenaria
+Desert Sandstone Turquoise Ore=Minerale di turchese nell'arenaria del deserto
+Silver Sandstone Turquoise Ore=Minerale di turchese nell'arenaria argentata
+Turquoise Block=Blocco di turchese
+Turquoise Brick=Mattone di turchese
+Cracked Turquoise Brick=Mattone di turchese incrinato
+Cobbled Turquoise=Ciottoli di turchese
+Turquoise Pebble=Ciottolo di turchese
+
+Vivianite=Vivianite
+Vivianite Block=Blocco di vivianite
+Vivianite Brick=Mattone di vivianite
+Cracked Vivianite Brick=Mattone di vivianite incrinato
+
+### wall.lua ###
+
+Aegirine Wall=Muro di egirina
+Aegirine Brick Wall=Muro di mattone di egirina
+
+Blue Agate Wall=Muro di agata blu
+Gray Agate Wall=Muro di agata grigia
+Green Agate Wall=Muro di agata verde
+Moss Agate Wall=Muro di agata muschiata
+Orange Agate Wall=Muro di agata arancione
+Purple Agate Wall=Muro di agata viola
+Red Agate Wall=Muro di agata rossa
+
+Amazonite Wall=Muro di amazzonite
+Cobbled Amazonite Wall=Muro di ciottoli di amazzonite
+Amazonite Brick Wall=Muro di mattone di amazzonite
+Amazonite Block Wall=Muro di blocco di amazzonite
+Cracked Amazonite Brick Wall=Muro di mattone di amazzonite incrinato
+
+Amber Wall=Muro di ambra
+Amber Brick Wall=Muro di mattone di ambra
+Amber Block Wall=Muro di blocco di ambra
+Cracked Amber Brick Wall=Muro di mattone di ambra incrinato
+
+Amethyst Wall=Muro di ametista
+Amethyst Brick Wall=Muro di mattone di ametista
+Amethyst Block Wall=Muro di blocco di ametista
+Cracked Amethyst Brick Wall=Muro di mattone di ametista incrinato
+
+Ammolite=Ammolite
+
+Andesite Wall=Muro di andesite
+Andesite Block Wall=Muro di blocco di andesite
+Andesite Brick Wall=Muro di mattone di andesite
+Cracked Andesite Brick Wall=Muro di mattone di andesite incrinato
+Cobbled Andesite Wall=Muro di ciottoli di andesite
+
+Basalt Wall=Muro di basalto
+Basalt Block Wall=Muro di blocco di basalto
+Basalt Brick Wall=Muro di mattone di basalto
+Cracked Basalt Brick Wall=Muro di mattone di basalto incrinato
+Cobbled Basalt Wall=Muro di ciottoli di basalto
+Basalt Tile Wall=Muro di piastrella di basalto
+
+Black Moonstone Wall=Muro di pietra di luna nera
+Black Moonstone Brick Wall=Muro di mattone di pietra di luna nera
+Black Moonstone Block Wall=Muro di blocco di pietra di luna nera
+Cracked Black Moonstone Brick Wall=Muro di mattone di pietra di luna nera incrinato
+
+Calcite Wall=Muro di calcite
+Calcite Brick Wall=Muro di mattone di calcite
+Calcite Block Wall=Muro di blocco di calcite
+Cracked Calcite Brick Wall=Muro di mattone di calcite incrinato
+
+Grey Calcite Wall=Muro di calcite grigia
+Grey Calcite Brick Wall=Muro di mattone di calcite grigia
+Grey Calcite Block Wall=Muro di blocco di calcite grigia
+Cracked Grey Calcite Brick Wall=Muro di mattone di calcite grigia incrinato
+
+Orange Calcite Wall=Muro di calcite arancione
+Orange Calcite Brick Wall=Muro di mattone di calcite arancione
+Orange Calcite Block Wall=Muro di blocco di calcite arancione
+Cracked Orange Calcite Brick Wall=Muro di mattone di calcite arancione incrinato
+
+Carnotite Wall=Muro di carnotite
+Carnotite Brick Wall=Muro di mattone di carnotite
+Carnotite Block Wall=Muro di blocco di carnotite
+Cracked Carnotite Brick Wall=Muro di mattone di carnotite incrinato
+Cobbled Carnotite Wall=Muro di ciottoli di carnotite
+
+Celestine Wall=Muro di celestina
+Celestine Brick Wall=Muro di mattone di celestina
+Celestine Block Wall=Muro di blocco di celestina
+Cracked Celestine Brick Wall=Muro di mattone di celestina incrinato
+
+Chalcanthite Wall=Muro di calcantite
+Chalcanthite Brick Wall=Muro di mattone di calcantite
+Chalcanthite Block Wall=Muro di blocco di calcantite
+Cracked Chalcanthite Brick Wall=Muro di mattone di calcantite incrinato
+Cobbled Chalcanthite Wall=Muro di ciottoli di calcantite
+
+Chrysoprase Wall=Muro di crisoprasio
+Chrysoprase Brick Wall=Muro di mattone di crisoprasio
+Chrysoprase Block Wall=Muro di blocco di crisoprasio
+Cracked Chrysoprase Brick Wall=Muro di mattone di crisoprasio incrinato
+
+Citrine Wall=Muro di citrino
+Citrine Brick Wall=Muro di mattone di citrino
+Citrine Block Wall=Muro di blocco di citrino
+Cracked Citrine Brick Wall=Muro di mattone di citrino incrinato
+
+Covellite Wall=Muro di covellite
+Covellite Brick Wall=Muro di mattone di covellite
+Covellite Block Wall=Muro di blocco di covellite
+Cracked Covellite Brick Wall=Muro di mattone di covellite incrinato
+Cobbled Covellite Wall=Muro di ciottoli di covellite
+
+Crocoite Wall=Muro di crocoite
+Crocoite Brick Wall=Muro di mattone di crocoite
+Crocoite Block Wall=Muro di blocco di crocoite
+Cracked Crocoite Brick Wall=Muro di mattone di crocoite incrinato
+
+Diorite Wall=Muro di diorite
+Diorite Brick Wall=Muro di mattone di diorite
+Diorite Block Wall=Muro di blocco di diorite
+Cracked Diorite Brick Wall=Muro di mattone di diorite incrinato
+Cobbled Diorite Wall=Muro di ciottoli di diorite
+
+Erythrite Wall=Muro di eritrite
+Erythrite Brick Wall=Muro di mattone di eritrite
+Erythrite Block Wall=Muro di blocco di eritrite
+Cracked Erythrite Brick Wall=Muro di mattone di eritrite incrinato
+
+Eudialite Wall=Muro di eudialite
+Eudialite Brick Wall=Muro di mattone di eudialite
+Eudialite Block Wall=Muro di blocco di eudialite
+Cracked Eudialite Brick Wall=Muro di mattone di eudialite incrinato
+
+Fluorite Wall=Muro di fluorite
+Fluorite Brick Wall=Muro di mattone di fluorite
+Fluorite Block Wall=Muro di blocco di fluorite
+Cracked Fluorite Brick Wall=Muro di mattone di fluorite incrinato
+
+Gabbro Wall=Muro di gabbro
+Cobbled Gabbro Wall=Muro di ciottoli di gabbro
+Gabbro Brick Wall=Muro di mattone di gabbro
+Gabbro Block Wall=Muro di blocco di gabbro
+Cracked Gabbro Brick Wall=Muro di mattone di gabbro incrinato
+
+Galena Wall=Muro di galena
+Galena Brick Wall=Muro di mattone di galena
+Galena Block Wall=Muro di blocco di galena
+Cracked Galena Brick Wall=Muro di mattone di galena incrinato
+
+Geyserite Wall=Muro di geyserite
+Geyserite Block Wall=Muro di blocco di geyserite
+Cobbled Geyserite Wall=Muro di ciottoli di geyserite
+Geyserite Brick Wall=Muro di mattone di geyserite
+Cracked Geyserite Brick Wall=Muro di mattone di geyserite incrinato
+
+Gneiss Wall=Muro di gneiss
+Gneiss Block Wall=Muro di blocco di gneiss
+Cobbled Gneiss Wall=Muro di ciottoli di gneiss
+Gneiss Brick Wall=Muro di mattone di gneiss
+Cracked Gneiss Brick Wall=Muro di mattone di gneiss incrinato
+
+Black Granite Wall=Muro di granito nero
+Black Granite Brick Wall=Muro di mattone di granito nero
+Black Granite Block Wall=Muro di blocco di granito nero
+Cracked Black Granite Brick Wall=Muro di mattone di granito nero incrinato
+Cobbled Black Granite Wall=Muro di ciottoli di granito nero
+
+Blue Granite Wall=Muro di granito blu
+Blue Granite Brick Wall=Muro di mattone di granito blu
+Blue Granite Block Wall=Muro di blocco di granito blu
+Cracked Blue Granite Brick Wall=Muro di mattone di granito blu incrinato
+Cobbled Blue Granite Wall=Muro di ciottoli di granito blu
+
+Gray Granite Wall=Muro di granito grigio
+Gray Granite Brick Wall=Muro di mattone di granito grigio
+Gray Granite Block Wall=Muro di blocco di granito grigio
+Cracked Gray Granite Brick Wall=Muro di mattone di granito grigio incrinato
+Cobbled Gray Granite Wall=Muro di ciottoli di granito grigio
+
+Green Granite Wall=Muro di granito verde
+Green Granite Brick Wall=Muro di mattone di granito verde
+Green Granite Block Wall=Muro di blocco di granito verde
+Cracked Green Granite Brick Wall=Muro di mattone di granito verde incrinato
+Cobbled Green Granite Wall=Muro di ciottoli di granito verde
+
+Pink Granite Wall=Muro di granito rosa
+Pink Granite Brick Wall=Muro di mattone di granito rosa
+Pink Granite Block Wall=Muro di blocco di granito rosa
+Cracked Pink Granite Brick Wall=Muro di mattone di granito rosa incrinato
+Cobbled Pink Granite Wall=Muro di ciottoli di granito rosa
+
+Red Granite Wall=Muro di granito rosso
+Red Granite Brick Wall=Muro di mattone di granito rosso
+Red Granite Block Wall=Muro di blocco di granito rosso
+Cracked Red Granite Brick Wall=Muro di mattone di granito rosso incrinato
+Cobbled Red Granite Wall=Muro di ciottoli di granito rosso
+
+White Granite Wall=Muro di granito bianco
+White Granite Brick Wall=Muro di mattone di granito bianco
+White Granite Block Wall=Muro di blocco di granito bianco
+Cracked White Granite Brick Wall=Muro di mattone di granito bianco incrinato
+Cobbled White Granite Wall=Muro di ciottoli di granito bianco
+
+Yellow Granite Wall=Muro di granito giallo
+Yellow Granite Brick Wall=Muro di mattone di granito giallo
+Yellow Granite Block Wall=Muro di blocco di granito giallo
+Cracked Yellow Granite Brick Wall=Muro di mattone di granito giallo incrinato
+Cobbled Yellow Granite Wall=Muro di ciottoli di granito giallo
+
+Heliodor Wall=Muro di eliodoro
+Heliodor Brick Wall=Muro di mattone di eliodoro
+Heliodor Block Wall=Muro di blocco di eliodoro
+Cracked Heliodor Brick Wall=Muro di mattone di eliodoro incrinato
+
+Howlite Wall=Muro di howlite
+Howlite Brick Wall=Muro di mattone di howlite
+Howlite Block Wall=Muro di blocco di howlite
+Cracked Howlite Brick Wall=Muro di mattone di howlite incrinato
+Cobbled Howlite Wall=Muro di ciottoli di howlite
+
+Ilvaite Wall=Muro di ilvaite
+Ilvaite Brick Wall=Muro di mattone di ilvaite
+Ilvaite Block Wall=Muro di blocco di ilvaite
+Cracked Ilvaite Brick Wall=Muro di mattone di ilvaite incrinato
+Cobbled Ilvaite Wall=Muro di ciottoli di ilvaite
+
+Jade Wall=Muro di giada
+Jade Brick Wall=Muro di mattone di giada
+Jade Block Wall=Muro di blocco di giada
+Cracked Jade Brick Wall=Muro di mattone di giada incrinato
+Cobbled Jade Wall=Muro di ciottoli di giada
+
+Red Jasper Wall=Muro di diaspro rosso
+Red Jasper Brick Wall=Muro di mattone di diaspro rosso
+Red Jasper Block Wall=Muro di blocco di diaspro rosso
+Cracked Red Jasper Brick Wall=Muro di mattone di diaspro rosso incrinato
+Cobbled Red Jasper Wall=Muro di ciottoli di diaspro rosso
+
+Kyanite Wall=Muro di cianite
+Kyanite Brick Wall=Muro di mattone di cianite
+Kyanite Block Wall=Muro di blocco di cianite
+Cracked Kyanite Brick Wall=Muro di mattone di cianite incrinato
+Cobbled Kyanite Wall=Muro di ciottoli di cianite
+
+Lapis Lazuli Wall=Muro di lapislazzuli
+Lapis Lazuli Brick Wall=Muro di mattone di lapislazzuli
+Lapis Lazuli Block Wall=Muro di blocco di lapislazzuli
+Cracked Lapis Lazuli Brick Wall=Muro di mattone di lapislazzuli incrinato
+
+Lepidolite Wall=Muro di lepidolite
+Lepidolite Brick Wall=Muro di mattone di lepidolite
+Lepidolite Block Wall=Muro di blocco di lepidolite
+Cracked Lepidolite Brick Wall=Muro di mattone di lepidolite incrinato
+Cobbled Lepidolite Wall=Muro di ciottoli di lepidolite
+
+Blue Limestone Wall=Muro di calcare blu
+Blue Limestone Brick Wall=Muro di mattone di calcare blu
+Blue Limestone Block Wall=Muro di blocco di calcare blu
+Cracked Blue Limestone Brick Wall=Muro di mattone di calcare blu incrinato
+Cobbled Blue Limestone Wall=Muro di ciottoli di calcare blu
+
+White Limestone Wall=Muro di calcare bianco
+White Limestone Brick Wall=Muro di mattone di calcare bianco
+White Limestone Block Wall=Muro di blocco di calcare bianco
+Cracked White Limestone Brick Wall=Muro di mattone di calcare bianco incrinato
+Cobbled White Limestone Wall=Muro di ciottoli di calcare bianco
+
+Marble Wall=Muro di marmo
+Marble Brick Wall=Muro di mattone di marmo
+Marble Block Wall=Muro di blocco di marmo
+Cracked Marble Brick Wall=Muro di mattone di marmo incrinato
+Cobbled Marble Wall=Muro di ciottoli di marmo
+
+Moonstone Wall=Muro di pietra di luna
+Moonstone Brick Wall=Muro di mattone di pietra di luna
+Moonstone Block Wall=Muro di blocco di pietra di luna
+Cracked Moonstone Brick Wall=Muro di mattone di pietra di luna incrinato
+
+Morion Quartz Wall=Muro di quarzo morione
+Morion Quartz Brick Wall=Muro di mattone di quarzo morione
+Morion Quartz Block Wall=Muro di blocco di quarzo morione
+Cracked Morion Quartz Brick Wall=Muro di mattone di quarzo morione incrinato
+
+Mudstone Wall=Muro di argillite
+Cobbled Mudstone Wall=Muro di ciottoli di argillite
+Mudstone Brick Wall=Muro di mattone di argillite
+Mudstone Block Wall=Muro di blocco di argillite
+Cracked Mudstone Brick Wall=Muro di mattone di argillite incrinato
+
+Prasiolite Wall=Muro di prasiolite
+Prasiolite Brick Wall=Muro di mattone di prasiolite
+Prasiolite Block Wall=Muro di blocco di prasiolite
+Cracked Prasiolite Brick Wall=Muro di mattone di prasiolite incrinato
+
+Pumice Wall=Muro di pomice
+Pumice Brick Wall=Muro di mattone di pomice
+Pumice Block Wall=Muro di blocco di pomice
+Cracked Pumice Brick Wall=Muro di mattone di pomice incrinato
+
+Pyrite Wall=Muro di pirite
+Pyrite Brick Wall=Muro di mattone di pirite
+Pyrite Block Wall=Muro di blocco di pirite
+Cracked Pyrite Brick Wall=Muro di mattone di pirite incrinato
+
+Quartz Wall=Muro di quarzo
+Quartz Brick Wall=Muro di mattone di quarzo
+Quartz Block Wall=Muro di blocco di quarzo
+Cracked Quartz Brick Wall=Muro di mattone di quarzo incrinato
+
+Rhodonite Wall=Muro di rodonite
+Rhodonite Brick Wall=Muro di mattone di rodonite
+Rhodonite Block Wall=Muro di blocco di rodonite
+Cracked Rhodonite Brick Wall=Muro di mattone di rodonite incrinato
+Cobbled Rhodonite Wall=Muro di ciottoli di rodonite
+
+Rose Quartz Wall=Muro di quarzo rosa
+Rose Quartz Brick Wall=Muro di mattone di quarzo rosa
+Rose Quartz Block Wall=Muro di blocco di quarzo rosa
+Cracked Rose Quartz Brick Wall=Muro di mattone di quarzo rosa incrinato
+
+Scoria Wall=Muro di scoria
+Scoria Brick Wall=Muro di mattone di scoria
+Scoria Block Wall=Muro di blocco di scoria
+Cracked Scoria Brick Wall=Muro di mattone di scoria incrinato
+Cobbled Scoria Wall=Muro di ciottoli di scoria
+
+Serpentine Wall=Muro di serpentino
+Cobbled Serpentine Wall=Muro di ciottoli di serpentino
+Serpentine Brick Wall=Muro di mattone di serpentino
+Serpentine Block Wall=Muro di blocco di serpentino
+Cracked Serpentine Brick Wall=Muro di mattone di serpentino incrinato
+
+Shale Wall=Muro di scisto argilloso
+Shale Brick Wall=Muro di mattone di scisto argilloso
+Shale Block Wall=Muro di blocco di scisto argilloso
+Cracked Shale Brick Wall=Muro di mattone di scisto argilloso incrinato
+Cobbled Shale Wall=Muro di ciottoli di scisto argilloso
+
+Slate Wall=Muro di ardesia
+Slate Brick Wall=Muro di mattone di ardesia
+Slate Block Wall=Muro di blocco di ardesia
+Cracked Slate Brick Wall=Muro di mattone di ardesia incrinato
+Cobbled Slate Wall=Muro di ciottoli di ardesia
+Slate Tile Wall=Muro di piastrella di ardesia
+
+Smokey Quartz Wall=Muro di quarzo affumicato
+Smokey Quartz Brick Wall=Muro di mattone di quarzo affumicato
+Smokey Quartz Block Wall=Muro di blocco di quarzo affumicato
+Cracked Smokey Quartz Brick Wall=Muro di mattone di quarzo affumicato incrinato
+
+Soapstone Wall=Muro di steatite
+Soapstone Brick Wall=Muro di mattone di steatite
+Soapstone Block Wall=Muro di blocco di steatite
+Cracked Soapstone Brick Wall=Muro di mattone di steatite incrinato
+
+Sodalite Wall=Muro di sodalite
+Cobbled Sodalite Wall=Muro di ciottoli di sodalite
+Sodalite Brick Wall=Muro di mattone di sodalite
+Sodalite Block Wall=Muro di blocco di sodalite
+Cracked Sodalite Brick Wall=Muro di mattone di sodalite incrinato
+
+Sugilite Wall=Muro di sugilite
+Sugilite Brick Wall=Muro di mattone di sugilite
+Sugilite Block Wall=Muro di blocco di sugilite
+Cracked Sugilite Brick Wall=Muro di mattone di sugilite incrinato
+Cobbled Sugilite Wall=Muro di ciottoli di sugilite
+
+Green Tourmaline Wall=Muro di tormalina verde
+Green Tourmaline Brick Wall=Muro di mattone di tormalina verde
+Green Tourmaline Block Wall=Muro di blocco di tormalina verde
+Cracked Green Tourmaline Brick Wall=Muro di mattone di tormalina verde incrinato
+
+Paraiba Tourmaline Wall=Muro di tormalina Paraíba
+Paraiba Tourmaline Brick Wall=Muro di mattone di tormalina Paraíba
+Paraiba Tourmaline Block Wall=Muro di blocco di tormalina Paraíba
+Cracked Paraiba Tourmaline Brick Wall=Muro di mattone di tormalina Paraíba incrinato
+
+Pink Tourmaline Wall=Muro di tormalina rosa
+Pink Tourmaline Brick Wall=Muro di mattone di tormalina rosa
+Pink Tourmaline Block Wall=Muro di blocco di tormalina rosa
+Cracked Pink Tourmaline Brick Wall=Muro di mattone di tormalina rosa incrinato
+
+Travertine Wall=Muro di travertino
+Cobbled Travertine Wall=Muro di ciottoli di travertino
+Travertine Brick Wall=Muro di mattone di travertino
+Travertine Block Wall=Muro di blocco di travertino
+Cracked Travertine Brick Wall=Muro di mattone di travertino incrinato
+
+Yellow Travertine Wall=Muro di travertino giallo
+Cobbled Yellow Travertine Wall=Muro di ciottoli di travertino giallo
+Yellow Travertine Brick Wall=Muro di mattone di travertino giallo
+Yellow Travertine Block Wall=Muro di blocco di travertino giallo
+Cracked Yellow Travertine Brick Wall=Muro di mattone di travertino giallo incrinato
+
+Beige Tuff Wall=Muro di tufo beige
+Cobbled Beige Tuff Wall=Muro di ciottoli di tufo beige
+Beige Tuff Block Wall=Muro di blocco di tufo beige
+Beige Tuff Brick Wall=Muro di mattone di tufo beige
+Cracked Beige Tuff Brick Wall=Muro di mattone di tufo beige incrinato
+
+Grey Tuff Wall=Muro di tufo grigio
+Cobbled Grey Tuff Wall=Muro di ciottoli di tufo grigio
+Grey Tuff Block Wall=Muro di blocco di tufo grigio
+Grey Tuff Brick Wall=Muro di mattone di tufo grigio
+Cracked Grey Tuff Brick Wall=Muro di mattone di tufo grigio incrinato
+
+Red Tuff Wall=Muro di tufo rosso
+Cobbled Red Tuff Wall=Muro di ciottoli di tufo rosso
+Red Tuff Block Wall=Muro di blocco di tufo rosso
+Red Tuff Brick Wall=Muro di mattone di tufo rosso
+Cracked Red Tuff Brick Wall=Muro di mattone di tufo rosso incrinato
+
+Turquoise Wall=Muro di turchese
+Turquoise Brick Wall=Muro di mattone di turchese
+Turquoise Block Wall=Muro di blocco di turchese
+Cracked Turquoise Brick Wall=Muro di mattone di turchese incrinato
+Cobbled Turquoise Wall=Muro di ciottoli di turchese
+
+Vivianite Wall=Muro di vivianite
+Vivianite Brick Wall=Muro di mattone di vivianite
+Vivianite Block Wall=Muro di blocco di vivianite
+Cracked Vivianite Brick Wall=Muro di mattone di vivianite incrinato
+
+### stairs.lua ###
+
+Aegirine Slab=Lastra di egirina
+
+Blue Agate Slab=Lastra di agata blu
+Gray Agate Slab=Lastra di agata grigia
+Green Agate Slab=Lastra di agata verde
+Moss Agate Slab=Lastra di agata muschiata
+Orange Agate Slab=Lastra di agata arancione
+Purple Agate Slab=Lastra di agata viola
+Red Agate Slab=Lastra di agata rossa
+
+Amazonite Slab=Lastra di amazzonite
+Cobbled Amazonite Slab=Lastra di ciottoli di amazzonite
+Amazonite Brick Slab=Lastra di mattone di amazzonite
+Amazonite Block Slab=Lastra di blocco di amazzonite
+Cracked Amazonite Brick Slab=Lastra di mattone di amazzonite incrinato
+
+Amber Slab=Lastra di ambra
+Amber Brick Slab=Lastra di mattone di ambra
+Amber Block Slab=Lastra di blocco di ambra
+Cracked Amber Brick Slab=Lastra di mattone di ambra incrinato
+
+Amethyst Slab=Lastra di ametista
+Amethyst Brick Slab=Lastra di mattone di ametista
+Amethyst Block Slab=Lastra di blocco di ametista
+Cracked Amethyst Brick Slab=Lastra di mattone di ametista incrinato
+
+Andesite Slab=Lastra di andesite
+Andesite Block Slab=Lastra di blocco di andesite
+Cobbled Andesite Slab=Lastra di ciottoli di andesite
+Andesite Brick Slab=Lastra di mattone di andesite
+Cracked Andesite Brick Slab=Lastra di mattone di andesite incrinato
+
+Basalt Slab=Lastra di basalto
+Basalt Block Slab=Lastra di blocco di basalto
+Basalt Brick Slab=Lastra di mattone di basalto
+Cracked Basalt Brick Slab=Lastra di mattone di basalto incrinato
+Cobbled Basalt Slab=Lastra di ciottoli di basalto
+Basalt Tile Slab=Lastra di piastrella di basalto
+
+Black Moonstone Slab=Lastra di pietra di luna nera
+Black Moonstone Brick Slab=Lastra di mattone di pietra di luna nera
+Black Moonstone Block Slab=Lastra di blocco di pietra di luna nera
+Cracked Black Moonstone Brick Slab=Lastra di mattone di pietra di luna nera incrinato
+
+Calcite Slab=Lastra di calcite
+Calcite Brick Slab=Lastra di mattone di calcite
+Calcite Block Slab=Lastra di blocco di calcite
+Cracked Calcite Brick Slab=Lastra di mattone di calcite incrinato
+
+Grey Calcite Slab=Lastra di calcite grigia
+Grey Calcite Brick Slab=Lastra di mattone di calcite grigia
+Grey Calcite Block Slab=Lastra di blocco di calcite grigia
+Cracked Grey Calcite Brick Slab=Lastra di mattone di calcite grigia incrinato
+
+Orange Calcite Slab=Lastra di calcite arancione
+Orange Calcite Brick Slab=Lastra di mattone di calcite arancione
+Orange Calcite Block Slab=Lastra di blocco di calcite arancione
+Cracked Orange Calcite Brick Slab=Lastra di mattone di calcite arancione incrinato
+
+Carnotite Slab=Lastra di carnotite
+Carnotite Brick Slab=Lastra di mattone di carnotite
+Carnotite Block Slab=Lastra di blocco di carnotite
+Cracked Carnotite Brick Slab=Lastra di mattone di carnotite incrinato
+Cobbled Carnotite Slab=Lastra di ciottoli di carnotite
+
+Celestine Slab=Lastra di celestina
+Celestine Brick Slab=Lastra di mattone di celestina
+Celestine Block Slab=Lastra di blocco di celestina
+Cracked Celestine Brick Slab=Lastra di mattone di celestina incrinato
+
+Chalcanthite Slab=Lastra di calcantite
+Chalcanthite Brick Slab=Lastra di mattone di calcantite
+Chalcanthite Block Slab=Lastra di blocco di calcantite
+Cracked Chalcanthite Brick Slab=Lastra di mattone di calcantite incrinato
+Cobbled Chalcanthite Slab=Lastra di ciottoli di calcantite
+
+Chrysoprase Slab=Lastra di crisoprasio
+Chrysoprase Brick Slab=Lastra di mattone di crisoprasio
+Chrysoprase Block Slab=Lastra di blocco di crisoprasio
+Cracked Chrysoprase Brick Slab=Lastra di mattone di crisoprasio incrinato
+
+Citrine Slab=Lastra di citrino
+Citrine Brick Slab=Lastra di mattone di citrino
+Citrine Block Slab=Lastra di blocco di citrino
+Cracked Citrine Brick Slab=Lastra di mattone di citrino incrinato
+
+Covellite Slab=Lastra di covellite
+Covellite Brick Slab=Lastra di mattone di covellite
+Covellite Block Slab=Lastra di blocco di covellite
+Cracked Covellite Brick Slab=Lastra di mattone di covellite incrinato
+Cobbled Covellite Slab=Lastra di ciottoli di covellite
+
+Crocoite Slab=Lastra di crocoite
+Crocoite Brick Slab=Lastra di mattone di crocoite
+Crocoite Block Slab=Lastra di blocco di crocoite
+Cracked Crocoite Brick Slab=Lastra di mattone di crocoite incrinato
+
+Diorite Slab=Lastra di diorite
+Diorite Brick Slab=Lastra di mattone di diorite
+Diorite Block Slab=Lastra di blocco di diorite
+Cracked Diorite Brick Slab=Lastra di mattone di diorite incrinato
+Cobbled Diorite Slab=Lastra di ciottoli di diorite
+
+Erythrite Slab=Lastra di eritrite
+Erythrite Brick Slab=Lastra di mattone di eritrite
+Erythrite Block Slab=Lastra di blocco di eritrite
+Cracked Erythrite Brick Slab=Lastra di mattone di eritrite incrinato
+
+Eudialite Slab=Lastra di eudialite
+Eudialite Brick Slab=Lastra di mattone di eudialite
+Eudialite Block Slab=Lastra di blocco di eudialite
+Cracked Eudialite Brick Slab=Lastra di mattone di eudialite incrinato
+
+Fluorite Slab=Lastra di fluorite
+Fluorite Brick Slab=Lastra di mattone di fluorite
+Fluorite Block Slab=Lastra di blocco di fluorite
+Cracked Fluorite Brick Slab=Lastra di mattone di fluorite incrinato
+
+Gabbro Slab=Lastra di gabbro
+Cobbled Gabbro Slab=Lastra di ciottoli di gabbro
+Gabbro Brick Slab=Lastra di mattone di gabbro
+Gabbro Block Slab=Lastra di blocco di gabbro
+Cracked Gabbro Brick Slab=Lastra di mattone di gabbro incrinato
+
+Galena Slab=Lastra di galena
+Galena Brick Slab=Lastra di mattone di galena
+Galena Block Slab=Lastra di blocco di galena
+Cracked Galena Brick Slab=Lastra di mattone di galena incrinato
+
+Geyserite Slab=Lastra di geyserite
+Geyserite Block Slab=Lastra di blocco di geyserite
+Cobbled Geyserite Slab=Lastra di ciottoli di geyserite
+Geyserite Brick Slab=Lastra di mattone di geyserite
+Cracked Geyserite Brick Slab=Lastra di mattone di geyserite incrinato
+
+Gneiss Slab=Lastra di gneiss
+Gneiss Block Slab=Lastra di blocco di gneiss
+Cobbled Gneiss Slab=Lastra di ciottoli di gneiss
+Gneiss Brick Slab=Lastra di mattone di gneiss
+Cracked Gneiss Brick Slab=Lastra di mattone di gneiss incrinato
+
+Black Granite Slab=Lastra di granito nero
+Black Granite Brick Slab=Lastra di mattone di granito nero
+Black Granite Block Slab=Lastra di blocco di granito nero
+Cracked Black Granite Brick Slab=Lastra di mattone di granito nero incrinato
+Cobbled Black Granite Slab=Lastra di ciottoli di granito nero
+
+Blue Granite Slab=Lastra di granito blu
+Blue Granite Brick Slab=Lastra di mattone di granito blu
+Blue Granite Block Slab=Lastra di blocco di granito blu
+Cracked Blue Granite Brick Slab=Lastra di mattone di granito blu incrinato
+Cobbled Blue Granite Slab=Lastra di ciottoli di granito blu
+
+Gray Granite Slab=Lastra di granito grigio
+Gray Granite Brick Slab=Lastra di mattone di granito grigio
+Gray Granite Block Slab=Lastra di blocco di granito grigio
+Cracked Gray Granite Brick Slab=Lastra di mattone di granito grigio incrinato
+Cobbled Gray Granite Slab=Lastra di ciottoli di granito grigio
+
+Green Granite Slab=Lastra di granito verde
+Green Granite Brick Slab=Lastra di mattone di granito verde
+Green Granite Block Slab=Lastra di blocco di granito verde
+Cracked Green Granite Brick Slab=Lastra di mattone di granito verde incrinato
+Cobbled Green Granite Slab=Lastra di ciottoli di granito verde
+
+Pink Granite Slab=Lastra di granito rosa
+Pink Granite Brick Slab=Lastra di mattone di granito rosa
+Pink Granite Block Slab=Lastra di blocco di granito rosa
+Cracked Pink Granite Brick Slab=Lastra di mattone di granito rosa incrinato
+Cobbled Pink Granite Slab=Lastra di ciottoli di granito rosa
+
+Red Granite Slab=Lastra di granito rosso
+Red Granite Brick Slab=Lastra di mattone di granito rosso
+Red Granite Block Slab=Lastra di blocco di granito rosso
+Cracked Red Granite Brick Slab=Lastra di mattone di granito rosso incrinato
+Cobbled Red Granite Slab=Lastra di ciottoli di granito rosso
+
+White Granite Slab=Lastra di granito bianco
+White Granite Brick Slab=Lastra di mattone di granito bianco
+White Granite Block Slab=Lastra di blocco di granito bianco
+Cracked White Granite Brick Slab=Lastra di mattone di granito bianco incrinato
+Cobbled White Granite Slab=Lastra di ciottoli di granito bianco
+
+Yellow Granite Slab=Lastra di granito giallo
+Yellow Granite Brick Slab=Lastra di mattone di granito giallo
+Yellow Granite Block Slab=Lastra di blocco di granito giallo
+Cracked Yellow Granite Brick Slab=Lastra di mattone di granito giallo incrinato
+Cobbled Yellow Granite Slab=Lastra di ciottoli di granito giallo
+
+Heliodor Slab=Lastra di eliodoro
+Heliodor Brick Slab=Lastra di mattone di eliodoro
+Heliodor Block Slab=Lastra di blocco di eliodoro
+Cracked Heliodor Brick Slab=Lastra di mattone di eliodoro incrinato
+
+Howlite Slab=Lastra di howlite
+Howlite Brick Slab=Lastra di mattone di howlite
+Howlite Block Slab=Lastra di blocco di howlite
+Cracked Howlite Brick Slab=Lastra di mattone di howlite incrinato
+Cobbled Howlite Slab=Lastra di ciottoli di howlite
+
+Ilvaite Slab=Lastra di ilvaite
+Ilvaite Brick Slab=Lastra di mattone di ilvaite
+Ilvaite Block Slab=Lastra di blocco di ilvaite
+Cracked Ilvaite Brick Slab=Lastra di mattone di ilvaite incrinato
+Cobbled Ilvaite Slab=Lastra di ciottoli di ilvaite
+
+Jade Slab=Lastra di giada
+Jade Brick Slab=Lastra di mattone di giada
+Jade Block Slab=Lastra di blocco di giada
+Cracked Jade Brick Slab=Lastra di mattone di giada incrinato
+Cobbled Jade Slab=Lastra di ciottoli di giada
+
+Red Jasper Slab=Lastra di diaspro rosso
+Red Jasper Brick Slab=Lastra di mattone di diaspro rosso
+Red Jasper Block Slab=Lastra di blocco di diaspro rosso
+Cracked Red Jasper Brick Slab=Lastra di mattone di diaspro rosso incrinato
+Cobbled Red Jasper Slab=Lastra di ciottoli di diaspro rosso
+
+Kyanite Slab=Lastra di cianite
+Kyanite Brick Slab=Lastra di mattone di cianite
+Kyanite Block Slab=Lastra di blocco di cianite
+Cracked Kyanite Brick Slab=Lastra di mattone di cianite incrinato
+Cobbled Kyanite Slab=Lastra di ciottoli di cianite
+
+Lapis Lazuli Slab=Lastra di lapislazzuli
+Lapis Lazuli Brick Slab=Lastra di mattone di lapislazzuli
+Lapis Lazuli Block Slab=Lastra di blocco di lapislazzuli
+Cracked Lapis Lazuli Brick Slab=Lastra di mattone di lapislazzuli incrinato
+
+Lepidolite Slab=Lastra di lepidolite
+Lepidolite Brick Slab=Lastra di mattone di lepidolite
+Lepidolite Block Slab=Lastra di blocco di lepidolite
+Cracked Lepidolite Brick Slab=Lastra di mattone di lepidolite incrinato
+Cobbled Lepidolite Slab=Lastra di ciottoli di lepidolite
+
+Blue Limestone Slab=Lastra di calcare blu
+Blue Limestone Brick Slab=Lastra di mattone di calcare blu
+Blue Limestone Block Slab=Lastra di blocco di calcare blu
+Cracked Blue Limestone Brick Slab=Lastra di mattone di calcare blu incrinato
+Cobbled Blue Limestone Slab=Lastra di ciottoli di calcare blu
+
+White Limestone Slab=Lastra di calcare bianco
+White Limestone Brick Slab=Lastra di mattone di calcare bianco
+White Limestone Block Slab=Lastra di blocco di calcare bianco
+Cracked White Limestone Brick Slab=Lastra di mattone di calcare bianco incrinato
+Cobbled White Limestone Slab=Lastra di ciottoli di calcare bianco
+
+Marble Slab=Lastra di marmo
+Marble Brick Slab=Lastra di mattone di marmo
+Marble Block Slab=Lastra di blocco di marmo
+Cracked Marble Brick Slab=Lastra di mattone di marmo incrinato
+Cobbled Marble Slab=Lastra di ciottoli di marmo
+
+Moonstone Slab=Lastra di pietra di luna
+Moonstone Brick Slab=Lastra di mattone di pietra di luna
+Moonstone Block Slab=Lastra di blocco di pietra di luna
+Cracked Moonstone Brick Slab=Lastra di mattone di pietra di luna incrinato
+
+Morion Quartz Slab=Lastra di quarzo morione
+Morion Quartz Brick Slab=Lastra di mattone di quarzo morione
+Morion Quartz Block Slab=Lastra di blocco di quarzo morione
+Cracked Morion Quartz Brick Slab=Lastra di mattone di quarzo morione incrinato
+
+Mudstone Slab=Lastra di argillite
+Cobbled Mudstone Slab=Lastra di ciottoli di argillite
+Mudstone Brick Slab=Lastra di mattone di argillite
+Mudstone Block Slab=Lastra di blocco di argillite
+Cracked Mudstone Brick Slab=Lastra di mattone di argillite incrinato
+
+Prasiolite Slab=Lastra di prasiolite
+Prasiolite Brick Slab=Lastra di mattone di prasiolite
+Prasiolite Block Slab=Lastra di blocco di prasiolite
+Cracked Prasiolite Brick Slab=Lastra di mattone di prasiolite incrinato
+
+Pumice Slab=Lastra di pomice
+Pumice Brick Slab=Lastra di mattone di pomice
+Pumice Block Slab=Lastra di blocco di pomice
+Cracked Pumice Brick Slab=Lastra di mattone di pomice incrinato
+
+Pyrite Slab=Lastra di pirite
+Pyrite Brick Slab=Lastra di mattone di pirite
+Pyrite Block Slab=Lastra di blocco di pirite
+Cracked Pyrite Brick Slab=Lastra di mattone di pirite incrinato
+
+Quartz Slab=Lastra di quarzo
+Quartz Brick Slab=Lastra di mattone di quarzo
+Quartz Block Slab=Lastra di blocco di quarzo
+Cracked Quartz Brick Slab=Lastra di mattone di quarzo incrinato
+
+Rhodonite Slab=Lastra di rodonite
+Rhodonite Brick Slab=Lastra di mattone di rodonite
+Rhodonite Block Slab=Lastra di blocco di rodonite
+Cracked Rhodonite Brick Slab=Lastra di mattone di rodonite incrinato
+Cobbled Rhodonite Slab=Lastra di ciottoli di rodonite
+
+Rose Quartz Slab=Lastra di quarzo rosa
+Rose Quartz Brick Slab=Lastra di mattone di quarzo rosa
+Rose Quartz Block Slab=Lastra di blocco di quarzo rosa
+Cracked Rose Quartz Brick Slab=Lastra di mattone di quarzo rosa incrinato
+
+Scoria Slab=Lastra di scoria
+Scoria Brick Slab=Lastra di mattone di scoria
+Scoria Block Slab=Lastra di blocco di scoria
+Cracked Scoria Brick Slab=Lastra di mattone di scoria incrinato
+Cobbled Scoria Slab=Lastra di ciottoli di scoria
+
+Serpentine Slab=Lastra di serpentino
+Cobbled Serpentine Slab=Lastra di ciottoli di serpentino
+Serpentine Brick Slab=Lastra di mattone di serpentino
+Serpentine Block Slab=Lastra di blocco di serpentino
+Cracked Serpentine Brick Slab=Lastra di mattone di serpentino incrinato
+
+Shale Slab=Lastra di scisto argilloso
+Shale Brick Slab=Lastra di mattone di scisto argilloso
+Shale Block Slab=Lastra di blocco di scisto argilloso
+Cracked Shale Brick Slab=Lastra di mattone di scisto argilloso incrinato
+Cobbled Shale Slab=Lastra di ciottoli di scisto argilloso
+
+Slate Slab=Lastra di ardesia
+Slate Brick Slab=Lastra di mattone di ardesia
+Slate Block Slab=Lastra di blocco di ardesia
+Cracked Slate Brick Slab=Lastra di mattone di ardesia incrinato
+Cobbled Slate Slab=Lastra di ciottoli di ardesia
+Slate Tile Slab=Lastra di piastrella di ardesia
+
+Smokey Quartz Slab=Lastra di quarzo affumicato
+Smokey Quartz Brick Slab=Lastra di mattone di quarzo affumicato
+Smokey Quartz Block Slab=Lastra di blocco di quarzo affumicato
+Cracked Smokey Quartz Brick Slab=Lastra di mattone di quarzo affumicato incrinato
+
+Soapstone Slab=Lastra di steatite
+Soapstone Brick Slab=Lastra di mattone di steatite
+Soapstone Block Slab=Lastra di blocco di steatite
+Cracked Soapstone Brick Slab=Lastra di mattone di steatite incrinato
+
+Sodalite Slab=Lastra di sodalite
+Cobbled Sodalite Slab=Lastra di ciottoli di sodalite
+Sodalite Brick Slab=Lastra di mattone di sodalite
+Sodalite Block Slab=Lastra di blocco di sodalite
+Cracked Sodalite Brick Slab=Lastra di mattone di sodalite incrinato
+
+Sugilite Slab=Lastra di sugilite
+Sugilite Brick Slab=Lastra di mattone di sugilite
+Sugilite Block Slab=Lastra di blocco di sugilite
+Cracked Sugilite Brick Slab=Lastra di mattone di sugilite incrinato
+Cobbled Sugilite Slab=Lastra di ciottoli di sugilite
+
+Green Tourmaline Slab=Lastra di tormalina verde
+Green Tourmaline Brick Slab=Lastra di mattone di tormalina verde
+Green Tourmaline Block Slab=Lastra di blocco di tormalina verde
+Cracked Green Tourmaline Brick Slab=Lastra di mattone di tormalina verde incrinato
+
+Paraiba Tourmaline Slab=Lastra di tormalina Paraíba
+Paraiba Tourmaline Brick Slab=Lastra di mattone di tormalina Paraíba
+Paraiba Tourmaline Block Slab=Lastra di blocco di tormalina Paraíba
+Cracked Paraiba Tourmaline Brick Slab=Lastra di mattone di tormalina Paraíba incrinato
+
+Pink Tourmaline Slab=Lastra di tormalina rosa
+Pink Tourmaline Brick Slab=Lastra di mattone di tormalina rosa
+Pink Tourmaline Block Slab=Lastra di blocco di tormalina rosa
+Cracked Pink Tourmaline Brick Slab=Lastra di mattone di tormalina rosa incrinato
+
+Travertine Slab=Lastra di travertino
+Cobbled Travertine Slab=Lastra di ciottoli di travertino
+Travertine Brick Slab=Lastra di mattone di travertino
+Travertine Block Slab=Lastra di blocco di travertino
+Cracked Travertine Brick Slab=Lastra di mattone di travertino incrinato
+
+Yellow Travertine Slab=Lastra di travertino giallo
+Cobbled Yellow Travertine Slab=Lastra di ciottoli di travertino giallo
+Yellow Travertine Brick Slab=Lastra di mattone di travertino giallo
+Yellow Travertine Block Slab=Lastra di blocco di travertino giallo
+Cracked Yellow Travertine Brick Slab=Lastra di mattone di travertino giallo incrinato
+
+Beige Tuff Slab=Lastra di tufo beige
+Cobbled Beige Tuff Slab=Lastra di ciottoli di tufo beige
+Beige Tuff Block Slab=Lastra di blocco di tufo beige
+Beige Tuff Brick Slab=Lastra di mattone di tufo beige
+Cracked Beige Tuff Brick Slab=Lastra di mattone di tufo beige incrinato
+
+Grey Tuff Slab=Lastra di tufo grigio
+Cobbled Grey Tuff Slab=Lastra di ciottoli di tufo grigio
+Grey Tuff Block Slab=Lastra di blocco di tufo grigio
+Grey Tuff Brick Slab=Lastra di mattone di tufo grigio
+Cracked Grey Tuff Brick Slab=Lastra di mattone di tufo grigio incrinato
+
+Red Tuff Slab=Lastra di tufo rosso
+Cobbled Red Tuff Slab=Lastra di ciottoli di tufo rosso
+Red Tuff Block Slab=Lastra di blocco di tufo rosso
+Red Tuff Brick Slab=Lastra di mattone di tufo rosso
+Cracked Red Tuff Brick Slab=Lastra di mattone di tufo rosso incrinato
+
+Turquoise Slab=Lastra di turchese
+Turquoise Brick Slab=Lastra di mattone di turchese
+Turquoise Block Slab=Lastra di blocco di turchese
+Cracked Turquoise Brick Slab=Lastra di mattone di turchese incrinato
+Cobbled Turquoise Slab=Lastra di ciottoli di turchese
+
+Vivianite Slab=Lastra di vivianite
+Vivianite Brick Slab=Lastra di mattone di vivianite
+Vivianite Block Slab=Lastra di blocco di vivianite
+Cracked Vivianite Brick Slab=Lastra di mattone di vivianite incrinato
+
+
+
+Aegirine Stair=Scala di egirina
+
+Blue Agate Stair=Scala di agata blu
+Gray Agate Stair=Scala di agata grigia
+Green Agate Stair=Scala di agata verde
+Moss Agate Stair=Scala di agata muschiata
+Orange Agate Stair=Scala di agata arancione
+Purple Agate Stair=Scala di agata viola
+Red Agate Stair=Scala di agata rossa
+
+Amazonite Stair=Scala di amazzonite
+Cobbled Amazonite Stair=Scala di ciottoli di amazzonite
+Amazonite Brick Stair=Scala di mattone di amazzonite
+Amazonite Block Stair=Scala di blocco di amazzonite
+Cracked Amazonite Brick Stair=Scala di mattone di amazzonite incrinato
+
+Amber Stair=Scala di ambra
+Amber Brick Stair=Scala di mattone di ambra
+Amber Block Stair=Scala di blocco di ambra
+Cracked Amber Brick Stair=Scala di mattone di ambra incrinato
+
+Amethyst Stair=Scala di ametista
+Amethyst Brick Stair=Scala di mattone di ametista
+Amethyst Block Stair=Scala di blocco di ametista
+Cracked Amethyst Brick Stair=Scala di mattone di ametista incrinato
+
+Andesite Stair=Scala di andesite
+Andesite Block Stair=Scala di blocco di andesite
+Cobbled Andesite Stair=Scala di ciottoli di andesite
+Andesite Brick Stair=Scala di mattone di andesite
+Cracked Andesite Brick Stair=Scala di mattone di andesite incrinato
+
+Basalt Stair=Scala di basalto
+Basalt Block Stair=Scala di blocco di basalto
+Basalt Brick Stair=Scala di mattone di basalto
+Cracked Basalt Brick Stair=Scala di mattone di basalto incrinato
+Cobbled Basalt Stair=Scala di ciottoli di basalto
+Basalt Tile Stair=Scala di piastrella di basalto
+
+Black Moonstone Stair=Scala di pietra di luna nera
+Black Moonstone Brick Stair=Scala di mattone di pietra di luna nera
+Black Moonstone Block Stair=Scala di blocco di pietra di luna nera
+Cracked Black Moonstone Brick Stair=Scala di mattone di pietra di luna nera incrinato
+
+Calcite Stair=Scala di calcite
+Calcite Brick Stair=Scala di mattone di calcite
+Calcite Block Stair=Scala di blocco di calcite
+Cracked Calcite Brick Stair=Scala di mattone di calcite incrinato
+
+Grey Calcite Stair=Scala di calcite grigia
+Grey Calcite Brick Stair=Scala di mattone di calcite grigia
+Grey Calcite Block Stair=Scala di blocco di calcite grigia
+Cracked Grey Calcite Brick Stair=Scala di mattone di calcite grigia incrinato
+
+Orange Calcite Stair=Scala di calcite arancione
+Orange Calcite Brick Stair=Scala di mattone di calcite arancione
+Orange Calcite Block Stair=Scala di blocco di calcite arancione
+Cracked Orange Calcite Brick Stair=Scala di mattone di calcite arancione incrinato
+
+Carnotite Stair=Scala di carnotite
+Carnotite Brick Stair=Scala di mattone di carnotite
+Carnotite Block Stair=Scala di blocco di carnotite
+Cracked Carnotite Brick Stair=Scala di mattone di carnotite incrinato
+Cobbled Carnotite Stair=Scala di ciottoli di carnotite
+
+Celestine Stair=Scala di celestina
+Celestine Brick Stair=Scala di mattone di celestina
+Celestine Block Stair=Scala di blocco di celestina
+Cracked Celestine Brick Stair=Scala di mattone di celestina incrinato
+
+Chalcanthite Stair=Scala di calcantite
+Chalcanthite Brick Stair=Scala di mattone di calcantite
+Chalcanthite Block Stair=Scala di blocco di calcantite
+Cracked Chalcanthite Brick Stair=Scala di mattone di calcantite incrinato
+Cobbled Chalcanthite Stair=Scala di ciottoli di calcantite
+
+Chrysoprase Stair=Scala di crisoprasio
+Chrysoprase Brick Stair=Scala di mattone di crisoprasio
+Chrysoprase Block Stair=Scala di blocco di crisoprasio
+Cracked Chrysoprase Brick Stair=Scala di mattone di crisoprasio incrinato
+
+Citrine Stair=Scala di citrino
+Citrine Brick Stair=Scala di mattone di citrino
+Citrine Block Stair=Scala di blocco di citrino
+Cracked Citrine Brick Stair=Scala di mattone di citrino incrinato
+
+Covellite Stair=Scala di covellite
+Covellite Brick Stair=Scala di mattone di covellite
+Covellite Block Stair=Scala di blocco di covellite
+Cracked Covellite Brick Stair=Scala di mattone di covellite incrinato
+Cobbled Covellite Stair=Scala di ciottoli di covellite
+
+Crocoite Stair=Scala di crocoite
+Crocoite Brick Stair=Scala di mattone di crocoite
+Crocoite Block Stair=Scala di blocco di crocoite
+Cracked Crocoite Brick Stair=Scala di mattone di crocoite incrinato
+
+Diorite Stair=Scala di diorite
+Diorite Brick Stair=Scala di mattone di diorite
+Diorite Block Stair=Scala di blocco di diorite
+Cracked Diorite Brick Stair=Scala di mattone di diorite incrinato
+Cobbled Diorite Stair=Scala di ciottoli di diorite
+
+Erythrite Stair=Scala di eritrite
+Erythrite Brick Stair=Scala di mattone di eritrite
+Erythrite Block Stair=Scala di blocco di eritrite
+Cracked Erythrite Brick Stair=Scala di mattone di eritrite incrinato
+
+Eudialite Stair=Scala di eudialite
+Eudialite Brick Stair=Scala di mattone di eudialite
+Eudialite Block Stair=Scala di blocco di eudialite
+Cracked Eudialite Brick Stair=Scala di mattone di eudialite incrinato
+
+Fluorite Stair=Scala di fluorite
+Fluorite Brick Stair=Scala di mattone di fluorite
+Fluorite Block Stair=Scala di blocco di fluorite
+Cracked Fluorite Brick Stair=Scala di mattone di fluorite incrinato
+
+Gabbro Stair=Scala di gabbro
+Cobbled Gabbro Stair=Scala di ciottoli di gabbro
+Gabbro Brick Stair=Scala di mattone di gabbro
+Gabbro Block Stair=Scala di blocco di gabbro
+Cracked Gabbro Brick Stair=Scala di mattone di gabbro incrinato
+
+Galena Stair=Scala di galena
+Galena Brick Stair=Scala di mattone di galena
+Galena Block Stair=Scala di blocco di galena
+Cracked Galena Brick Stair=Scala di mattone di galena incrinato
+
+Geyserite Stair=Scala di geyserite
+Geyserite Block Stair=Scala di blocco di geyserite
+Cobbled Geyserite Stair=Scala di ciottoli di geyserite
+Geyserite Brick Stair=Scala di mattone di geyserite
+Cracked Geyserite Brick Stair=Scala di mattone di geyserite incrinato
+
+Gneiss Stair=Scala di gneiss
+Gneiss Block Stair=Scala di blocco di gneiss
+Cobbled Gneiss Stair=Scala di ciottoli di gneiss
+Gneiss Brick Stair=Scala di mattone di gneiss
+Cracked Gneiss Brick Stair=Scala di mattone di gneiss incrinato
+
+Black Granite Stair=Scala di granito nero
+Black Granite Brick Stair=Scala di mattone di granito nero
+Black Granite Block Stair=Scala di blocco di granito nero
+Cracked Black Granite Brick Stair=Scala di mattone di granito nero incrinato
+Cobbled Black Granite Stair=Scala di ciottoli di granito nero
+
+Blue Granite Stair=Scala di granito blu
+Blue Granite Brick Stair=Scala di mattone di granito blu
+Blue Granite Block Stair=Scala di blocco di granito blu
+Cracked Blue Granite Brick Stair=Scala di mattone di granito blu incrinato
+Cobbled Blue Granite Stair=Scala di ciottoli di granito blu
+
+Gray Granite Stair=Scala di granito grigio
+Gray Granite Brick Stair=Scala di mattone di granito grigio
+Gray Granite Block Stair=Scala di blocco di granito grigio
+Cracked Gray Granite Brick Stair=Scala di mattone di granito grigio incrinato
+Cobbled Gray Granite Stair=Scala di ciottoli di granito grigio
+
+Green Granite Stair=Scala di granito verde
+Green Granite Brick Stair=Scala di mattone di granito verde
+Green Granite Block Stair=Scala di blocco di granito verde
+Cracked Green Granite Brick Stair=Scala di mattone di granito verde incrinato
+Cobbled Green Granite Stair=Scala di ciottoli di granito verde
+
+Pink Granite Stair=Scala di granito rosa
+Pink Granite Brick Stair=Scala di mattone di granito rosa
+Pink Granite Block Stair=Scala di blocco di granito rosa
+Cracked Pink Granite Brick Stair=Scala di mattone di granito rosa incrinato
+Cobbled Pink Granite Stair=Scala di ciottoli di granito rosa
+
+Red Granite Stair=Scala di granito rosso
+Red Granite Brick Stair=Scala di mattone di granito rosso
+Red Granite Block Stair=Scala di blocco di granito rosso
+Cracked Red Granite Brick Stair=Scala di mattone di granito rosso incrinato
+Cobbled Red Granite Stair=Scala di ciottoli di granito rosso
+
+White Granite Stair=Scala di granito bianco
+White Granite Brick Stair=Scala di mattone di granito bianco
+White Granite Block Stair=Scala di blocco di granito bianco
+Cracked White Granite Brick Stair=Scala di mattone di granito bianco incrinato
+Cobbled White Granite Stair=Scala di ciottoli di granito bianco
+
+Yellow Granite Stair=Scala di granito giallo
+Yellow Granite Brick Stair=Scala di mattone di granito giallo
+Yellow Granite Block Stair=Scala di blocco di granito giallo
+Cracked Yellow Granite Brick Stair=Scala di mattone di granito giallo incrinato
+Cobbled Yellow Granite Stair=Scala di ciottoli di granito giallo
+
+Heliodor Stair=Scala di eliodoro
+Heliodor Brick Stair=Scala di mattone di eliodoro
+Heliodor Block Stair=Scala di blocco di eliodoro
+Cracked Heliodor Brick Stair=Scala di mattone di eliodoro incrinato
+
+Howlite Stair=Scala di howlite
+Howlite Brick Stair=Scala di mattone di howlite
+Howlite Block Stair=Scala di blocco di howlite
+Cracked Howlite Brick Stair=Scala di mattone di howlite incrinato
+Cobbled Howlite Stair=Scala di ciottoli di howlite
+
+Ilvaite Stair=Scala di ilvaite
+Ilvaite Brick Stair=Scala di mattone di ilvaite
+Ilvaite Block Stair=Scala di blocco di ilvaite
+Cracked Ilvaite Brick Stair=Scala di mattone di ilvaite incrinato
+Cobbled Ilvaite Stair=Scala di ciottoli di ilvaite
+
+Jade Stair=Scala di giada
+Jade Brick Stair=Scala di mattone di giada
+Jade Block Stair=Scala di blocco di giada
+Cracked Jade Brick Stair=Scala di mattone di giada incrinato
+Cobbled Jade Stair=Scala di ciottoli di giada
+
+Red Jasper Stair=Scala di diaspro rosso
+Red Jasper Brick Stair=Scala di mattone di diaspro rosso
+Red Jasper Block Stair=Scala di blocco di diaspro rosso
+Cracked Red Jasper Brick Stair=Scala di mattone di diaspro rosso incrinato
+Cobbled Red Jasper Stair=Scala di ciottoli di diaspro rosso
+
+Kyanite Stair=Scala di cianite
+Kyanite Brick Stair=Scala di mattone di cianite
+Kyanite Block Stair=Scala di blocco di cianite
+Cracked Kyanite Brick Stair=Scala di mattone di cianite incrinato
+Cobbled Kyanite Stair=Scala di ciottoli di cianite
+
+Lapis Lazuli Stair=Scala di lapislazzuli
+Lapis Lazuli Brick Stair=Scala di mattone di lapislazzuli
+Lapis Lazuli Block Stair=Scala di blocco di lapislazzuli
+Cracked Lapis Lazuli Brick Stair=Scala di mattone di lapislazzuli incrinato
+
+Lepidolite Stair=Scala di lepidolite
+Lepidolite Brick Stair=Scala di mattone di lepidolite
+Lepidolite Block Stair=Scala di blocco di lepidolite
+Cracked Lepidolite Brick Stair=Scala di mattone di lepidolite incrinato
+Cobbled Lepidolite Stair=Scala di ciottoli di lepidolite
+
+Blue Limestone Stair=Scala di calcare blu
+Blue Limestone Brick Stair=Scala di mattone di calcare blu
+Blue Limestone Block Stair=Scala di blocco di calcare blu
+Cracked Blue Limestone Brick Stair=Scala di mattone di calcare blu incrinato
+Cobbled Blue Limestone Stair=Scala di ciottoli di calcare blu
+
+White Limestone Stair=Scala di calcare bianco
+White Limestone Brick Stair=Scala di mattone di calcare bianco
+White Limestone Block Stair=Scala di blocco di calcare bianco
+Cracked White Limestone Brick Stair=Scala di mattone di calcare bianco incrinato
+Cobbled White Limestone Stair=Scala di ciottoli di calcare bianco
+
+Marble Stair=Scala di marmo
+Marble Brick Stair=Scala di mattone di marmo
+Marble Block Stair=Scala di blocco di marmo
+Cracked Marble Brick Stair=Scala di mattone di marmo incrinato
+Cobbled Marble Stair=Scala di ciottoli di marmo
+
+Moonstone Stair=Scala di pietra di luna
+Moonstone Brick Stair=Scala di mattone di pietra di luna
+Moonstone Block Stair=Scala di blocco di pietra di luna
+Cracked Moonstone Brick Stair=Scala di mattone di pietra di luna incrinato
+
+Morion Quartz Stair=Scala di quarzo morione
+Morion Quartz Brick Stair=Scala di mattone di quarzo morione
+Morion Quartz Block Stair=Scala di blocco di quarzo morione
+Cracked Morion Quartz Brick Stair=Scala di mattone di quarzo morione incrinato
+
+Mudstone Stair=Scala di argillite
+Cobbled Mudstone Stair=Scala di ciottoli di argillite
+Mudstone Brick Stair=Scala di mattone di argillite
+Mudstone Block Stair=Scala di blocco di argillite
+Cracked Mudstone Brick Stair=Scala di mattone di argillite incrinato
+
+Prasiolite Stair=Scala di prasiolite
+Prasiolite Brick Stair=Scala di mattone di prasiolite
+Prasiolite Block Stair=Scala di blocco di prasiolite
+Cracked Prasiolite Brick Stair=Scala di mattone di prasiolite incrinato
+
+Pumice Stair=Scala di pomice
+Pumice Brick Stair=Scala di mattone di pomice
+Pumice Block Stair=Scala di blocco di pomice
+Cracked Pumice Brick Stair=Scala di mattone di pomice incrinato
+
+Pyrite Stair=Scala di pirite
+Pyrite Brick Stair=Scala di mattone di pirite
+Pyrite Block Stair=Scala di blocco di pirite
+Cracked Pyrite Brick Stair=Scala di mattone di pirite incrinato
+
+Quartz Stair=Scala di quarzo
+Quartz Brick Stair=Scala di mattone di quarzo
+Quartz Block Stair=Scala di blocco di quarzo
+Cracked Quartz Brick Stair=Scala di mattone di quarzo incrinato
+
+Rhodonite Stair=Scala di rodonite
+Rhodonite Brick Stair=Scala di mattone di rodonite
+Rhodonite Block Stair=Scala di blocco di rodonite
+Cracked Rhodonite Brick Stair=Scala di mattone di rodonite incrinato
+Cobbled Rhodonite Stair=Scala di ciottoli di rodonite
+
+Rose Quartz Stair=Scala di quarzo rosa
+Rose Quartz Brick Stair=Scala di mattone di quarzo rosa
+Rose Quartz Block Stair=Scala di blocco di quarzo rosa
+Cracked Rose Quartz Brick Stair=Scala di mattone di quarzo rosa incrinato
+
+Scoria Stair=Scala di scoria
+Scoria Brick Stair=Scala di mattone di scoria
+Scoria Block Stair=Scala di blocco di scoria
+Cracked Scoria Brick Stair=Scala di mattone di scoria incrinato
+Cobbled Scoria Stair=Scala di ciottoli di scoria
+
+Serpentine Stair=Scala di serpentino
+Cobbled Serpentine Stair=Scala di ciottoli di serpentino
+Serpentine Brick Stair=Scala di mattone di serpentino
+Serpentine Block Stair=Scala di blocco di serpentino
+Cracked Serpentine Brick Stair=Scala di mattone di serpentino incrinato
+
+Shale Stair=Scala di scisto argilloso
+Shale Brick Stair=Scala di mattone di scisto argilloso
+Shale Block Stair=Scala di blocco di scisto argilloso
+Cracked Shale Brick Stair=Scala di mattone di scisto argilloso incrinato
+Cobbled Shale Stair=Scala di ciottoli di scisto argilloso
+
+Slate Stair=Scala di ardesia
+Slate Brick Stair=Scala di mattone di ardesia
+Slate Block Stair=Scala di blocco di ardesia
+Cracked Slate Brick Stair=Scala di mattone di ardesia incrinato
+Cobbled Slate Stair=Scala di ciottoli di ardesia
+Slate Tile Stair=Scala di piastrella di ardesia
+
+Smokey Quartz Stair=Scala di quarzo affumicato
+Smokey Quartz Brick Stair=Scala di mattone di quarzo affumicato
+Smokey Quartz Block Stair=Scala di blocco di quarzo affumicato
+Cracked Smokey Quartz Brick Stair=Scala di mattone di quarzo affumicato incrinato
+
+Soapstone Stair=Scala di steatite
+Soapstone Brick Stair=Scala di mattone di steatite
+Soapstone Block Stair=Scala di blocco di steatite
+Cracked Soapstone Brick Stair=Scala di mattone di steatite incrinato
+
+Sodalite Stair=Scala di sodalite
+Cobbled Sodalite Stair=Scala di ciottoli di sodalite
+Sodalite Brick Stair=Scala di mattone di sodalite
+Sodalite Block Stair=Scala di blocco di sodalite
+Cracked Sodalite Brick Stair=Scala di mattone di sodalite incrinato
+
+Sugilite Stair=Scala di sugilite
+Sugilite Brick Stair=Scala di mattone di sugilite
+Sugilite Block Stair=Scala di blocco di sugilite
+Cracked Sugilite Brick Stair=Scala di mattone di sugilite incrinato
+Cobbled Sugilite Stair=Scala di ciottoli di sugilite
+
+Green Tourmaline Stair=Scala di tormalina verde
+Green Tourmaline Brick Stair=Scala di mattone di tormalina verde
+Green Tourmaline Block Stair=Scala di blocco di tormalina verde
+Cracked Green Tourmaline Brick Stair=Scala di mattone di tormalina verde incrinato
+
+Paraiba Tourmaline Stair=Scala di tormalina Paraíba
+Paraiba Tourmaline Brick Stair=Scala di mattone di tormalina Paraíba
+Paraiba Tourmaline Block Stair=Scala di blocco di tormalina Paraíba
+Cracked Paraiba Tourmaline Brick Stair=Scala di mattone di tormalina Paraíba incrinato
+
+Pink Tourmaline Stair=Scala di tormalina rosa
+Pink Tourmaline Brick Stair=Scala di mattone di tormalina rosa
+Pink Tourmaline Block Stair=Scala di blocco di tormalina rosa
+Cracked Pink Tourmaline Brick Stair=Scala di mattone di tormalina rosa incrinato
+
+Travertine Stair=Scala di travertino
+Cobbled Travertine Stair=Scala di ciottoli di travertino
+Travertine Brick Stair=Scala di mattone di travertino
+Travertine Block Stair=Scala di blocco di travertino
+Cracked Travertine Brick Stair=Scala di mattone di travertino incrinato
+
+Yellow Travertine Stair=Scala di travertino giallo
+Cobbled Yellow Travertine Stair=Scala di ciottoli di travertino giallo
+Yellow Travertine Brick Stair=Scala di mattone di travertino giallo
+Yellow Travertine Block Stair=Scala di blocco di travertino giallo
+Cracked Yellow Travertine Brick Stair=Scala di mattone di travertino giallo incrinato
+
+Beige Tuff Stair=Scala di tufo beige
+Beige Tuff Brick Stair=Scala di mattone di tufo beige
+Beige Tuff Block Stair=Scala di blocco di tufo beige
+Cracked Beige Tuff Brick Stair=Scala di mattone di tufo beige incrinato
+Cobbled Beige Tuff Stair=Scala di ciottoli di tufo beige
+
+Grey Tuff Stair=Scala di tufo grigio
+Grey Tuff Brick Stair=Scala di mattone di tufo grigio
+Grey Tuff Block Stair=Scala di blocco di tufo grigio
+Cracked Grey Tuff Brick Stair=Scala di mattone di tufo grigio incrinato
+Cobbled Grey Tuff Stair=Scala di ciottoli di tufo grigio
+
+Red Tuff Stair=Scala di tufo rosso
+Red Tuff Brick Stair=Scala di mattone di tufo rosso
+Red Tuff Block Stair=Scala di blocco di tufo rosso
+Cracked Red Tuff Brick Stair=Scala di mattone di tufo rosso incrinato
+Cobbled Red Tuff Stair=Scala di ciottoli di tufo rosso
+
+Turquoise Stair=Scala di turchese
+Turquoise Brick Stair=Scala di mattone di turchese
+Turquoise Block Stair=Scala di blocco di turchese
+Cracked Turquoise Brick Stair=Scala di mattone di turchese incrinato
+Cobbled Turquoise Stair=Scala di ciottoli di turchese
+
+Vivianite Stair=Scala di vivianite
+Vivianite Brick Stair=Scala di mattone di vivianite
+Vivianite Block Stair=Scala di blocco di vivianite
+Cracked Vivianite Brick Stair=Scala di mattone di vivianite incrinato
+
+
+
+Inner Aegirine Stair=Scala di egirina interna
+
+Inner Blue Agate Stair=Scala di agata blu interna
+Inner Gray Agate Stair=Scala di agata grigia interna
+Inner Green Agate Stair=Scala di agata verde interna
+Inner Moss Agate Stair=Scala di agata muschiata interna
+Inner Orange Agate Stair=Scala di agata arancione interna
+Inner Purple Agate Stair=Scala di agata viola interna
+Inner Red Agate Stair=Scala di agata rossa interna
+
+Inner Amazonite Stair=Scala di amazzonite interna
+Inner Cobbled Amazonite Stair=Scala di ciottoli di amazzonite interna
+Inner Amazonite Brick Stair=Scala di mattone di amazzonite interna
+Inner Amazonite Block Stair=Scala di blocco di amazzonite interna
+Inner Cracked Amazonite Brick Stair=Scala di mattone di amazzonite incrinato interna
+
+Inner Amber Stair=Scala di ambra interna
+Inner Amber Brick Stair=Scala di mattone di ambra interna
+Inner Amber Block Stair=Scala di blocco di ambra interna
+Inner Cracked Amber Brick Stair=Scala di mattone di ambra incrinato interna
+
+Inner Amethyst Stair=Scala di ametista interna
+Inner Amethyst Brick Stair=Scala di mattone di ametista interna
+Inner Amethyst Block Stair=Scala di blocco di ametista interna
+Inner Cracked Amethyst Brick Stair=Scala di mattone di ametista incrinato interna
+
+Inner Andesite Stair=Scala di andesite interna
+Inner Andesite Block Stair=Scala di blocco di andesite interna
+Inner Andesite Brick Stair=Scala di mattone di andesite interna
+Inner Cracked Andesite Brick Stair=Scala di mattone di andesite incrinato interna
+Inner Cobbled Andesite Stair=Scala di ciottoli di andesite interna
+
+Inner Basalt Stair=Scala di basalto interna
+Inner Basalt Block Stair=Scala di blocco di basalto interna
+Inner Basalt Brick Stair=Scala di mattone di basalto interna
+Inner Cracked Basalt Brick Stair=Scala di mattone di basalto incrinato interna
+Inner Cobbled Basalt Stair=Scala di ciottoli di basalto interna
+Inner Basalt Tile Stair=Scala di piastrella di basalto interna
+
+Inner Black Moonstone Stair=Scala di pietra di luna nera interna
+Inner Black Moonstone Brick Stair=Scala di mattone di pietra di luna nera interna
+Inner Black Moonstone Block Stair=Scala di blocco di pietra di luna nera interna
+Inner Cracked Black Moonstone Brick Stair=Scala di mattone di pietra di luna nera incrinato interna
+
+Inner Calcite Stair=Scala di calcite interna
+Inner Calcite Brick Stair=Scala di mattone di calcite interna
+Inner Calcite Block Stair=Scala di blocco di calcite interna
+Inner Cracked Calcite Brick Stair=Scala di mattone di calcite incrinato interna
+
+Inner Grey Calcite Stair=Scala di calcite grigia interna
+Inner Grey Calcite Brick Stair=Scala di mattone di calcite grigia interna
+Inner Grey Calcite Block Stair=Scala di blocco di calcite grigia interna
+Inner Cracked Grey Calcite Brick Stair=Scala di mattone di calcite grigia incrinato interna
+
+Inner Orange Calcite Stair=Scala di calcite arancione interna
+Inner Orange Calcite Brick Stair=Scala di mattone di calcite arancione interna
+Inner Orange Calcite Block Stair=Scala di blocco di calcite arancione interna
+Inner Cracked Orange Calcite Brick Stair=Scala di mattone di calcite arancione incrinato interna
+
+Inner Carnotite Stair=Scala di carnotite interna
+Inner Carnotite Brick Stair=Scala di mattone di carnotite interna
+Inner Carnotite Block Stair=Scala di blocco di carnotite interna
+Inner Cracked Carnotite Brick Stair=Scala di mattone di carnotite incrinato interna
+Inner Cobbled Carnotite Stair=Scala di ciottoli di carnotite interna
+
+Inner Celestine Stair=Scala di celestina interna
+Inner Celestine Brick Stair=Scala di mattone di celestina interna
+Inner Celestine Block Stair=Scala di blocco di celestina interna
+Inner Cracked Celestine Brick Stair=Scala di mattone di celestina incrinato interna
+
+Inner Chalcanthite Stair=Scala di calcantite interna
+Inner Chalcanthite Brick Stair=Scala di mattone di calcantite interna
+Inner Chalcanthite Block Stair=Scala di blocco di calcantite interna
+Inner Cracked Chalcanthite Brick Stair=Scala di mattone di calcantite incrinato interna
+Inner Cobbled Chalcanthite Stair=Scala di ciottoli di calcantite interna
+
+Inner Chrysoprase Stair=Scala di crisoprasio interna
+Inner Chrysoprase Brick Stair=Scala di mattone di crisoprasio interna
+Inner Chrysoprase Block Stair=Scala di blocco di crisoprasio interna
+Inner Cracked Chrysoprase Brick Stair=Scala di mattone di crisoprasio incrinato interna
+
+Inner Citrine Stair=Scala di citrino interna
+Inner Citrine Brick Stair=Scala di mattone di citrino interna
+Inner Citrine Block Stair=Scala di blocco di citrino interna
+Inner Cracked Citrine Brick Stair=Scala di mattone di citrino incrinato interna
+
+Inner Covellite Stair=Scala di covellite interna
+Inner Covellite Brick Stair=Scala di mattone di covellite interna
+Inner Covellite Block Stair=Scala di blocco di covellite interna
+Inner Cracked Covellite Brick Stair=Scala di mattone di covellite incrinato interna
+Inner Cobbled Covellite Stair=Scala di ciottoli di covellite interna
+
+Inner Crocoite Stair=Scala di crocoite interna
+Inner Crocoite Brick Stair=Scala di mattone di crocoite interna
+Inner Crocoite Block Stair=Scala di blocco di crocoite interna
+Inner Cracked Crocoite Brick Stair=Scala di mattone di crocoite incrinato interna
+
+Inner Diorite Stair=Scala di diorite interna
+Inner Diorite Brick Stair=Scala di mattone di diorite interna
+Inner Diorite Block Stair=Scala di blocco di diorite interna
+Inner Cracked Diorite Brick Stair=Scala di mattone di diorite incrinato interna
+Inner Cobbled Diorite Stair=Scala di ciottoli di diorite interna
+
+Inner Erythrite Stair=Scala di eritrite interna
+Inner Erythrite Brick Stair=Scala di mattone di eritrite interna
+Inner Erythrite Block Stair=Scala di blocco di eritrite interna
+Inner Cracked Erythrite Brick Stair=Scala di mattone di eritrite incrinato interna
+
+Inner Eudialite Stair=Scala di eudialite interna
+Inner Eudialite Brick Stair=Scala di mattone di eudialite interna
+Inner Eudialite Block Stair=Scala di blocco di eudialite interna
+Inner Cracked Eudialite Brick Stair=Scala di mattone di eudialite incrinato interna
+
+Inner Fluorite Stair=Scala di fluorite interna
+Inner Fluorite Brick Stair=Scala di mattone di fluorite interna
+Inner Fluorite Block Stair=Scala di blocco di fluorite interna
+Inner Cracked Fluorite Brick Stair=Scala di mattone di fluorite incrinato interna
+
+Inner Gabbro Stair=Scala di gabbro interna
+Inner Cobbled Gabbro Stair=Scala di ciottoli di gabbro interna
+Inner Gabbro Brick Stair=Scala di mattone di gabbro interna
+Inner Gabbro Block Stair=Scala di blocco di gabbro interna
+Inner Cracked Gabbro Brick Stair=Scala di mattone di gabbro incrinato interna
+
+Inner Galena Stair=Scala di galena interna
+Inner Galena Brick Stair=Scala di mattone di galena interna
+Inner Galena Block Stair=Scala di blocco di galena interna
+Inner Cracked Galena Brick Stair=Scala di mattone di galena incrinato interna
+
+Inner Geyserite Stair=Scala di geyserite interna
+Inner Geyserite Block Stair=Scala di blocco di geyserite interna
+Inner Cobbled Geyserite Stair=Scala di ciottoli di geyserite interna
+Inner Geyserite Brick Stair=Scala di mattone di geyserite interna
+Inner Cracked Geyserite Brick Stair=Scala di mattone di geyserite incrinato interna
+
+Inner Gneiss Stair=Scala di gneiss interna
+Inner Gneiss Block Stair=Scala di blocco di gneiss interna
+Inner Cobbled Gneiss Stair=Scala di ciottoli di gneiss interna
+Inner Gneiss Brick Stair=Scala di mattone di gneiss interna
+Inner Cracked Gneiss Brick Stair=Scala di mattone di gneiss incrinato interna
+
+Inner Black Granite Stair=Scala di granito nero interna
+Inner Black Granite Brick Stair=Scala di mattone di granito nero interna
+Inner Black Granite Block Stair=Scala di blocco di granito nero interna
+Inner Cracked Black Granite Brick Stair=Scala di mattone di granito nero incrinato interna
+Inner Cobbled Black Granite Stair=Scala di ciottoli di granito nero interna
+
+Inner Blue Granite Stair=Scala di granito blu interna
+Inner Blue Granite Brick Stair=Scala di mattone di granito blu interna
+Inner Blue Granite Block Stair=Scala di blocco di granito blu interna
+Inner Cracked Blue Granite Brick Stair=Scala di mattone di granito blu incrinato interna
+Inner Cobbled Blue Granite Stair=Scala di ciottoli di granito blu interna
+
+Inner Gray Granite Stair=Scala di granito grigio interna
+Inner Gray Granite Brick Stair=Scala di mattone di granito grigio interna
+Inner Gray Granite Block Stair=Scala di blocco di granito grigio interna
+Inner Cracked Gray Granite Brick Stair=Scala di mattone di granito grigio incrinato interna
+Inner Cobbled Gray Granite Stair=Scala di ciottoli di granito grigio interna
+
+Inner Green Granite Stair=Scala di granito verde interna
+Inner Green Granite Brick Stair=Scala di mattone di granito verde interna
+Inner Green Granite Block Stair=Scala di blocco di granito verde interna
+Inner Cracked Green Granite Brick Stair=Scala di mattone di granito verde incrinato interna
+Inner Cobbled Green Granite Stair=Scala di ciottoli di granito verde interna
+
+Inner Pink Granite Stair=Scala di granito rosa interna
+Inner Pink Granite Brick Stair=Scala di mattone di granito rosa interna
+Inner Pink Granite Block Stair=Scala di blocco di granito rosa interna
+Inner Cracked Pink Granite Brick Stair=Scala di mattone di granito rosa incrinato interna
+Inner Cobbled Pink Granite Stair=Scala di ciottoli di granito rosa interna
+
+Inner Red Granite Stair=Scala di granito rosso interna
+Inner Red Granite Brick Stair=Scala di mattone di granito rosso interna
+Inner Red Granite Block Stair=Scala di blocco di granito rosso interna
+Inner Cracked Red Granite Brick Stair=Scala di mattone di granito rosso incrinato interna
+Inner Cobbled Red Granite Stair=Scala di ciottoli di granito rosso interna
+
+Inner White Granite Stair=Scala di granito bianco interna
+Inner White Granite Brick Stair=Scala di mattone di granito bianco interna
+Inner White Granite Block Stair=Scala di blocco di granito bianco interna
+Inner Cracked White Granite Brick Stair=Scala di mattone di granito bianco incrinato interna
+Inner Cobbled White Granite Stair=Scala di ciottoli di granito bianco interna
+
+Inner Yellow Granite Stair=Scala di granito giallo interna
+Inner Yellow Granite Brick Stair=Scala di mattone di granito giallo interna
+Inner Yellow Granite Block Stair=Scala di blocco di granito giallo interna
+Inner Cracked Yellow Granite Brick Stair=Scala di mattone di granito giallo incrinato interna
+Inner Cobbled Yellow Granite Stair=Scala di ciottoli di granito giallo interna
+
+Inner Heliodor Stair=Scala di eliodoro interna
+Inner Heliodor Brick Stair=Scala di mattone di eliodoro interna
+Inner Heliodor Block Stair=Scala di blocco di eliodoro interna
+Inner Cracked Heliodor Brick Stair=Scala di mattone di eliodoro incrinato interna
+
+Inner Howlite Stair=Scala di howlite interna
+Inner Howlite Brick Stair=Scala di mattone di howlite interna
+Inner Howlite Block Stair=Scala di blocco di howlite interna
+Inner Cracked Howlite Brick Stair=Scala di mattone di howlite incrinato interna
+Inner Cobbled Howlite Stair=Scala di ciottoli di howlite interna
+
+Inner Ilvaite Stair=Scala di ilvaite interna
+Inner Ilvaite Brick Stair=Scala di mattone di ilvaite interna
+Inner Ilvaite Block Stair=Scala di blocco di ilvaite interna
+Inner Cracked Ilvaite Brick Stair=Scala di mattone di ilvaite incrinato interna
+Inner Cobbled Ilvaite Stair=Scala di ciottoli di ilvaite interna
+
+Inner Jade Stair=Scala di giada interna
+Inner Jade Brick Stair=Scala di mattone di giada interna
+Inner Jade Block Stair=Scala di blocco di giada interna
+Inner Cracked Jade Brick Stair=Scala di mattone di giada incrinato interna
+Inner Cobbled Jade Stair=Scala di ciottoli di giada interna
+
+Inner Red Jasper Stair=Scala di diaspro rosso interna
+Inner Red Jasper Brick Stair=Scala di mattone di diaspro rosso interna
+Inner Red Jasper Block Stair=Scala di blocco di diaspro rosso interna
+Inner Cracked Red Jasper Brick Stair=Scala di mattone di diaspro rosso incrinato interna
+Inner Cobbled Red Jasper Stair=Scala di ciottoli di diaspro rosso interna
+
+Inner Kyanite Stair=Scala di cianite interna
+Inner Kyanite Brick Stair=Scala di mattone di cianite interna
+Inner Kyanite Block Stair=Scala di blocco di cianite interna
+Inner Cracked Kyanite Brick Stair=Scala di mattone di cianite incrinato interna
+Inner Cobbled Kyanite Stair=Scala di ciottoli di cianite interna
+
+Inner Lapis Lazuli Stair=Scala di lapislazzuli interna
+Inner Lapis Lazuli Brick Stair=Scala di mattone di lapislazzuli interna
+Inner Lapis Lazuli Block Stair=Scala di blocco di lapislazzuli interna
+Inner Cracked Lapis Lazuli Brick Stair=Scala di mattone di lapislazzuli incrinato interna
+
+Inner Lepidolite Stair=Scala di lepidolite interna
+Inner Lepidolite Brick Stair=Scala di mattone di lepidolite interna
+Inner Lepidolite Block Stair=Scala di blocco di lepidolite interna
+Inner Cracked Lepidolite Brick Stair=Scala di mattone di lepidolite incrinato interna
+Inner Cobbled Lepidolite Stair=Scala di ciottoli di lepidolite interna
+
+Inner Blue Limestone Stair=Scala di calcare blu interna
+Inner Blue Limestone Brick Stair=Scala di mattone di calcare blu interna
+Inner Blue Limestone Block Stair=Scala di blocco di calcare blu interna
+Inner Cracked Blue Limestone Brick Stair=Scala di mattone di calcare blu incrinato interna
+Inner Cobbled Blue Limestone Stair=Scala di ciottoli di calcare blu interna
+
+Inner White Limestone Stair=Scala di calcare bianco interna
+Inner White Limestone Brick Stair=Scala di mattone di calcare bianco interna
+Inner White Limestone Block Stair=Scala di blocco di calcare bianco interna
+Inner Cracked White Limestone Brick Stair=Scala di mattone di calcare bianco incrinato interna
+Inner Cobbled White Limestone Stair=Scala di ciottoli di calcare bianco interna
+
+Inner Marble Stair=Scala di marmo interna
+Inner Marble Brick Stair=Scala di mattone di marmo interna
+Inner Marble Block Stair=Scala di blocco di marmo interna
+Inner Cracked Marble Brick Stair=Scala di mattone di marmo incrinato interna
+Inner Cobbled Marble Stair=Scala di ciottoli di marmo interna
+
+Inner Moonstone Stair=Scala di pietra di luna interna
+Inner Moonstone Brick Stair=Scala di mattone di pietra di luna interna
+Inner Moonstone Block Stair=Scala di blocco di pietra di luna interna
+Inner Cracked Moonstone Brick Stair=Scala di mattone di pietra di luna incrinato interna
+
+Inner Morion Quartz Stair=Scala di quarzo morione interna
+Inner Morion Quartz Brick Stair=Scala di mattone di quarzo morione interna
+Inner Morion Quartz Block Stair=Scala di blocco di quarzo morione interna
+Inner Cracked Morion Quartz Brick Stair=Scala di mattone di quarzo morione incrinato interna
+
+Inner Mudstone Stair=Scala di argillite interna
+Inner Cobbled Mudstone Stair=Scala di ciottoli di argillite interna
+Inner Mudstone Brick Stair=Scala di mattone di argillite interna
+Inner Mudstone Block Stair=Scala di blocco di argillite interna
+Inner Cracked Mudstone Brick Stair=Scala di mattone di argillite incrinato interna
+
+Inner Prasiolite Stair=Scala di prasiolite interna
+Inner Prasiolite Brick Stair=Scala di mattone di prasiolite interna
+Inner Prasiolite Block Stair=Scala di blocco di prasiolite interna
+Inner Cracked Prasiolite Brick Stair=Scala di mattone di prasiolite incrinato interna
+
+Inner Pumice Stair=Scala di pomice interna
+Inner Pumice Brick Stair=Scala di mattone di pomice interna
+Inner Pumice Block Stair=Scala di blocco di pomice interna
+Inner Cracked Pumice Brick Stair=Scala di mattone di pomice incrinato interna
+
+Inner Pyrite Stair=Scala di pirite interna
+Inner Pyrite Brick Stair=Scala di mattone di pirite interna
+Inner Pyrite Block Stair=Scala di blocco di pirite interna
+Inner Cracked Pyrite Brick Stair=Scala di mattone di pirite incrinato interna
+
+Inner Quartz Stair=Scala di quarzo interna
+Inner Quartz Brick Stair=Scala di mattone di quarzo interna
+Inner Quartz Block Stair=Scala di blocco di quarzo interna
+Inner Cracked Quartz Brick Stair=Scala di mattone di quarzo incrinato interna
+
+Inner Rhodonite Stair=Scala di rodonite interna
+Inner Rhodonite Brick Stair=Scala di mattone di rodonite interna
+Inner Rhodonite Block Stair=Scala di blocco di rodonite interna
+Inner Cracked Rhodonite Brick Stair=Scala di mattone di rodonite incrinato interna
+Inner Cobbled Rhodonite Stair=Scala di ciottoli di rodonite interna
+
+Inner Rose Quartz Stair=Scala di quarzo rosa interna
+Inner Rose Quartz Brick Stair=Scala di mattone di quarzo rosa interna
+Inner Rose Quartz Block Stair=Scala di blocco di quarzo rosa interna
+Inner Cracked Rose Quartz Brick Stair=Scala di mattone di quarzo rosa incrinato interna
+
+Inner Scoria Stair=Scala di scoria interna
+Inner Scoria Brick Stair=Scala di mattone di scoria interna
+Inner Scoria Block Stair=Scala di blocco di scoria interna
+Inner Cracked Scoria Brick Stair=Scala di mattone di scoria incrinato interna
+Inner Cobbled Scoria Stair=Scala di ciottoli di scoria interna
+
+Inner Serpentine Stair=Scala di serpentino interna
+Inner Cobbled Serpentine Stair=Scala di ciottoli di serpentino interna
+Inner Serpentine Brick Stair=Scala di mattone di serpentino interna
+Inner Serpentine Block Stair=Scala di blocco di serpentino interna
+Inner Cracked Serpentine Brick Stair=Scala di mattone di serpentino incrinato interna
+
+Inner Shale Stair=Scala di scisto argilloso interna
+Inner Shale Brick Stair=Scala di mattone di scisto argilloso interna
+Inner Shale Block Stair=Scala di blocco di scisto argilloso interna
+Inner Cracked Shale Brick Stair=Scala di mattone di scisto argilloso incrinato interna
+Inner Cobbled Shale Stair=Scala di ciottoli di scisto argilloso interna
+
+Inner Slate Stair=Scala di ardesia interna
+Inner Slate Brick Stair=Scala di mattone di ardesia interna
+Inner Slate Block Stair=Scala di blocco di ardesia interna
+Inner Cracked Slate Brick Stair=Scala di mattone di ardesia incrinato interna
+Inner Cobbled Slate Stair=Scala di ciottoli di ardesia interna
+Inner Slate Tile Stair=Scala di piastrella di ardesia interna
+
+Inner Smokey Quartz Stair=Scala di quarzo affumicato interna
+Inner Smokey Quartz Brick Stair=Scala di mattone di quarzo affumicato interna
+Inner Smokey Quartz Block Stair=Scala di blocco di quarzo affumicato interna
+Inner Cracked Smokey Quartz Brick Stair=Scala di mattone di quarzo affumicato incrinato interna
+
+Inner Soapstone Stair=Scala di steatite interna
+Inner Soapstone Brick Stair=Scala di mattone di steatite interna
+Inner Soapstone Block Stair=Scala di blocco di steatite interna
+Inner Cracked Soapstone Brick Stair=Scala di mattone di steatite incrinato interna
+
+Inner Sodalite Stair=Scala di sodalite interna
+Inner Cobbled Sodalite Stair=Scala di ciottoli di sodalite interna
+Inner Sodalite Brick Stair=Scala di mattone di sodalite interna
+Inner Sodalite Block Stair=Scala di blocco di sodalite interna
+Inner Cracked Sodalite Brick Stair=Scala di mattone di sodalite incrinato interna
+
+Inner Sugilite Stair=Scala di sugilite interna
+Inner Sugilite Brick Stair=Scala di mattone di sugilite interna
+Inner Sugilite Block Stair=Scala di blocco di sugilite interna
+Inner Cracked Sugilite Brick Stair=Scala di mattone di sugilite incrinato interna
+Inner Cobbled Sugilite Stair=Scala di ciottoli di sugilite interna
+
+Inner Green Tourmaline Stair=Scala di tormalina verde interna
+Inner Green Tourmaline Brick Stair=Scala di mattone di tormalina verde interna
+Inner Green Tourmaline Block Stair=Scala di blocco di tormalina verde interna
+Inner Cracked Green Tourmaline Brick Stair=Scala di mattone di tormalina verde incrinato interna
+
+Inner Paraiba Tourmaline Stair=Scala di tormalina Paraíba interna
+Inner Paraiba Tourmaline Brick Stair=Scala di mattone di tormalina Paraíba interna
+Inner Paraiba Tourmaline Block Stair=Scala di blocco di tormalina Paraíba interna
+Inner Cracked Paraiba Tourmaline Brick Stair=Scala di mattone di tormalina Paraíba incrinato interna
+
+Inner Pink Tourmaline Stair=Scala di tormalina rosa interna
+Inner Pink Tourmaline Brick Stair=Scala di mattone di tormalina rosa interna
+Inner Pink Tourmaline Block Stair=Scala di blocco di tormalina rosa interna
+Inner Cracked Pink Tourmaline Brick Stair=Scala di mattone di tormalina rosa incrinato interna
+
+Inner Travertine Stair=Scala di travertino interna
+Inner Cobbled Travertine Stair=Scala di ciottoli di travertino interna
+Inner Travertine Brick Stair=Scala di mattone di travertino interna
+Inner Travertine Block Stair=Scala di blocco di travertino interna
+Inner Cracked Travertine Brick Stair=Scala di mattone di travertino incrinato interna
+
+Inner Yellow Travertine Stair=Scala di travertino giallo interna
+Inner Cobbled Yellow Travertine Stair=Scala di ciottoli di travertino giallo interna
+Inner Yellow Travertine Brick Stair=Scala di mattone di travertino giallo interna
+Inner Yellow Travertine Block Stair=Scala di blocco di travertino giallo interna
+Inner Cracked Yellow Travertine Brick Stair=Scala di mattone di travertino giallo incrinato interna
+
+Inner Beige Tuff Stair=Scala di tufo beige interna
+Inner Cobbled Beige Tuff Stair=Scala di ciottoli di tufo beige interna
+Inner Beige Tuff Brick Stair=Scala di mattone di tufo beige interna
+Inner Beige Tuff Block Stair=Scala di blocco di tufo beige interna
+Inner Cracked Beige Tuff Brick Stair=Scala di mattone di tufo beige incrinato interna
+
+Inner Grey Tuff Stair=Scala di tufo grigio interna
+Inner Cobbled Grey Tuff Stair=Scala di ciottoli di tufo grigio interna
+Inner Grey Tuff Brick Stair=Scala di mattone di tufo grigio interna
+Inner Grey Tuff Block Stair=Scala di blocco di tufo grigio interna
+Inner Cracked Grey Tuff Brick Stair=Scala di mattone di tufo grigio incrinato interna
+
+Inner Red Tuff Stair=Scala di tufo rosso interna
+Inner Cobbled Red Tuff Stair=Scala di ciottoli di tufo rosso interna
+Inner Red Tuff Brick Stair=Scala di mattone di tufo rosso interna
+Inner Red Tuff Block Stair=Scala di blocco di tufo rosso interna
+Inner Cracked Red Tuff Brick Stair=Scala di mattone di tufo rosso incrinato interna
+
+Inner Turquoise Stair=Scala di turchese interna
+Inner Turquoise Brick Stair=Scala di mattone di turchese interna
+Inner Turquoise Block Stair=Scala di blocco di turchese interna
+Inner Cracked Turquoise Brick Stair=Scala di mattone di turchese incrinato interna
+Inner Cobbled Turquoise Stair=Scala di ciottoli di turchese interna
+
+Inner Vivianite Stair=Scala di vivianite interna
+Inner Vivianite Brick Stair=Scala di mattone di vivianite interna
+Inner Vivianite Block Stair=Scala di blocco di vivianite interna
+Inner Cracked Vivianite Brick Stair=Scala di mattone di vivianite incrinato interna
+
+
+
+Outer Aegirine Stair=Scala di egirina esterna
+
+Outer Blue Agate Stair=Scala di agata blu esterna
+Outer Gray Agate Stair=Scala di agata grigia esterna
+Outer Green Agate Stair=Scala di agata verde esterna
+Outer Moss Agate Stair=Scala di agata muschiata esterna
+Outer Orange Agate Stair=Scala di agata arancione esterna
+Outer Purple Agate Stair=Scala di agata viola esterna
+Outer Red Agate Stair=Scala di agata rossa esterna
+
+Outer Amazonite Stair=Scala di amazzonite esterna
+Outer Cobbled Amazonite Stair=Scala di ciottoli di amazzonite esterna
+Outer Amazonite Brick Stair=Scala di mattone di amazzonite esterna
+Outer Amazonite Block Stair=Scala di blocco di amazzonite esterna
+Outer Cracked Amazonite Brick Stair=Scala di mattone di amazzonite incrinato esterna
+
+Outer Amber Stair=Scala di ambra esterna
+Outer Amber Brick Stair=Scala di mattone di ambra esterna
+Outer Amber Block Stair=Scala di blocco di ambra esterna
+Outer Cracked Amber Brick Stair=Scala di mattone di ambra incrinato esterna
+
+Outer Amethyst Stair=Scala di ametista esterna
+Outer Amethyst Brick Stair=Scala di mattone di ametista esterna
+Outer Amethyst Block Stair=Scala di blocco di ametista esterna
+Outer Cracked Amethyst Brick Stair=Scala di mattone di ametista incrinato esterna
+
+Outer Andesite Stair=Scala di andesite esterna
+Outer Andesite Block Stair=Scala di blocco di andesite esterna
+Outer Andesite Brick Stair=Scala di mattone di andesite esterna
+Outer Cracked Andesite Brick Stair=Scala di mattone di andesite incrinato esterna
+Outer Cobbled Andesite Stair=Scala di ciottoli di andesite esterna
+
+Outer Basalt Stair=Scala di basalto esterna
+Outer Basalt Block Stair=Scala di blocco di basalto esterna
+Outer Basalt Brick Stair=Scala di mattone di basalto esterna
+Outer Cracked Basalt Brick Stair=Scala di mattone di basalto incrinato esterna
+Outer Cobbled Basalt Stair=Scala di ciottoli di basalto esterna
+Outer Basalt Tile Stair=Scala di piastrella di basalto esterna
+
+Outer Black Moonstone Stair=Scala di pietra di luna nera esterna
+Outer Black Moonstone Brick Stair=Scala di mattone di pietra di luna nera esterna
+Outer Black Moonstone Block Stair=Scala di blocco di pietra di luna nera esterna
+Outer Cracked Black Moonstone Brick Stair=Scala di mattone di pietra di luna nera incrinato esterna
+
+Outer Calcite Stair=Scala di calcite esterna
+Outer Calcite Brick Stair=Scala di mattone di calcite esterna
+Outer Calcite Block Stair=Scala di blocco di calcite esterna
+Outer Cracked Calcite Brick Stair=Scala di mattone di calcite incrinato esterna
+
+Outer Grey Calcite Stair=Scala di calcite grigia esterna
+Outer Grey Calcite Brick Stair=Scala di mattone di calcite grigia esterna
+Outer Grey Calcite Block Stair=Scala di blocco di calcite grigia esterna
+Outer Cracked Grey Calcite Brick Stair=Scala di mattone di calcite grigia incrinato esterna
+
+Outer Orange Calcite Stair=Scala di calcite arancione esterna
+Outer Orange Calcite Brick Stair=Scala di mattone di calcite arancione esterna
+Outer Orange Calcite Block Stair=Scala di blocco di calcite arancione esterna
+Outer Cracked Orange Calcite Brick Stair=Scala di mattone di calcite arancione incrinato esterna
+
+Outer Carnotite Stair=Scala di carnotite esterna
+Outer Carnotite Brick Stair=Scala di mattone di carnotite esterna
+Outer Carnotite Block Stair=Scala di blocco di carnotite esterna
+Outer Cracked Carnotite Brick Stair=Scala di mattone di carnotite incrinato esterna
+Outer Cobbled Carnotite Stair=Scala di ciottoli di carnotite esterna
+
+Outer Celestine Stair=Scala di celestina esterna
+Outer Celestine Brick Stair=Scala di mattone di celestina esterna
+Outer Celestine Block Stair=Scala di blocco di celestina esterna
+Outer Cracked Celestine Brick Stair=Scala di mattone di celestina incrinato esterna
+
+Outer Chalcanthite Stair=Scala di calcantite esterna
+Outer Chalcanthite Brick Stair=Scala di mattone di calcantite esterna
+Outer Chalcanthite Block Stair=Scala di blocco di calcantite esterna
+Outer Cracked Chalcanthite Brick Stair=Scala di mattone di calcantite incrinato esterna
+Outer Cobbled Chalcanthite Stair=Scala di ciottoli di calcantite esterna
+
+Outer Chrysoprase Stair=Scala di crisoprasio esterna
+Outer Chrysoprase Brick Stair=Scala di mattone di crisoprasio esterna
+Outer Chrysoprase Block Stair=Scala di blocco di crisoprasio esterna
+Outer Cracked Chrysoprase Brick Stair=Scala di mattone di crisoprasio incrinato esterna
+
+Outer Citrine Stair=Scala di citrino esterna
+Outer Citrine Brick Stair=Scala di mattone di citrino esterna
+Outer Citrine Block Stair=Scala di blocco di citrino esterna
+Outer Cracked Citrine Brick Stair=Scala di mattone di citrino incrinato esterna
+
+Outer Covellite Stair=Scala di covellite esterna
+Outer Covellite Brick Stair=Scala di mattone di covellite esterna
+Outer Covellite Block Stair=Scala di blocco di covellite esterna
+Outer Cracked Covellite Brick Stair=Scala di mattone di covellite incrinato esterna
+Outer Cobbled Covellite Stair=Scala di ciottoli di covellite esterna
+
+Outer Crocoite Stair=Scala di crocoite esterna
+Outer Crocoite Brick Stair=Scala di mattone di crocoite esterna
+Outer Crocoite Block Stair=Scala di blocco di crocoite esterna
+Outer Cracked Crocoite Brick Stair=Scala di mattone di crocoite incrinato esterna
+
+Outer Diorite Stair=Scala di diorite esterna
+Outer Diorite Brick Stair=Scala di mattone di diorite esterna
+Outer Diorite Block Stair=Scala di blocco di diorite esterna
+Outer Cracked Diorite Brick Stair=Scala di mattone di diorite incrinato esterna
+Outer Cobbled Diorite Stair=Scala di ciottoli di diorite esterna
+
+Outer Erythrite Stair=Scala di eritrite esterna
+Outer Erythrite Brick Stair=Scala di mattone di eritrite esterna
+Outer Erythrite Block Stair=Scala di blocco di eritrite esterna
+Outer Cracked Erythrite Brick Stair=Scala di mattone di eritrite incrinato esterna
+
+Outer Eudialite Stair=Scala di eudialite esterna
+Outer Eudialite Brick Stair=Scala di mattone di eudialite esterna
+Outer Eudialite Block Stair=Scala di blocco di eudialite esterna
+Outer Cracked Eudialite Brick Stair=Scala di mattone di eudialite incrinato esterna
+
+Outer Fluorite Stair=Scala di fluorite esterna
+Outer Fluorite Brick Stair=Scala di mattone di fluorite esterna
+Outer Fluorite Block Stair=Scala di blocco di fluorite esterna
+Outer Cracked Fluorite Brick Stair=Scala di mattone di fluorite incrinato esterna
+
+Outer Gabbro Stair=Scala di gabbro esterna
+Outer Cobbled Gabbro Stair=Scala di ciottoli di gabbro esterna
+Outer Gabbro Brick Stair=Scala di mattone di gabbro esterna
+Outer Gabbro Block Stair=Scala di blocco di gabbro esterna
+Outer Cracked Gabbro Brick Stair=Scala di mattone di gabbro incrinato esterna
+
+Outer Galena Stair=Scala di galena esterna
+Outer Galena Brick Stair=Scala di mattone di galena esterna
+Outer Galena Block Stair=Scala di blocco di galena esterna
+Outer Cracked Galena Brick Stair=Scala di mattone di galena incrinato esterna
+
+Outer Geyserite Stair=Scala di geyserite esterna
+Outer Geyserite Block Stair=Scala di blocco di geyserite esterna
+Outer Cobbled Geyserite Stair=Scala di ciottoli di geyserite esterna
+Outer Geyserite Brick Stair=Scala di mattone di geyserite esterna
+Outer Cracked Geyserite Brick Stair=Scala di mattone di geyserite incrinato esterna
+
+Outer Gneiss Stair=Scala di gneiss esterna
+Outer Gneiss Block Stair=Scala di blocco di gneiss esterna
+Outer Cobbled Gneiss Stair=Scala di ciottoli di gneiss esterna
+Outer Gneiss Brick Stair=Scala di mattone di gneiss esterna
+Outer Cracked Gneiss Brick Stair=Scala di mattone di gneiss incrinato esterna
+
+Outer Black Granite Stair=Scala di granito nero esterna
+Outer Black Granite Brick Stair=Scala di mattone di granito nero esterna
+Outer Black Granite Block Stair=Scala di blocco di granito nero esterna
+Outer Cracked Black Granite Brick Stair=Scala di mattone di granito nero incrinato esterna
+Outer Cobbled Black Granite Stair=Scala di ciottoli di granito nero esterna
+
+Outer Blue Granite Stair=Scala di granito blu esterna
+Outer Blue Granite Brick Stair=Scala di mattone di granito blu esterna
+Outer Blue Granite Block Stair=Scala di blocco di granito blu esterna
+Outer Cracked Blue Granite Brick Stair=Scala di mattone di granito blu incrinato esterna
+Outer Cobbled Blue Granite Stair=Scala di ciottoli di granito blu esterna
+
+Outer Gray Granite Stair=Scala di granito grigio esterna
+Outer Gray Granite Brick Stair=Scala di mattone di granito grigio esterna
+Outer Gray Granite Block Stair=Scala di blocco di granito grigio esterna
+Outer Cracked Gray Granite Brick Stair=Scala di mattone di granito grigio incrinato esterna
+Outer Cobbled Gray Granite Stair=Scala di ciottoli di granito grigio esterna
+
+Outer Green Granite Stair=Scala di granito verde esterna
+Outer Green Granite Brick Stair=Scala di mattone di granito verde esterna
+Outer Green Granite Block Stair=Scala di blocco di granito verde esterna
+Outer Cracked Green Granite Brick Stair=Scala di mattone di granito verde incrinato esterna
+Outer Cobbled Green Granite Stair=Scala di ciottoli di granito verde esterna
+
+Outer Pink Granite Stair=Scala di granito rosa esterna
+Outer Pink Granite Brick Stair=Scala di mattone di granito rosa esterna
+Outer Pink Granite Block Stair=Scala di blocco di granito rosa esterna
+Outer Cracked Pink Granite Brick Stair=Scala di mattone di granito rosa incrinato esterna
+Outer Cobbled Pink Granite Stair=Scala di ciottoli di granito rosa esterna
+
+Outer Red Granite Stair=Scala di granito rosso esterna
+Outer Red Granite Brick Stair=Scala di mattone di granito rosso esterna
+Outer Red Granite Block Stair=Scala di blocco di granito rosso esterna
+Outer Cracked Red Granite Brick Stair=Scala di mattone di granito rosso incrinato esterna
+Outer Cobbled Red Granite Stair=Scala di ciottoli di granito rosso esterna
+
+Outer White Granite Stair=Scala di granito bianco esterna
+Outer White Granite Brick Stair=Scala di mattone di granito bianco esterna
+Outer White Granite Block Stair=Scala di blocco di granito bianco esterna
+Outer Cracked White Granite Brick Stair=Scala di mattone di granito bianco incrinato esterna
+Outer Cobbled White Granite Stair=Scala di ciottoli di granito bianco esterna
+
+Outer Yellow Granite Stair=Scala di granito giallo esterna
+Outer Yellow Granite Brick Stair=Scala di mattone di granito giallo esterna
+Outer Yellow Granite Block Stair=Scala di blocco di granito giallo esterna
+Outer Cracked Yellow Granite Brick Stair=Scala di mattone di granito giallo incrinato esterna
+Outer Cobbled Yellow Granite Stair=Scala di ciottoli di granito giallo esterna
+
+Outer Heliodor Stair=Scala di eliodoro esterna
+Outer Heliodor Brick Stair=Scala di mattone di eliodoro esterna
+Outer Heliodor Block Stair=Scala di blocco di eliodoro esterna
+Outer Cracked Heliodor Brick Stair=Scala di mattone di eliodoro incrinato esterna
+
+Outer Howlite Stair=Scala di howlite esterna
+Outer Howlite Brick Stair=Scala di mattone di howlite esterna
+Outer Howlite Block Stair=Scala di blocco di howlite esterna
+Outer Cracked Howlite Brick Stair=Scala di mattone di howlite incrinato esterna
+Outer Cobbled Howlite Stair=Scala di ciottoli di howlite esterna
+
+Outer Ilvaite Stair=Scala di ilvaite esterna
+Outer Ilvaite Brick Stair=Scala di mattone di ilvaite esterna
+Outer Ilvaite Block Stair=Scala di blocco di ilvaite esterna
+Outer Cracked Ilvaite Brick Stair=Scala di mattone di ilvaite incrinato esterna
+Outer Cobbled Ilvaite Stair=Scala di ciottoli di ilvaite esterna
+
+Outer Jade Stair=Scala di giada esterna
+Outer Jade Brick Stair=Scala di mattone di giada esterna
+Outer Jade Block Stair=Scala di blocco di giada esterna
+Outer Cracked Jade Brick Stair=Scala di mattone di giada incrinato esterna
+Outer Cobbled Jade Stair=Scala di ciottoli di giada esterna
+
+Outer Red Jasper Stair=Scala di diaspro rosso esterna
+Outer Red Jasper Brick Stair=Scala di mattone di diaspro rosso esterna
+Outer Red Jasper Block Stair=Scala di blocco di diaspro rosso esterna
+Outer Cracked Red Jasper Brick Stair=Scala di mattone di diaspro rosso incrinato esterna
+Outer Cobbled Red Jasper Stair=Scala di ciottoli di diaspro rosso esterna
+
+Outer Kyanite Stair=Scala di cianite esterna
+Outer Kyanite Brick Stair=Scala di mattone di cianite esterna
+Outer Kyanite Block Stair=Scala di blocco di cianite esterna
+Outer Cracked Kyanite Brick Stair=Scala di mattone di cianite incrinato esterna
+Outer Cobbled Kyanite Stair=Scala di ciottoli di cianite esterna
+
+Outer Lapis Lazuli Stair=Scala di lapislazzuli esterna
+Outer Lapis Lazuli Brick Stair=Scala di mattone di lapislazzuli esterna
+Outer Lapis Lazuli Block Stair=Scala di blocco di lapislazzuli esterna
+Outer Cracked Lapis Lazuli Brick Stair=Scala di mattone di lapislazzuli incrinato esterna
+
+Outer Lepidolite Stair=Scala di lepidolite esterna
+Outer Lepidolite Brick Stair=Scala di mattone di lepidolite esterna
+Outer Lepidolite Block Stair=Scala di blocco di lepidolite esterna
+Outer Cracked Lepidolite Brick Stair=Scala di mattone di lepidolite incrinato esterna
+Outer Cobbled Lepidolite Stair=Scala di ciottoli di lepidolite esterna
+
+Outer Blue Limestone Stair=Scala di calcare blu esterna
+Outer Blue Limestone Brick Stair=Scala di mattone di calcare blu esterna
+Outer Blue Limestone Block Stair=Scala di blocco di calcare blu esterna
+Outer Cracked Blue Limestone Brick Stair=Scala di mattone di calcare blu incrinato esterna
+Outer Cobbled Blue Limestone Stair=Scala di ciottoli di calcare blu esterna
+
+Outer White Limestone Stair=Scala di calcare bianco esterna
+Outer White Limestone Brick Stair=Scala di mattone di calcare bianco esterna
+Outer White Limestone Block Stair=Scala di blocco di calcare bianco esterna
+Outer Cracked White Limestone Brick Stair=Scala di mattone di calcare bianco incrinato esterna
+Outer Cobbled White Limestone Stair=Scala di ciottoli di calcare bianco esterna
+
+Outer Marble Stair=Scala di marmo esterna
+Outer Marble Brick Stair=Scala di mattone di marmo esterna
+Outer Marble Block Stair=Scala di blocco di marmo esterna
+Outer Cracked Marble Brick Stair=Scala di mattone di marmo incrinato esterna
+Outer Cobbled Marble Stair=Scala di ciottoli di marmo esterna
+
+Outer Moonstone Stair=Scala di pietra di luna esterna
+Outer Moonstone Brick Stair=Scala di mattone di pietra di luna esterna
+Outer Moonstone Block Stair=Scala di blocco di pietra di luna esterna
+Outer Cracked Moonstone Brick Stair=Scala di mattone di pietra di luna incrinato esterna
+
+Outer Morion Quartz Stair=Scala di quarzo morione esterna
+Outer Morion Quartz Brick Stair=Scala di mattone di quarzo morione esterna
+Outer Morion Quartz Block Stair=Scala di blocco di quarzo morione esterna
+Outer Cracked Morion Quartz Brick Stair=Scala di mattone di quarzo morione incrinato esterna
+
+Outer Mudstone Stair=Scala di argillite esterna
+Outer Cobbled Mudstone Stair=Scala di ciottoli di argillite esterna
+Outer Mudstone Brick Stair=Scala di mattone di argillite esterna
+Outer Mudstone Block Stair=Scala di blocco di argillite esterna
+Outer Cracked Mudstone Brick Stair=Scala di mattone di argillite incrinato esterna
+
+Outer Prasiolite Stair=Scala di prasiolite esterna
+Outer Prasiolite Brick Stair=Scala di mattone di prasiolite esterna
+Outer Prasiolite Block Stair=Scala di blocco di prasiolite esterna
+Outer Cracked Prasiolite Brick Stair=Scala di mattone di prasiolite incrinato esterna
+
+Outer Pumice Stair=Scala di pomice esterna
+Outer Pumice Brick Stair=Scala di mattone di pomice esterna
+Outer Pumice Block Stair=Scala di blocco di pomice esterna
+Outer Cracked Pumice Brick Stair=Scala di mattone di pomice incrinato esterna
+
+Outer Pyrite Stair=Scala di pirite esterna
+Outer Pyrite Brick Stair=Scala di mattone di pirite esterna
+Outer Pyrite Block Stair=Scala di blocco di pirite esterna
+Outer Cracked Pyrite Brick Stair=Scala di mattone di pirite incrinato esterna
+
+Outer Quartz Stair=Scala di quarzo esterna
+Outer Quartz Brick Stair=Scala di mattone di quarzo esterna
+Outer Quartz Block Stair=Scala di blocco di quarzo esterna
+Outer Cracked Quartz Brick Stair=Scala di mattone di quarzo incrinato esterna
+
+Outer Rhodonite Stair=Scala di rodonite esterna
+Outer Rhodonite Brick Stair=Scala di mattone di rodonite esterna
+Outer Rhodonite Block Stair=Scala di blocco di rodonite esterna
+Outer Cracked Rhodonite Brick Stair=Scala di mattone di rodonite incrinato esterna
+Outer Cobbled Rhodonite Stair=Scala di ciottoli di rodonite esterna
+
+Outer Rose Quartz Stair=Scala di quarzo rosa esterna
+Outer Rose Quartz Brick Stair=Scala di mattone di quarzo rosa esterna
+Outer Rose Quartz Block Stair=Scala di blocco di quarzo rosa esterna
+Outer Cracked Rose Quartz Brick Stair=Scala di mattone di quarzo rosa incrinato esterna
+
+Outer Scoria Stair=Scala di scoria esterna
+Outer Scoria Brick Stair=Scala di mattone di scoria esterna
+Outer Scoria Block Stair=Scala di blocco di scoria esterna
+Outer Cracked Scoria Brick Stair=Scala di mattone di scoria incrinato esterna
+Outer Cobbled Scoria Stair=Scala di ciottoli di scoria esterna
+
+Outer Serpentine Stair=Scala di serpentino esterna
+Outer Cobbled Serpentine Stair=Scala di ciottoli di serpentino esterna
+Outer Serpentine Brick Stair=Scala di mattone di serpentino esterna
+Outer Serpentine Block Stair=Scala di blocco di serpentino esterna
+Outer Cracked Serpentine Brick Stair=Scala di mattone di serpentino incrinato esterna
+
+Outer Shale Stair=Scala di scisto argilloso esterna
+Outer Shale Brick Stair=Scala di mattone di scisto argilloso esterna
+Outer Shale Block Stair=Scala di blocco di scisto argilloso esterna
+Outer Cracked Shale Brick Stair=Scala di mattone di scisto argilloso incrinato esterna
+Outer Cobbled Shale Stair=Scala di ciottoli di scisto argilloso esterna
+
+Outer Slate Stair=Scala di ardesia esterna
+Outer Slate Brick Stair=Scala di mattone di ardesia esterna
+Outer Slate Block Stair=Scala di blocco di ardesia esterna
+Outer Cracked Slate Brick Stair=Scala di mattone di ardesia incrinato esterna
+Outer Cobbled Slate Stair=Scala di ciottoli di ardesia esterna
+Outer Slate Tile Stair=Scala di piastrella di ardesia esterna
+
+Outer Smokey Quartz Stair=Scala di quarzo affumicato esterna
+Outer Smokey Quartz Brick Stair=Scala di mattone di quarzo affumicato esterna
+Outer Smokey Quartz Block Stair=Scala di blocco di quarzo affumicato esterna
+Outer Cracked Smokey Quartz Brick Stair=Scala di mattone di quarzo affumicato incrinato esterna
+
+Outer Soapstone Stair=Scala di steatite esterna
+Outer Soapstone Brick Stair=Scala di mattone di steatite esterna
+Outer Soapstone Block Stair=Scala di blocco di steatite esterna
+Outer Cracked Soapstone Brick Stair=Scala di mattone di steatite incrinato esterna
+
+Outer Sodalite Stair=Scala di sodalite esterna
+Outer Cobbled Sodalite Stair=Scala di ciottoli di sodalite esterna
+Outer Sodalite Brick Stair=Scala di mattone di sodalite esterna
+Outer Sodalite Block Stair=Scala di blocco di sodalite esterna
+Outer Cracked Sodalite Brick Stair=Scala di mattone di sodalite incrinato esterna
+
+Outer Sugilite Stair=Scala di sugilite esterna
+Outer Sugilite Brick Stair=Scala di mattone di sugilite esterna
+Outer Sugilite Block Stair=Scala di blocco di sugilite esterna
+Outer Cracked Sugilite Brick Stair=Scala di mattone di sugilite incrinato esterna
+Outer Cobbled Sugilite Stair=Scala di ciottoli di sugilite esterna
+
+Outer Green Tourmaline Stair=Scala di tormalina verde esterna
+Outer Green Tourmaline Brick Stair=Scala di mattone di tormalina verde esterna
+Outer Green Tourmaline Block Stair=Scala di blocco di tormalina verde esterna
+Outer Cracked Green Tourmaline Brick Stair=Scala di mattone di tormalina verde incrinato esterna
+
+Outer Paraiba Tourmaline Stair=Scala di tormalina Paraíba esterna
+Outer Paraiba Tourmaline Brick Stair=Scala di mattone di tormalina Paraíba esterna
+Outer Paraiba Tourmaline Block Stair=Scala di blocco di tormalina Paraíba esterna
+Outer Cracked Paraiba Tourmaline Brick Stair=Scala di mattone di tormalina Paraíba incrinato esterna
+
+Outer Pink Tourmaline Stair=Scala di tormalina rosa esterna
+Outer Pink Tourmaline Brick Stair=Scala di mattone di tormalina rosa esterna
+Outer Pink Tourmaline Block Stair=Scala di blocco di tormalina rosa esterna
+Outer Cracked Pink Tourmaline Brick Stair=Scala di mattone di tormalina rosa incrinato esterna
+
+Outer Travertine Stair=Scala di travertino esterna
+Outer Cobbled Travertine Stair=Scala di ciottoli di travertino esterna
+Outer Travertine Brick Stair=Scala di mattone di travertino esterna
+Outer Travertine Block Stair=Scala di blocco di travertino esterna
+Outer Cracked Travertine Brick Stair=Scala di mattone di travertino incrinato esterna
+
+Outer Yellow Travertine Stair=Scala di travertino giallo esterna
+Outer Cobbled Yellow Travertine Stair=Scala di ciottoli di travertino giallo esterna
+Outer Yellow Travertine Brick Stair=Scala di mattone di travertino giallo esterna
+Outer Yellow Travertine Block Stair=Scala di blocco di travertino giallo esterna
+Outer Cracked Yellow Travertine Brick Stair=Scala di mattone di travertino giallo incrinato esterna
+
+Outer Beige Tuff Stair=Scala di tufo beige esterna
+Outer Cobbled Beige Tuff Stair=Scala di ciottoli di tufo beige esterna
+Outer Beige Tuff Brick Stair=Scala di mattone di tufo beige esterna
+Outer Beige Tuff Block Stair=Scala di blocco di tufo beige esterna
+Outer Cracked Beige Tuff Brick Stair=Scala di mattone di tufo beige incrinato esterna
+
+Outer Grey Tuff Stair=Scala di tufo grigio esterna
+Outer Cobbled Grey Tuff Stair=Scala di ciottoli di tufo grigio esterna
+Outer Grey Tuff Brick Stair=Scala di mattone di tufo grigio esterna
+Outer Grey Tuff Block Stair=Scala di blocco di tufo grigio esterna
+Outer Cracked Grey Tuff Brick Stair=Scala di mattone di tufo grigio incrinato esterna
+
+Outer Red Tuff Stair=Scala di tufo rosso esterna
+Outer Cobbled Red Tuff Stair=Scala di ciottoli di tufo rosso esterna
+Outer Red Tuff Brick Stair=Scala di mattone di tufo rosso esterna
+Outer Red Tuff Block Stair=Scala di blocco di tufo rosso esterna
+Outer Cracked Red Tuff Brick Stair=Scala di mattone di tufo rosso incrinato esterna
+
+Outer Turquoise Stair=Scala di turchese esterna
+Outer Turquoise Brick Stair=Scala di mattone di turchese esterna
+Outer Turquoise Block Stair=Scala di blocco di turchese esterna
+Outer Cracked Turquoise Brick Stair=Scala di mattone di turchese incrinato esterna
+Outer Cobbled Turquoise Stair=Scala di ciottoli di turchese esterna
+
+Outer Vivianite Stair=Scala di vivianite esterna
+Outer Vivianite Brick Stair=Scala di mattone di vivianite esterna
+Outer Vivianite Block Stair=Scala di blocco di vivianite esterna
+Outer Cracked Vivianite Brick Stair=Scala di mattone di vivianite incrinato esterna
+
+### nodes_glowing.lua ###
+
+Glowing Apatite=Apatite luminosa
+Glowing Apatite Block=Blocco di apatite luminosa
+Cobbled Glowing Apatite=Ciottoli di apatite luminosa
+Glowing Apatite Brick=Mattone di apatite luminosa
+Cracked Glowing Apatite Brick=Mattone di apatite luminosa incrinato
+
+Glowing Calcite=Calcite luminosa
+Glowing Calcite Block=Blocco di calcite luminosa
+Cobbled Glowing Calcite=Ciottoli di calcite luminosa
+Glowing Calcite Brick=Mattone di calcite luminosa
+Cracked Glowing Calcite Brick=Mattone di calcite luminosa incrinato
+
+Glowing Esperite=Esperite luminosa
+Glowing Esperite Block=Blocco di esperite luminosa
+Cobbled Glowing Esperite=Ciottoli di esperite luminosa
+Glowing Esperite Brick=Mattone di esperite luminosa
+Cracked Glowing Esperite Brick=Mattone di esperite luminosa incrinato
+
+Glowing Fluorite=Fluorite luminosa
+Glowing Fluorite Block=Blocco di fluorite luminosa
+Cobbled Glowing Fluorite=Ciottoli di fluorite luminosa
+Glowing Fluorite Brick=Mattone di fluorite luminosa
+Cracked Glowing Fluorite Brick=Mattone di fluorite luminosa incrinato
+
+Glowing Selenite=Selenite luminosa
+Glowing Selenite Block=Blocco di selenite luminosa
+Cobbled Glowing Selenite=Ciottoli di selenite luminosa
+Glowing Selenite Brick=Mattone di selenite luminosa
+Cracked Glowing Selenite Brick=Mattone di selenite luminosa incrinato
+
+Glowing Sodalite=Sodalite luminosa
+Glowing Sodalite Block=Blocco di sodalite luminosa
+Cobbled Glowing Sodalite=Ciottoli di sodalite luminosa
+Glowing Sodalite Brick=Mattone di sodalite luminosa
+Cracked Glowing Sodalite Brick=Mattone di sodalite luminosa incrinato
+
+Glowing Willemite=Willemite luminosa
+Glowing Willemite Block=Blocco di willemite luminosa
+Cobbled Glowing Willemite=Ciottoli di willemite luminosa
+Glowing Willemite Brick=Mattone di willemite luminosa
+Cracked Glowing Willemite Brick=Mattone di willemite luminosa incrinato
+
+### nodes_crystal.lua ###
+
+Budding Aegirine=Egirina germogliante
+Aegirine Crystal=Cristallo di egirina
+
+Budding Amazonite=Amazzonite germogliante
+Amazonite Crystal=Cristallo di amazzonite
+
+Budding Amber=Ambra germogliante
+Amber Crystal=Cristallo di ambra
+
+Budding Amethyst=Ametista germogliante
+Amethyst Crystal=Cristallo di ametista
+
+Budding Celestine=Celestina germogliante
+Celestine Crystal=Cristallo di celestina
+
+Budding Chalcanthite=Calcantite germogliante
+Chalcanthite Crystal=Cristallo di calcantite
+
+Budding Citrine=Citrino germogliante
+Citrine Crystal=Cristallo di citrino
+
+Budding Crocoite=Crocoite germogliante
+Crocoite Crystal=Cristallo di crocoite
+
+Budding Eudialite=Eudialite germogliante
+Eudialite Crystal=Cristallo di eudialite
+
+Budding Heliodor=Eliodoro germogliante
+Heliodor Crystal=Cristallo di eliodoro
+
+Budding Kyanite=Cianite germogliante
+Kyanite Crystal=Cristallo di cianite
+
+Budding Moonstone=Pietra di luna germogliante
+Moonstone Crystal=Cristallo di pietra di luna
+
+Budding Morion Quartz=Quarzo morione germogliante
+Morion Quartz Crystal=Cristallo di quarzo morione
+
+Budding Prasiolite=Prasiolite germogliante
+Prasiolite Crystal=Cristallo di prasiolite
+
+Budding Quartz=Quarzo germogliante
+Quartz Crystal=Cristallo di quarzo
+
+Budding Rose Quartz=Quarzo rosa germogliante
+Rose Quartz Crystal=Cristallo di quarzo rosa
+
+Budding Smokey Quartz=Quarzo affumicato germogliante
+Smokey Quartz Crystal=Cristallo di quarzo affumicato
+
+Budding Green Tourmaline=Tormalina verde germogliante
+Green Tourmaline Crystal=Cristallo di tormalina verde
+
+Budding Paraiba Tourmaline=Tormalina Paraíba germogliante
+Paraiba Tourmaline Crystal=Cristallo di tormalina Paraíba
+
+Budding Pink Tourmaline=Tormalina rosa germogliante
+Pink Tourmaline Crystal=Cristallo di tormalina rosa
+
+Budding Vivianite=Vivianite germogliante
+Vivianite Crystal=Cristallo di vivianite
+
+# Added in 1.5.0: Pyroxene and Hematite
+Budding Pyroxene=Pirosseno germogliante
+Cracked Hematite Brick=Mattone di ematite incrinato
+Cracked Hematite Brick Slab=Lastra di mattone di ematite incrinato
+Cracked Hematite Brick Stair=Scala di mattone di ematite incrinato
+Cracked Hematite Brick Wall=Muro di mattone di ematite incrinato
+Cracked Pyroxene Brick=Mattone di pirosseno incrinato
+Hematite=Ematite
+Hematite Block=Blocco di ematite
+Hematite Block Slab=Lastra di blocco di ematite
+Hematite Block Stair=Scala di blocco di ematite
+Hematite Block Wall=Muro di blocco di ematite
+Hematite Brick=Mattone di ematite
+Hematite Brick Slab=Lastra di mattone di ematite
+Hematite Brick Stair=Scala di mattone di ematite
+Hematite Brick Wall=Muro di mattone di ematite
+Hematite Slab=Lastra di ematite
+Hematite Stair=Scala di ematite
+Hematite Wall=Muro di ematite
+Inner Cracked Hematite Brick Stair=Scala di mattone di ematite incrinato interna
+Inner Hematite Block Stair=Scala di blocco di ematite interna
+Inner Hematite Brick Stair=Scala di mattone di ematite interna
+Inner Hematite Stair=Scala di ematite interna
+Inner Pyroxene Stair=Scala di pirosseno interna
+Outer Cracked Hematite Brick Stair=Scala di mattone di ematite incrinato esterna
+Outer Hematite Block Stair=Scala di blocco di ematite esterna
+Outer Hematite Brick Stair=Scala di mattone di ematite esterna
+Outer Hematite Stair=Scala di ematite esterna
+Outer Pyroxene Stair=Scala di pirosseno esterna
+Pyroxene=Pirosseno
+Pyroxene Block=Blocco di pirosseno
+Pyroxene Brick=Mattone di pirosseno
+Pyroxene Brick Wall=Muro di mattone di pirosseno
+Pyroxene Crystal=Cristallo di pirosseno
+Pyroxene Slab=Lastra di pirosseno
+Pyroxene Stair=Scala di pirosseno
+Pyroxene Wall=Muro di pirosseno
+
+# Added in 1.6.0: Flowstones
+Calcite Stalactite=Stalattite di calcite
+Calcite Stalagmite=Stalagmite di calcite
+Grey Calcite Stalactite=Stalattite di calcite grigia
+Grey Calcite Stalagmite=Stalagmite di calcite grigia
+Orange Calcite Stalactite=Stalattite di calcite arancione
+Orange Calcite Stalagmite=Stalagmite di calcite arancione
+Geyserite Stalactite=Stalattite di geyserite
+Geyserite Stalagmite=Stalagmite di geyserite
+Blue Limestone Stalactite=Stalattite di calcare blu
+Blue Limestone Stalagmite=Stalagmite di calcare blu
+White Limestone Stalactite=Stalattite di calcare bianco
+White Limestone Stalagmite=Stalagmite di calcare bianco
+Travertine Stalactite=Stalattite di travertino
+Travertine Stalagmite=Stalagmite di travertino
+Yellow Travertine Stalactite=Stalattite di travertino giallo
+Yellow Travertine Stalagmite=Stalagmite di travertino giallo
+
+# Added in 1.6.0: the missing stairs, slabs and walls
+Aegirine Block Slab=Lastra di blocco di egirina
+Aegirine Block Stair=Scala di blocco di egirina
+Aegirine Block Wall=Muro di blocco di egirina
+Aegirine Brick Slab=Lastra di mattone di egirina
+Aegirine Brick Stair=Scala di mattone di egirina
+Cracked Aegirine Brick Slab=Lastra di mattone di egirina incrinato
+Cracked Aegirine Brick Stair=Scala di mattone di egirina incrinato
+Cracked Aegirine Brick Wall=Muro di mattone di egirina incrinato
+Cracked Pyroxene Brick Slab=Lastra di mattone di pirosseno incrinato
+Cracked Pyroxene Brick Stair=Scala di mattone di pirosseno incrinato
+Cracked Pyroxene Brick Wall=Muro di mattone di pirosseno incrinato
+Inner Aegirine Block Stair=Scala di blocco di egirina interna
+Inner Aegirine Brick Stair=Scala di mattone di egirina interna
+Inner Cracked Aegirine Brick Stair=Scala di mattone di egirina incrinato interna
+Inner Cracked Pyroxene Brick Stair=Scala di mattone di pirosseno incrinato interna
+Inner Pyroxene Block Stair=Scala di blocco di pirosseno interna
+Inner Pyroxene Brick Stair=Scala di mattone di pirosseno interna
+Outer Aegirine Block Stair=Scala di blocco di egirina esterna
+Outer Aegirine Brick Stair=Scala di mattone di egirina esterna
+Outer Cracked Aegirine Brick Stair=Scala di mattone di egirina incrinato esterna
+Outer Cracked Pyroxene Brick Stair=Scala di mattone di pirosseno incrinato esterna
+Outer Pyroxene Block Stair=Scala di blocco di pirosseno esterna
+Outer Pyroxene Brick Stair=Scala di mattone di pirosseno esterna
+Pyroxene Block Slab=Lastra di blocco di pirosseno
+Pyroxene Block Stair=Scala di blocco di pirosseno
+Pyroxene Block Wall=Muro di blocco di pirosseno
+Pyroxene Brick Slab=Lastra di mattone di pirosseno
+Pyroxene Brick Stair=Scala di mattone di pirosseno

@@ -1,170 +1,34 @@
 --
 -- Sounds
 --
+-- TMS ships no sound files. Every helper forwards to xcompat, which hands back
+-- the running game's own sounds (Minetest Game, Mineclonia/VoxeLibre, Hades
+-- Revisited, Exile and others), or no sound in games xcompat doesn't know.
+-- The too_many_stones.node_sound_* names stay so mods that used them keep working.
 
-function too_many_stones.node_sound_defaults(table)
-	table = table or {}
-	table.footstep = table.footstep or
-			{name = "", gain = 1.0}
-	table.dug = table.dug or
-			{name = "tms_dug_node", gain = 0.25}
-	table.place = table.place or
-			{name = "tms_place_node_hard", gain = 1.0}
-	return table
-end
-
-function too_many_stones.node_sound_stone_defaults(table)
-	table = table or {}
-	table.footstep = table.footstep or
-			{name = "tms_hard_footstep", gain = 0.2}
-	table.dig = table.dig or
-			{name = "tms_dig_cracky", gain = 0.4}
-	table.dug = table.dug or
-			{name = "tms_break_node_hard", gain = 10.0}
-	too_many_stones.node_sound_defaults(table)
-	return table
-end
-
-function too_many_stones.node_sound_dirt_defaults(table)
-	table = table or {}
-	table.footstep = table.footstep or
-			{name = "tms_dirt_footstep", gain = 0.25}
-	table.dig = table.dig or
-			{name = "tms_dig_crumbly", gain = 0.4}
-	table.dug = table.dug or
-			{name = "tms_dirt_footstep", gain = 1.0}
-	table.place = table.place or
-			{name = "tms_place_node", gain = 1.0}
-	too_many_stones.node_sound_defaults(table)
-	return table
-end
-
-function too_many_stones.node_sound_sand_defaults(table)
-	table = table or {}
-	table.footstep = table.footstep or
-			{name = "tms_sand_footstep", gain = 0.05}
-	table.dug = table.dug or
-			{name = "tms_sand_footstep", gain = 0.15}
-	table.place = table.place or
-			{name = "tms_place_node", gain = 1.0}
-	too_many_stones.node_sound_defaults(table)
-	return table
-end
-
-function too_many_stones.node_sound_gravel_defaults(table)
-	table = table or {}
-	table.footstep = table.footstep or
-			{name = "tms_gravel_footstep", gain = 0.25}
-	table.dig = table.dig or
-			{name = "tms_gravel_dig", gain = 0.35}
-	table.dug = table.dug or
-			{name = "tms_gravel_dug", gain = 1.0}
-	table.place = table.place or
-			{name = "tms_place_node", gain = 1.0}
-	too_many_stones.node_sound_defaults(table)
-	return table
-end
-
-function too_many_stones.node_sound_wood_defaults(table)
-	table = table or {}
-	table.footstep = table.footstep or
-			{name = "tms_wood_footstep", gain = 0.15}
-	table.dig = table.dig or
-			{name = "tms_dig_choppy", gain = 0.4}
-	table.dug = table.dug or
-			{name = "tms_wood_footstep", gain = 1.0}
-	too_many_stones.node_sound_defaults(table)
-	return table
-end
-
-function too_many_stones.node_sound_leaves_defaults(table)
-	table = table or {}
-	table.footstep = table.footstep or
-			{name = "tms_grass_footstep", gain = 0.45}
-	table.dug = table.dug or
-			{name = "tms_grass_footstep", gain = 0.7}
-	table.place = table.place or
-			{name = "tms_place_node", gain = 1.0}
-	too_many_stones.node_sound_defaults(table)
-	return table
-end
-
-function too_many_stones.node_sound_glass_defaults(table)
-	table = table or {}
-	table.footstep = table.footstep or
-			{name = "tms_glass_footstep", gain = 0.3}
-	table.dig = table.dig or
-			{name = "tms_glass_footstep", gain = 0.5}
-	table.dug = table.dug or
-			{name = "tms_break_glass", gain = 1.0}
-	too_many_stones.node_sound_defaults(table)
-	return table
-end
-
-function too_many_stones.node_sound_ice_defaults(table)
-	table = table or {}
-	table.footstep = table.footstep or
-			{name = "tms_ice_footstep", gain = 0.15}
-	table.dig = table.dig or
-			{name = "tms_ice_dig", gain = 0.5}
-	table.dug = table.dug or
-			{name = "tms_ice_dug", gain = 0.5}
-	too_many_stones.node_sound_defaults(table)
-	return table
-end
-
-function too_many_stones.node_sound_metal_defaults(table)
-	table = table or {}
-	table.footstep = table.footstep or
-			{name = "tms_metal_footstep", gain = 0.2}
-	table.dig = table.dig or
-			{name = "tms_dig_metal", gain = 0.5}
-	table.dug = table.dug or
-			{name = "tms_dug_metal", gain = 0.5}
-	table.place = table.place or
-			{name = "tms_place_node_metal", gain = 0.5}
-	too_many_stones.node_sound_defaults(table)
-	return table
-end
-
-function too_many_stones.node_sound_water_defaults(table)
-	table = table or {}
-	table.footstep = table.footstep or
-			{name = "tms_water_footstep", gain = 0.2}
-	too_many_stones.node_sound_defaults(table)
-	return table
-end
-
-function too_many_stones.node_sound_snow_defaults(table)
-	table = table or {}
-	table.footstep = table.footstep or
-			{name = "tms_snow_footstep", gain = 0.2}
-	table.dig = table.dig or
-			{name = "tms_snow_footstep", gain = 0.3}
-	table.dug = table.dug or
-			{name = "tms_snow_footstep", gain = 0.3}
-	table.place = table.place or
-			{name = "tms_place_node", gain = 1.0}
-	too_many_stones.node_sound_defaults(table)
-	return table
-end
-
--- Asuna uses default sounds for consistency with default nodes
-if too_many_stones.mods.asuna_core then
-	too_many_stones.node_sound_defaults = default.node_sound_defaults
-	for _,sound in pairs({
-		"stone",
-		"dirt",
-		"sand",
-		"gravel",
-		"wood",
-		"leaves",
-		"grass",
-		"ice",
-		"metal",
-		"water",
-		"snow",
-	}) do
-		too_many_stones["node_sound_" .. sound .. "_defaults"] = default["node_sound_" .. sound .. "_defaults"]
+-- Asuna doesn't ship xcompat, so it is optional here. Without it, use Minetest
+-- Game's sounds when the game has them (as Asuna does), or no sounds.
+local sounds = minetest.global_exists("xcompat") and xcompat.sounds
+if not sounds then
+	sounds = {}
+	local function silent(def) return def or {} end
+	for _, kind in ipairs({"stone", "dirt", "sand", "gravel", "wood", "leaves",
+			"glass", "ice", "metal", "water", "snow"}) do
+		local name = "node_sound_" .. kind .. "_defaults"
+		sounds[name] = minetest.global_exists("default") and default[name] or silent
 	end
+	sounds.node_sound_default = minetest.global_exists("default") and default.node_sound_defaults or silent
 end
+
+too_many_stones.node_sound_defaults        = sounds.node_sound_default
+too_many_stones.node_sound_stone_defaults  = sounds.node_sound_stone_defaults
+too_many_stones.node_sound_dirt_defaults   = sounds.node_sound_dirt_defaults
+too_many_stones.node_sound_sand_defaults   = sounds.node_sound_sand_defaults
+too_many_stones.node_sound_gravel_defaults = sounds.node_sound_gravel_defaults
+too_many_stones.node_sound_wood_defaults   = sounds.node_sound_wood_defaults
+too_many_stones.node_sound_leaves_defaults = sounds.node_sound_leaves_defaults
+too_many_stones.node_sound_glass_defaults  = sounds.node_sound_glass_defaults
+too_many_stones.node_sound_ice_defaults    = sounds.node_sound_ice_defaults
+too_many_stones.node_sound_metal_defaults  = sounds.node_sound_metal_defaults
+too_many_stones.node_sound_water_defaults  = sounds.node_sound_water_defaults
+too_many_stones.node_sound_snow_defaults   = sounds.node_sound_snow_defaults

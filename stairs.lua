@@ -3,6 +3,59 @@ local S = minetest.get_translator("too_many_stones")
 
 if minetest.get_modpath("stairs") ~= nil then
 
+-- Aegirine
+stairs.register_stair_and_slab(
+	"aegirine",
+	"too_many_stones:aegirine",
+	{cracky = 3},
+	{"tms_aegirine.png"},
+	S("Aegirine Stair"),
+	S("Aegirine Slab"),
+	too_many_stones.node_sound_glass_defaults(),
+	true,
+	S("Inner Aegirine Stair"),
+	S("Outer Aegirine Stair")
+)
+
+stairs.register_stair_and_slab(
+	"aegirine_brick",
+	"too_many_stones:aegirine_brick",
+	{cracky = 2},
+	{"tms_aegirine_brick.png"},
+	S("Aegirine Brick Stair"),
+	S("Aegirine Brick Slab"),
+	too_many_stones.node_sound_glass_defaults(),
+	false,
+	S("Inner Aegirine Brick Stair"),
+	S("Outer Aegirine Brick Stair")
+)
+
+stairs.register_stair_and_slab(
+	"aegirine_cracked_brick",
+	"too_many_stones:aegirine_cracked_brick",
+	{cracky = 2},
+	{"tms_aegirine_cracked_brick.png"},
+	S("Cracked Aegirine Brick Stair"),
+	S("Cracked Aegirine Brick Slab"),
+	too_many_stones.node_sound_glass_defaults(),
+	false,
+	S("Inner Cracked Aegirine Brick Stair"),
+	S("Outer Cracked Aegirine Brick Stair")
+)
+
+stairs.register_stair_and_slab(
+	"aegirine_block",
+	"too_many_stones:aegirine_block",
+	{cracky = 2},
+	{"tms_aegirine_block.png"},
+	S("Aegirine Block Stair"),
+	S("Aegirine Block Slab"),
+	too_many_stones.node_sound_glass_defaults(),
+	false,
+	S("Inner Aegirine Block Stair"),
+	S("Outer Aegirine Block Stair")
+)
+
 -- Blue Agate
 stairs.register_stair_and_slab(
 	"agate_blue",
@@ -1357,6 +1410,138 @@ stairs.register_stair_and_slab(
 	S("Inner Galena Block Stair"),
 	S("Outer Galena Block Stair")
 )
+-- Geyserite
+stairs.register_stair_and_slab(
+	"geyserite",
+	"too_many_stones:geyserite",
+	{cracky = 3},
+	{"tms_geyserite.png"},
+	S("Geyserite Stair"),
+	S("Geyserite Slab"),
+	too_many_stones.node_sound_stone_defaults(),
+	true,
+	S("Inner Geyserite Stair"),
+	S("Outer Geyserite Stair")
+)
+
+stairs.register_stair_and_slab(
+	"geyserite_block",
+	"too_many_stones:geyserite_block",
+	{cracky = 3},
+	{"tms_geyserite_block.png"},
+	S("Geyserite Block Stair"),
+	S("Geyserite Block Slab"),
+	too_many_stones.node_sound_stone_defaults(),
+	false,
+	S("Inner Geyserite Block Stair"),
+	S("Outer Geyserite Block Stair")
+)
+
+stairs.register_stair_and_slab(
+	"geyserite_cobble",
+	"too_many_stones:geyserite_cobble",
+	{cracky = 3},
+	{"tms_geyserite_cobble.png"},
+	S("Cobbled Geyserite Stair"),
+	S("Cobbled Geyserite Slab"),
+	too_many_stones.node_sound_stone_defaults(),
+	false,
+	S("Inner Cobbled Geyserite Stair"),
+	S("Outer Cobbled Geyserite Stair")
+)
+
+stairs.register_stair_and_slab(
+	"geyserite_brick",
+	"too_many_stones:geyserite_brick",
+	{cracky = 2},
+	{"tms_geyserite_brick.png"},
+	S("Geyserite Brick Stair"),
+	S("Geyserite Brick Slab"),
+	too_many_stones.node_sound_stone_defaults(),
+	false,
+	S("Inner Geyserite Brick Stair"),
+	S("Outer Geyserite Brick Stair")
+)
+
+stairs.register_stair_and_slab(
+	"geyserite_cracked_brick",
+	"too_many_stones:geyserite_cracked_brick",
+	{cracky = 2},
+	{"tms_geyserite_cracked_brick.png"},
+	S("Cracked Geyserite Brick Stair"),
+	S("Cracked Geyserite Brick Slab"),
+	too_many_stones.node_sound_stone_defaults(),
+	false,
+	S("Inner Cracked Geyserite Brick Stair"),
+	S("Outer Cracked Geyserite Brick Stair")
+)
+
+-- Gneiss
+stairs.register_stair_and_slab(
+	"gneiss",
+	"too_many_stones:gneiss",
+	{cracky = 3},
+	{"tms_gneiss.png"},
+	S("Gneiss Stair"),
+	S("Gneiss Slab"),
+	too_many_stones.node_sound_stone_defaults(),
+	true,
+	S("Inner Gneiss Stair"),
+	S("Outer Gneiss Stair")
+)
+
+stairs.register_stair_and_slab(
+	"gneiss_block",
+	"too_many_stones:gneiss_block",
+	{cracky = 3},
+	{"tms_gneiss_block.png"},
+	S("Gneiss Block Stair"),
+	S("Gneiss Block Slab"),
+	too_many_stones.node_sound_stone_defaults(),
+	false,
+	S("Inner Gneiss Block Stair"),
+	S("Outer Gneiss Block Stair")
+)
+
+stairs.register_stair_and_slab(
+	"gneiss_cobble",
+	"too_many_stones:gneiss_cobble",
+	{cracky = 3},
+	{"tms_gneiss_cobble.png"},
+	S("Cobbled Gneiss Stair"),
+	S("Cobbled Gneiss Slab"),
+	too_many_stones.node_sound_stone_defaults(),
+	true,
+	S("Inner Cobbled Gneiss Stair"),
+	S("Outer Cobbled Gneiss Stair")
+)
+
+stairs.register_stair_and_slab(
+	"gneiss_brick",
+	"too_many_stones:gneiss_brick",
+	{cracky = 3},
+	{"tms_gneiss_brick.png"},
+	S("Gneiss Brick Stair"),
+	S("Gneiss Brick Slab"),
+	too_many_stones.node_sound_stone_defaults(),
+	false,
+	S("Inner Gneiss Brick Stair"),
+	S("Outer Gneiss Brick Stair")
+)
+
+stairs.register_stair_and_slab(
+	"gneiss_cracked_brick",
+	"too_many_stones:gneiss_cracked_brick",
+	{cracky = 3},
+	{"tms_gneiss_cracked_brick.png"},
+	S("Cracked Gneiss Brick Stair"),
+	S("Cracked Gneiss Brick Slab"),
+	too_many_stones.node_sound_stone_defaults(),
+	false,
+	S("Inner Cracked Gneiss Brick Stair"),
+	S("Outer Cracked Gneiss Brick Stair")
+)
+
 -- Black Granite
 stairs.register_stair_and_slab(
 	"granite_black",
@@ -1929,6 +2114,58 @@ stairs.register_stair_and_slab(
 	S("Inner Heliodor Block Stair"),
 	S("Outer Heliodor Block Stair")
 )
+-- Hematite
+stairs.register_stair_and_slab(
+	"hematite",
+	"too_many_stones:hematite",
+	{cracky = 3},
+	{"tms_hematite.png"},
+	S("Hematite Stair"),
+	S("Hematite Slab"),
+	too_many_stones.node_sound_stone_defaults(),
+	true,
+	S("Inner Hematite Stair"),
+	S("Outer Hematite Stair")
+)
+
+stairs.register_stair_and_slab(
+	"hematite_brick",
+	"too_many_stones:hematite_brick",
+	{cracky = 2},
+	{"tms_hematite_brick.png"},
+	S("Hematite Brick Stair"),
+	S("Hematite Brick Slab"),
+	too_many_stones.node_sound_stone_defaults(),
+	false,
+	S("Inner Hematite Brick Stair"),
+	S("Outer Hematite Brick Stair")
+)
+
+stairs.register_stair_and_slab(
+	"hematite_cracked_brick",
+	"too_many_stones:hematite_cracked_brick",
+	{cracky = 2},
+	{"tms_hematite_cracked_brick.png"},
+	S("Cracked Hematite Brick Stair"),
+	S("Cracked Hematite Brick Slab"),
+	too_many_stones.node_sound_stone_defaults(),
+	false,
+	S("Inner Cracked Hematite Brick Stair"),
+	S("Outer Cracked Hematite Brick Stair")
+)
+
+stairs.register_stair_and_slab(
+	"hematite_block",
+	"too_many_stones:hematite_block",
+	{cracky = 2},
+	{"tms_hematite_block.png"},
+	S("Hematite Block Stair"),
+	S("Hematite Block Slab"),
+	too_many_stones.node_sound_stone_defaults(),
+	false,
+	S("Inner Hematite Block Stair"),
+	S("Outer Hematite Block Stair")
+)
 -- Howlite
 stairs.register_stair_and_slab(
 	"howlite",
@@ -2187,7 +2424,7 @@ stairs.register_stair_and_slab(
 	too_many_stones.node_sound_stone_defaults(),
 	false,
 	S("Inner Cobbled Red Jasper Stair"),
-	S("Outer Cobbled Jasper Stair")
+	S("Outer Cobbled Red Jasper Stair")
 )
 -- Kyanite
 stairs.register_stair_and_slab(
@@ -2364,7 +2601,7 @@ stairs.register_stair_and_slab(
 	"too_many_stones:lepidolite_cobble",
 	{cracky = 2},
 	{"tms_lepidolite_cobble.png"},
-	S("CobbledLepidolite Stair"),
+	S("Cobbled Lepidolite Stair"),
 	S("Cobbled Lepidolite Slab"),
 	too_many_stones.node_sound_stone_defaults(),
 	false,
@@ -2891,6 +3128,59 @@ stairs.register_stair_and_slab(
 	S("Inner Pyrite Block Stair"),
 	S("Outer Pyrite Block Stair")
 )
+-- Pyroxene
+stairs.register_stair_and_slab(
+	"pyroxene",
+	"too_many_stones:pyroxene",
+	{cracky = 3},
+	{"tms_pyroxene.png"},
+	S("Pyroxene Stair"),
+	S("Pyroxene Slab"),
+	too_many_stones.node_sound_glass_defaults(),
+	true,
+	S("Inner Pyroxene Stair"),
+	S("Outer Pyroxene Stair")
+)
+
+stairs.register_stair_and_slab(
+	"pyroxene_brick",
+	"too_many_stones:pyroxene_brick",
+	{cracky = 2},
+	{"tms_pyroxene_brick.png"},
+	S("Pyroxene Brick Stair"),
+	S("Pyroxene Brick Slab"),
+	too_many_stones.node_sound_glass_defaults(),
+	false,
+	S("Inner Pyroxene Brick Stair"),
+	S("Outer Pyroxene Brick Stair")
+)
+
+stairs.register_stair_and_slab(
+	"pyroxene_cracked_brick",
+	"too_many_stones:pyroxene_cracked_brick",
+	{cracky = 2},
+	{"tms_pyroxene_cracked_brick.png"},
+	S("Cracked Pyroxene Brick Stair"),
+	S("Cracked Pyroxene Brick Slab"),
+	too_many_stones.node_sound_glass_defaults(),
+	false,
+	S("Inner Cracked Pyroxene Brick Stair"),
+	S("Outer Cracked Pyroxene Brick Stair")
+)
+
+stairs.register_stair_and_slab(
+	"pyroxene_block",
+	"too_many_stones:pyroxene_block",
+	{cracky = 2},
+	{"tms_pyroxene_block.png"},
+	S("Pyroxene Block Stair"),
+	S("Pyroxene Block Slab"),
+	too_many_stones.node_sound_glass_defaults(),
+	false,
+	S("Inner Pyroxene Block Stair"),
+	S("Outer Pyroxene Block Stair")
+)
+
 -- Quartz
 stairs.register_stair_and_slab(
 	"quartz",
@@ -3733,8 +4023,8 @@ stairs.register_stair_and_slab(
 	S("Travertine Slab"),
 	too_many_stones.node_sound_stone_defaults(),
 	true,
-	S("Inner Tarvertine Stair"),
-	S("Outer Tarvertine Stair")
+	S("Inner Travertine Stair"),
+	S("Outer Travertine Stair")
 )
 
 stairs.register_stair_and_slab(
@@ -3746,8 +4036,8 @@ stairs.register_stair_and_slab(
 	S("Cobbled Travertine Slab"),
 	too_many_stones.node_sound_stone_defaults(),
 	false,
-	S("Inner Cobbled Tarvertine Stair"),
-	S("Outer Cobbled Tarvertine Stair")
+	S("Inner Cobbled Travertine Stair"),
+	S("Outer Cobbled Travertine Stair")
 )
 
 stairs.register_stair_and_slab(
@@ -3759,8 +4049,8 @@ stairs.register_stair_and_slab(
 	S("Travertine Brick Slab"),
 	too_many_stones.node_sound_stone_defaults(),
 	false,
-	S("Inner Tarvertine Brick Stair"),
-	S("Outer Tarvertine Brick Stair")
+	S("Inner Travertine Brick Stair"),
+	S("Outer Travertine Brick Stair")
 )
 
 stairs.register_stair_and_slab(
@@ -3772,8 +4062,8 @@ stairs.register_stair_and_slab(
 	S("Cracked Travertine Brick Slab"),
 	too_many_stones.node_sound_stone_defaults(),
 	false,
-	S("Inner Cracked Tarvertine Brick Stair"),
-	S("Outer Cracked Tarvertine Brick Stair")
+	S("Inner Cracked Travertine Brick Stair"),
+	S("Outer Cracked Travertine Brick Stair")
 )
 
 stairs.register_stair_and_slab(
@@ -3785,8 +4075,8 @@ stairs.register_stair_and_slab(
 	S("Travertine Block Slab"),
 	too_many_stones.node_sound_stone_defaults(),
 	false,
-	S("Inner Tarvertine Block Stair"),
-	S("Outer Tarvertine Block Stair")
+	S("Inner Travertine Block Stair"),
+	S("Outer Travertine Block Stair")
 )
 -- Yellow Travertine
 stairs.register_stair_and_slab(
@@ -3798,8 +4088,8 @@ stairs.register_stair_and_slab(
 	S("Yellow Travertine Slab"),
 	too_many_stones.node_sound_stone_defaults(),
 	true,
-	S("Inner Yellow Tarvertine Stair"),
-	S("Outer Yellow Tarvertine Stair")
+	S("Inner Yellow Travertine Stair"),
+	S("Outer Yellow Travertine Stair")
 )
 
 stairs.register_stair_and_slab(
@@ -3811,8 +4101,8 @@ stairs.register_stair_and_slab(
 	S("Cobbled Yellow Travertine Slab"),
 	too_many_stones.node_sound_stone_defaults(),
 	false,
-	S("Inner Cobbled Yellow Tarvertine Stair"),
-	S("Outer Cobbled Yellow Tarvertine Stair")
+	S("Inner Cobbled Yellow Travertine Stair"),
+	S("Outer Cobbled Yellow Travertine Stair")
 )
 
 stairs.register_stair_and_slab(
@@ -3824,8 +4114,8 @@ stairs.register_stair_and_slab(
 	S("Yellow Travertine Brick Slab"),
 	too_many_stones.node_sound_stone_defaults(),
 	false,
-	S("Inner Yellow Tarvertine Brick Stair"),
-	S("Outer Yellow Tarvertine Brick Stair")
+	S("Inner Yellow Travertine Brick Stair"),
+	S("Outer Yellow Travertine Brick Stair")
 )
 
 stairs.register_stair_and_slab(
@@ -3837,8 +4127,8 @@ stairs.register_stair_and_slab(
 	S("Cracked Yellow Travertine Brick Slab"),
 	too_many_stones.node_sound_stone_defaults(),
 	false,
-	S("Inner Cracked Yellow Tarvertine Brick Stair"),
-	S("Outer Cracked Yellow Tarvertine Brick Stair")
+	S("Inner Cracked Yellow Travertine Brick Stair"),
+	S("Outer Cracked Yellow Travertine Brick Stair")
 )
 
 stairs.register_stair_and_slab(
@@ -3850,8 +4140,8 @@ stairs.register_stair_and_slab(
 	S("Yellow Travertine Block Slab"),
 	too_many_stones.node_sound_stone_defaults(),
 	false,
-	S("Inner Yellow Tarvertine Block Stair"),
-	S("Outer Yellow Tarvertine Block Stair")
+	S("Inner Yellow Travertine Block Stair"),
+	S("Outer Yellow Travertine Block Stair")
 )
 -- Beige Tuff
 stairs.register_stair_and_slab(

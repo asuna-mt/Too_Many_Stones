@@ -1,7 +1,14 @@
 # textdomain: too_many_stones
 
+Too Many Stones=
+90 stones that will spawn in most games. Supports English, Español, Français, Deutsch, Pусский, Português, 日本語, Kiswahili, 简体中文, 繁體中文, Italiano, Nederlands, 한국어=
 
 ### nodes.lua ###
+
+Aegirine=
+Aegirine Block=
+Aegirine Brick=
+Cracked Aegirine Brick=
 
 Blue Agate=
 Gray Agate=
@@ -138,6 +145,18 @@ Galena Block=
 Galena Brick=
 Cracked Galena Brick=
 
+Geyserite=
+Geyserite Block=
+Cobbled Geyserite=
+Geyserite Brick=
+Cracked Geyserite Brick=
+
+Gneiss=
+Gneiss Block=
+Cobbled Gneiss=
+Gneiss Brick=
+Cracked Gneiss Brick=
+
 Black Granite=
 Black Granite Block=
 Black Granite Brick=
@@ -210,6 +229,7 @@ Cracked Jade Brick=
 Cobbled Jade=
 
 Red Jasper=
+Picture Jasper=
 Red Jasper Block=
 Red Jasper Brick=
 Cracked Red Jasper Brick=
@@ -280,7 +300,6 @@ Cracked Pumice Brick=
 
 Pyrite=
 Pyrite Block=
-Cobbled Pyrite=
 Pyrite Brick=
 Cracked Pyrite Brick=
 
@@ -378,21 +397,24 @@ Beige Tuff=
 Beige Tuff Block=
 Cobbled Beige Tuff=
 Beige Tuff Brick=
-Cracked Beige Tuff=
+Cracked Beige Tuff Brick=
 
 Grey Tuff=
 Grey Tuff Block=
 Cobbled Grey Tuff=
 Grey Tuff Brick=
-Cracked Grey Tuff=
+Cracked Grey Tuff Brick=
 
 Red Tuff=
 Red Tuff Block=
 Cobbled Red Tuff=
 Red Tuff Brick=
-Cracked Red Tuff=
+Cracked Red Tuff Brick=
 
 Turquoise=
+Sandstone Turquoise Ore=
+Desert Sandstone Turquoise Ore=
+Silver Sandstone Turquoise Ore=
 Turquoise Block=
 Turquoise Brick=
 Cracked Turquoise Brick=
@@ -405,6 +427,9 @@ Vivianite Brick=
 Cracked Vivianite Brick=
 
 ### wall.lua ###
+
+Aegirine Wall=
+Aegirine Brick Wall=
 
 Blue Agate Wall=
 Gray Agate Wall=
@@ -535,6 +560,18 @@ Galena Brick Wall=
 Galena Block Wall=
 Cracked Galena Brick Wall=
 
+Geyserite Wall=
+Geyserite Block Wall=
+Cobbled Geyserite Wall=
+Geyserite Brick Wall=
+Cracked Geyserite Brick Wall=
+
+Gneiss Wall=
+Gneiss Block Wall=
+Cobbled Gneiss Wall=
+Gneiss Brick Wall=
+Cracked Gneiss Brick Wall=
+
 Black Granite Wall=
 Black Granite Brick Wall=
 Black Granite Block Wall=
@@ -551,7 +588,7 @@ Gray Granite Wall=
 Gray Granite Brick Wall=
 Gray Granite Block Wall=
 Cracked Gray Granite Brick Wall=
-Cobble Gray Granite Wall=
+Cobbled Gray Granite Wall=
 
 Green Granite Wall=
 Green Granite Brick Wall=
@@ -799,6 +836,8 @@ Cracked Vivianite Brick Wall=
 
 ### stairs.lua ###
 
+Aegirine Slab=
+
 Blue Agate Slab=
 Gray Agate Slab=
 Green Agate Slab=
@@ -827,7 +866,7 @@ Andesite Slab=
 Andesite Block Slab=
 Cobbled Andesite Slab=
 Andesite Brick Slab=
-Cobbled Andesite Brick Slab=
+Cracked Andesite Brick Slab=
 
 Basalt Slab=
 Basalt Block Slab=
@@ -925,6 +964,18 @@ Galena Slab=
 Galena Brick Slab=
 Galena Block Slab=
 Cracked Galena Brick Slab=
+
+Geyserite Slab=
+Geyserite Block Slab=
+Cobbled Geyserite Slab=
+Geyserite Brick Slab=
+Cracked Geyserite Brick Slab=
+
+Gneiss Slab=
+Gneiss Block Slab=
+Cobbled Gneiss Slab=
+Gneiss Brick Slab=
+Cracked Gneiss Brick Slab=
 
 Black Granite Slab=
 Black Granite Brick Slab=
@@ -1055,7 +1106,6 @@ Mudstone Block Slab=
 Cracked Mudstone Brick Slab=
 
 Prasiolite Slab=
-Cobbled Prasiolite Slab=
 Prasiolite Brick Slab=
 Prasiolite Block Slab=
 Cracked Prasiolite Brick Slab=
@@ -1071,7 +1121,6 @@ Pyrite Block Slab=
 Cracked Pyrite Brick Slab=
 
 Quartz Slab=
-Cobbled Quartz Slab=
 Quartz Brick Slab=
 Quartz Block Slab=
 Cracked Quartz Brick Slab=
@@ -1186,12 +1235,13 @@ Cracked Turquoise Brick Slab=
 Cobbled Turquoise Slab=
 
 Vivianite Slab=
-Cobbled Vivianite Slab=
 Vivianite Brick Slab=
 Vivianite Block Slab=
 Cracked Vivianite Brick Slab=
 
 
+
+Aegirine Stair=
 
 Blue Agate Stair=
 Gray Agate Stair=
@@ -1221,7 +1271,7 @@ Andesite Stair=
 Andesite Block Stair=
 Cobbled Andesite Stair=
 Andesite Brick Stair=
-Cobbled Andesite Brick Stair=
+Cracked Andesite Brick Stair=
 
 Basalt Stair=
 Basalt Block Stair=
@@ -1319,6 +1369,18 @@ Galena Stair=
 Galena Brick Stair=
 Galena Block Stair=
 Cracked Galena Brick Stair=
+
+Geyserite Stair=
+Geyserite Block Stair=
+Cobbled Geyserite Stair=
+Geyserite Brick Stair=
+Cracked Geyserite Brick Stair=
+
+Gneiss Stair=
+Gneiss Block Stair=
+Cobbled Gneiss Stair=
+Gneiss Brick Stair=
+Cracked Gneiss Brick Stair=
 
 Black Granite Stair=
 Black Granite Brick Stair=
@@ -1584,6 +1646,8 @@ Cracked Vivianite Brick Stair=
 
 
 
+Inner Aegirine Stair=
+
 Inner Blue Agate Stair=
 Inner Gray Agate Stair=
 Inner Green Agate Stair=
@@ -1710,6 +1774,18 @@ Inner Galena Stair=
 Inner Galena Brick Stair=
 Inner Galena Block Stair=
 Inner Cracked Galena Brick Stair=
+
+Inner Geyserite Stair=
+Inner Geyserite Block Stair=
+Inner Cobbled Geyserite Stair=
+Inner Geyserite Brick Stair=
+Inner Cracked Geyserite Brick Stair=
+
+Inner Gneiss Stair=
+Inner Gneiss Block Stair=
+Inner Cobbled Gneiss Stair=
+Inner Gneiss Brick Stair=
+Inner Cracked Gneiss Brick Stair=
 
 Inner Black Granite Stair=
 Inner Black Granite Brick Stair=
@@ -1975,6 +2051,8 @@ Inner Cracked Vivianite Brick Stair=
 
 
 
+Outer Aegirine Stair=
+
 Outer Blue Agate Stair=
 Outer Gray Agate Stair=
 Outer Green Agate Stair=
@@ -2101,6 +2179,18 @@ Outer Galena Stair=
 Outer Galena Brick Stair=
 Outer Galena Block Stair=
 Outer Cracked Galena Brick Stair=
+
+Outer Geyserite Stair=
+Outer Geyserite Block Stair=
+Outer Cobbled Geyserite Stair=
+Outer Geyserite Brick Stair=
+Outer Cracked Geyserite Brick Stair=
+
+Outer Gneiss Stair=
+Outer Gneiss Block Stair=
+Outer Cobbled Gneiss Stair=
+Outer Gneiss Brick Stair=
+Outer Cracked Gneiss Brick Stair=
 
 Outer Black Granite Stair=
 Outer Black Granite Brick Stair=
@@ -2410,6 +2500,9 @@ Cracked Glowing Willemite Brick=
 
 ### nodes_crystal.lua ###
 
+Budding Aegirine=
+Aegirine Crystal=
+
 Budding Amazonite=
 Amazonite Crystal=
 
@@ -2469,3 +2562,89 @@ Pink Tourmaline Crystal=
 
 Budding Vivianite=
 Vivianite Crystal=
+
+# Added in 1.5.0: Pyroxene and Hematite
+Budding Pyroxene=
+Cracked Hematite Brick=
+Cracked Hematite Brick Slab=
+Cracked Hematite Brick Stair=
+Cracked Hematite Brick Wall=
+Cracked Pyroxene Brick=
+Hematite=
+Hematite Block=
+Hematite Block Slab=
+Hematite Block Stair=
+Hematite Block Wall=
+Hematite Brick=
+Hematite Brick Slab=
+Hematite Brick Stair=
+Hematite Brick Wall=
+Hematite Slab=
+Hematite Stair=
+Hematite Wall=
+Inner Cracked Hematite Brick Stair=
+Inner Hematite Block Stair=
+Inner Hematite Brick Stair=
+Inner Hematite Stair=
+Inner Pyroxene Stair=
+Outer Cracked Hematite Brick Stair=
+Outer Hematite Block Stair=
+Outer Hematite Brick Stair=
+Outer Hematite Stair=
+Outer Pyroxene Stair=
+Pyroxene=
+Pyroxene Block=
+Pyroxene Brick=
+Pyroxene Brick Wall=
+Pyroxene Crystal=
+Pyroxene Slab=
+Pyroxene Stair=
+Pyroxene Wall=
+
+# Added in 1.6.0: Flowstones
+Calcite Stalactite=
+Calcite Stalagmite=
+Grey Calcite Stalactite=
+Grey Calcite Stalagmite=
+Orange Calcite Stalactite=
+Orange Calcite Stalagmite=
+Geyserite Stalactite=
+Geyserite Stalagmite=
+Blue Limestone Stalactite=
+Blue Limestone Stalagmite=
+White Limestone Stalactite=
+White Limestone Stalagmite=
+Travertine Stalactite=
+Travertine Stalagmite=
+Yellow Travertine Stalactite=
+Yellow Travertine Stalagmite=
+
+# Added in 1.6.0: the missing stairs, slabs and walls
+Aegirine Block Slab=
+Aegirine Block Stair=
+Aegirine Block Wall=
+Aegirine Brick Slab=
+Aegirine Brick Stair=
+Cracked Aegirine Brick Slab=
+Cracked Aegirine Brick Stair=
+Cracked Aegirine Brick Wall=
+Cracked Pyroxene Brick Slab=
+Cracked Pyroxene Brick Stair=
+Cracked Pyroxene Brick Wall=
+Inner Aegirine Block Stair=
+Inner Aegirine Brick Stair=
+Inner Cracked Aegirine Brick Stair=
+Inner Cracked Pyroxene Brick Stair=
+Inner Pyroxene Block Stair=
+Inner Pyroxene Brick Stair=
+Outer Aegirine Block Stair=
+Outer Aegirine Brick Stair=
+Outer Cracked Aegirine Brick Stair=
+Outer Cracked Pyroxene Brick Stair=
+Outer Pyroxene Block Stair=
+Outer Pyroxene Brick Stair=
+Pyroxene Block Slab=
+Pyroxene Block Stair=
+Pyroxene Block Wall=
+Pyroxene Brick Slab=
+Pyroxene Brick Stair=

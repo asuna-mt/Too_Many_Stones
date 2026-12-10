@@ -1,0 +1,2650 @@
+# textdomain: too_many_stones
+
+Too Many Stones=Te Veel Stenen
+90 stones that will spawn in most games. Supports English, Español, Français, Deutsch, Pусский, Português, 日本語, Kiswahili, 简体中文, 繁體中文, Italiano, Nederlands, 한국어=90 stenen die in de meeste spellen zullen verschijnen. Ondersteunt English, Español, Français, Deutsch, Pусский, Português, 日本語, Kiswahili, 简体中文, 繁體中文, Italiano, Nederlands, 한국어
+
+### nodes.lua ###
+
+Aegirine=Aegirien
+Aegirine Block=Aegirienblok
+Aegirine Brick=Aegirienbakstenen
+Cracked Aegirine Brick=Gebarsten aegirienbakstenen
+
+Blue Agate=Blauwe agaat
+Gray Agate=Grijze agaat
+Green Agate=Groene agaat
+Moss Agate=Mosagaat
+Orange Agate=Oranje agaat
+Purple Agate=Paarse agaat
+Red Agate=Rode agaat
+
+Amazonite=Amazoniet
+Amazonite Block=Amazonietblok
+Cobbled Amazonite=Amazonietkeien
+Amazonite Brick=Amazonietbakstenen
+Cracked Amazonite Brick=Gebarsten amazonietbakstenen
+
+Amber=Barnsteen
+Amber Block=Barnsteenblok
+Amber Brick=Barnsteenbakstenen
+Cracked Amber Brick=Gebarsten barnsteenbakstenen
+
+Amethyst=Amethist
+Amethyst Block=Amethistblok
+Amethyst Brick=Amethistbakstenen
+Cracked Amethyst Brick=Gebarsten amethistbakstenen
+
+Andesite=Andesiet
+Andesite Block=Andesietblok
+Andesite Brick=Andesietbakstenen
+Cracked Andesite Brick=Gebarsten andesietbakstenen
+Cobbled Andesite=Andesietkeien
+
+Basalt=Basalt
+Basalt Block=Basaltblok
+Basalt Brick=Basaltbakstenen
+Cracked Basalt Brick=Gebarsten basaltbakstenen
+Cobbled Basalt=Basaltkeien
+Basalt Tile=Basalttegels
+
+Columnar Basalt=Zuilbasalt
+
+Batch=Glasmengsel
+
+Black Moonstone=Zwarte maansteen
+Black Moonstone Block=Zwart maansteenblok
+Black Moonstone Brick=Zwarte maansteenbakstenen
+Cracked Black Moonstone Brick=Gebarsten zwarte maansteenbakstenen
+
+Black Opal=Zwarte opaal
+
+Calcite=Calciet
+Calcite Block=Calcietblok
+Calcite Brick=Calcietbakstenen
+Cracked Calcite Brick=Gebarsten calcietbakstenen
+
+Grey Calcite=Grijs calciet
+Grey Calcite Block=Grijs calcietblok
+Grey Calcite Brick=Grijze calcietbakstenen
+Cracked Grey Calcite Brick=Gebarsten grijze calcietbakstenen
+
+Orange Calcite=Oranje calciet
+Orange Calcite Block=Oranje calcietblok
+Orange Calcite Brick=Oranje calcietbakstenen
+Cracked Orange Calcite Brick=Gebarsten oranje calcietbakstenen
+
+Carnotite=Carnotiet
+Carnotite Block=Carnotietblok
+Carnotite Brick=Carnotietbakstenen
+Cracked Carnotite Brick=Gebarsten carnotietbakstenen
+Cobbled Carnotite=Carnotietkeien
+
+Celestine=Celestien
+Celestine Block=Celestienblok
+Celestine Brick=Celestienbakstenen
+Cracked Celestine Brick=Gebarsten celestienbakstenen
+
+Chalcanthite=Chalcanthiet
+Chalcanthite Block=Chalcanthietblok
+Chalcanthite Brick=Chalcanthietbakstenen
+Cracked Chalcanthite Brick=Gebarsten chalcanthietbakstenen
+Cobbled Chalcanthite=Chalcanthietkeien
+
+Chrysoprase=Chrysopraas
+Chrysoprase Block=Chrysopraasblok
+Chrysoprase Brick=Chrysopraasbakstenen
+Cracked Chrysoprase Brick=Gebarsten chrysopraasbakstenen
+
+Citrine=Citrien
+Citrine Block=Citrienblok
+Citrine Brick=Citrienbakstenen
+Cracked Citrine Brick=Gebarsten citrienbakstenen
+
+Covellite=Covelliet
+Covellite Block=Covellietblok
+Covellite Brick=Covellietbakstenen
+Cracked Covellite Brick=Gebarsten covellietbakstenen
+Cobbled Covellite=Covellietkeien
+
+Crocoite=Crocoiet
+Crocoite Block=Crocoietblok
+Crocoite Brick=Crocoietbakstenen
+Cracked Crocoite Brick=Gebarsten crocoietbakstenen
+
+Diorite=Dioriet
+Diorite Block=Diorietblok
+Diorite Brick=Diorietbakstenen
+Cracked Diorite Brick=Gebarsten diorietbakstenen
+Cobbled Diorite=Diorietkeien
+
+Erythrite=Erythriet
+Erythrite Block=Erythrietblok
+Erythrite Brick=Erythrietbakstenen
+Cracked Erythrite Brick=Gebarsten erythrietbakstenen
+
+Eudialite=Eudialiet
+Eudialite Block=Eudialietblok
+Eudialite Brick=Eudialietbakstenen
+Cracked Eudialite Brick=Gebarsten eudialietbakstenen
+
+Fluorite=Fluoriet
+Fluorite Block=Fluorietblok
+Fluorite Brick=Fluorietbakstenen
+Cracked Fluorite Brick=Gebarsten fluorietbakstenen
+
+Fire Opal=Vuuropaal
+
+Gabbro=Gabbro
+Gabbro Block=Gabbroblok
+Cobbled Gabbro=Gabbrokeien
+Gabbro Brick=Gabbrobakstenen
+Cracked Gabbro Brick=Gebarsten gabbrobakstenen
+
+Galena=Galeniet
+Galena Block=Galenietblok
+Galena Brick=Galenietbakstenen
+Cracked Galena Brick=Gebarsten galenietbakstenen
+
+Geyserite=Geyseriet
+Geyserite Block=Geyserietblok
+Cobbled Geyserite=Geyserietkeien
+Geyserite Brick=Geyserietbakstenen
+Cracked Geyserite Brick=Gebarsten geyserietbakstenen
+
+Gneiss=Gneis
+Gneiss Block=Gneisblok
+Cobbled Gneiss=Gneiskeien
+Gneiss Brick=Gneisbakstenen
+Cracked Gneiss Brick=Gebarsten gneisbakstenen
+
+Black Granite=Zwart graniet
+Black Granite Block=Zwart granietblok
+Black Granite Brick=Zwarte granietbakstenen
+Cracked Black Granite Brick=Gebarsten zwarte granietbakstenen
+Cobbled Black Granite=Zwarte granietkeien
+
+Blue Granite=Blauw graniet
+Blue Granite Block=Blauw granietblok
+Blue Granite Brick=Blauwe granietbakstenen
+Cracked Blue Granite Brick=Gebarsten blauwe granietbakstenen
+Cobbled Blue Granite=Blauwe granietkeien
+
+Gray Granite=Grijs graniet
+Gray Granite Block=Grijs granietblok
+Gray Granite Brick=Grijze granietbakstenen
+Cracked Gray Granite Brick=Gebarsten grijze granietbakstenen
+Cobbled Gray Granite=Grijze granietkeien
+
+Green Granite=Groen graniet
+Green Granite Block=Groen granietblok
+Green Granite Brick=Groene granietbakstenen
+Cracked Green Granite Brick=Gebarsten groene granietbakstenen
+Cobbled Green Granite=Groene granietkeien
+
+Pink Granite=Roze graniet
+Pink Granite Block=Roze granietblok
+Pink Granite Brick=Roze granietbakstenen
+Cracked Pink Granite Brick=Gebarsten roze granietbakstenen
+Cobbled Pink Granite=Roze granietkeien
+
+Red Granite=Rood graniet
+Red Granite Block=Rood granietblok
+Red Granite Brick=Rode granietbakstenen
+Cracked Red Granite Brick=Gebarsten rode granietbakstenen
+Cobbled Red Granite=Rode granietkeien
+
+White Granite=Wit graniet
+White Granite Block=Wit granietblok
+White Granite Brick=Witte granietbakstenen
+Cracked White Granite Brick=Gebarsten witte granietbakstenen
+Cobbled White Granite=Witte granietkeien
+
+Yellow Granite=Geel graniet
+Yellow Granite Block=Geel granietblok
+Yellow Granite Brick=Gele granietbakstenen
+Cracked Yellow Granite Brick=Gebarsten gele granietbakstenen
+Cobbled Yellow Granite=Gele granietkeien
+
+Heliodor=Heliodoor
+Heliodor Block=Heliodoorblok
+Heliodor Brick=Heliodoorbakstenen
+Cracked Heliodor Brick=Gebarsten heliodoorbakstenen
+
+Howlite=Howliet
+Howlite Block=Howlietblok
+Howlite Brick=Howlietbakstenen
+Cracked Howlite Brick=Gebarsten howlietbakstenen
+Cobbled Howlite=Howlietkeien
+
+Ilvaite=Ilvaiet
+Ilvaite Block=Ilvaietblok
+Ilvaite Brick=Ilvaietbakstenen
+Cracked Ilvaite Brick=Gebarsten ilvaietbakstenen
+Cobbled Ilvaite=Ilvaietkeien
+
+Jade=Jade
+Jade Block=Jadeblok
+Jade Brick=Jadebakstenen
+Cracked Jade Brick=Gebarsten jadebakstenen
+Cobbled Jade=Jadekeien
+
+Red Jasper=Rode jaspis
+Picture Jasper=Landschapsjaspis
+Red Jasper Block=Rood jaspisblok
+Red Jasper Brick=Rode jaspisbakstenen
+Cracked Red Jasper Brick=Gebarsten rode jaspisbakstenen
+Cobbled Red Jasper=Rode jaspiskeien
+
+Kyanite=Kyaniet
+Kyanite Block=Kyanietblok
+Kyanite Brick=Kyanietbakstenen
+Cracked Kyanite Brick=Gebarsten kyanietbakstenen
+Cobbled Kyanite=Kyanietkeien
+
+Lapis Lazuli=Lapis-lazuli
+Lapis Lazuli Block=Lapis-lazuliblok
+Lapis Lazuli Brick=Lapis-lazulibakstenen
+Cracked Lapis Lazuli Brick=Gebarsten lapis-lazulibakstenen
+
+Lepidolite=Lepidoliet
+Lepidolite Block=Lepidolietblok
+Lepidolite Brick=Lepidolietbakstenen
+Cracked Lepidolite Brick=Gebarsten lepidolietbakstenen
+Cobbled Lepidolite=Lepidolietkeien
+
+Blue Limestone=Blauwe kalksteen
+Blue Limestone Block=Blauw kalksteenblok
+Blue Limestone Brick=Blauwe kalksteenbakstenen
+Cracked Blue Limestone Brick=Gebarsten blauwe kalksteenbakstenen
+Cobbled Blue Limestone=Blauwe kalksteenkeien
+
+White Limestone=Witte kalksteen
+White Limestone Block=Wit kalksteenblok
+White Limestone Brick=Witte kalksteenbakstenen
+Cracked White Limestone Brick=Gebarsten witte kalksteenbakstenen
+Cobbled White Limestone=Witte kalksteenkeien
+
+Marble=Marmer
+Marble Block=Marmerblok
+Marble Brick=Marmerbakstenen
+Cracked Marble Brick=Gebarsten marmerbakstenen
+Cobbled Marble=Marmerkeien
+
+Moonstone=Maansteen
+Moonstone Block=Maansteenblok
+Moonstone Brick=Maansteenbakstenen
+Cracked Moonstone Brick=Gebarsten maansteenbakstenen
+
+Morion Quartz=Morionkwarts
+Morion Quartz Block=Morionkwartsblok
+Morion Quartz Brick=Morionkwartsbakstenen
+Cracked Morion Quartz Brick=Gebarsten morionkwartsbakstenen
+
+Mudstone=Moddersteen
+Mudstone Block=Moddersteenblok
+Cobbled Mudstone=Moddersteenkeien
+Mudstone Brick=Moddersteenbakstenen
+Cracked Mudstone Brick=Gebarsten moddersteenbakstenen
+
+Opal=Opaal
+
+Prasiolite=Prasioliet
+Prasiolite Block=Prasiolietblok
+Prasiolite Brick=Prasiolietbakstenen
+Cracked Prasiolite Brick=Gebarsten prasiolietbakstenen
+
+Pumice=Puimsteen
+Pumice Block=Puimsteenblok
+Pumice Brick=Puimsteenbakstenen
+Cracked Pumice Brick=Gebarsten puimsteenbakstenen
+
+Pyrite=Pyriet
+Pyrite Block=Pyrietblok
+Pyrite Brick=Pyrietbakstenen
+Cracked Pyrite Brick=Gebarsten pyrietbakstenen
+
+Quartz=Kwarts
+Quartz Block=Kwartsblok
+Quartz Brick=Kwartsbakstenen
+Cracked Quartz Brick=Gebarsten kwartsbakstenen
+
+Rhodonite=Rhodoniet
+Rhodonite Block=Rhodonietblok
+Rhodonite Brick=Rhodonietbakstenen
+Cracked Rhodonite Brick=Gebarsten rhodonietbakstenen
+Cobbled Rhodonite=Rhodonietkeien
+
+Rose Quartz=Rozenkwarts
+Rose Quartz Block=Rozenkwartsblok
+Rose Quartz Brick=Rozenkwartsbakstenen
+Cracked Rose Quartz Brick=Gebarsten rozenkwartsbakstenen
+
+Scoria=Scoria
+Scoria Block=Scoriablok
+Scoria Brick=Scoriabakstenen
+Cracked Scoria Brick=Gebarsten scoriabakstenen
+Cobbled Scoria=Scoriakeien
+
+Serpentine=Serpentijn
+Serpentine Block=Serpentijnblok
+Cobbled Serpentine=Serpentijnkeien
+Serpentine Brick=Serpentijnbakstenen
+Cracked Serpentine Brick=Gebarsten serpentijnbakstenen
+
+Shale=Schalie
+Shale Block=Schalieblok
+Shale Brick=Schaliebakstenen
+Cracked Shale Brick=Gebarsten schaliebakstenen
+Cobbled Shale=Schaliekeien
+
+Slate=Leisteen
+Slate Block=Leisteenblok
+Slate Brick=Leisteenbakstenen
+Cracked Slate Brick=Gebarsten leisteenbakstenen
+Cobbled Slate=Leisteenkeien
+Slate Tile=Leisteentegels
+
+Smokey Quartz=Rookkwarts
+Smokey Quartz Block=Rookkwartsblok
+Smokey Quartz Brick=Rookkwartsbakstenen
+Cracked Smokey Quartz Brick=Gebarsten rookkwartsbakstenen
+
+Soapstone=Speksteen
+Soapstone Block=Speksteenblok
+Soapstone Brick=Speksteenbakstenen
+Cracked Soapstone Brick=Gebarsten speksteenbakstenen
+
+Sodalite=Sodaliet
+Sodalite Block=Sodalietblok
+Cobbled Sodalite=Sodalietkeien
+Sodalite Brick=Sodalietbakstenen
+Cracked Sodalite Brick=Gebarsten sodalietbakstenen
+
+Sugilite=Sugiliet
+Sugilite Block=Sugilietblok
+Sugilite Brick=Sugilietbakstenen
+Cracked Sugilite Brick=Gebarsten sugilietbakstenen
+Cobbled Sugilite=Sugilietkeien
+
+Green Tourmaline=Groene toermalijn
+Green Tourmaline Block=Groen toermalijnblok
+Green Tourmaline Brick=Groene toermalijnbakstenen
+Cracked Green Tourmaline Brick=Gebarsten groene toermalijnbakstenen
+
+Paraiba Tourmaline=Paraíbatoermalijn
+Paraiba Tourmaline Block=Paraíbatoermalijnblok
+Paraiba Tourmaline Brick=Paraíbatoermalijnbakstenen
+Cracked Paraiba Tourmaline Brick=Gebarsten paraíbatoermalijnbakstenen
+
+Pink Tourmaline=Roze toermalijn
+Pink Tourmaline Block=Roze toermalijnblok
+Pink Tourmaline Brick=Roze toermalijnbakstenen
+Cracked Pink Tourmaline Brick=Gebarsten roze toermalijnbakstenen
+
+Travertine=Travertijn
+Travertine Block=Travertijnblok
+Cobbled Travertine=Travertijnkeien
+Travertine Brick=Travertijnbakstenen
+Cracked Travertine Brick=Gebarsten travertijnbakstenen
+
+Yellow Travertine=Geel travertijn
+Yellow Travertine Block=Geel travertijnblok
+Cobbled Yellow Travertine=Gele travertijnkeien
+Yellow Travertine Brick=Gele travertijnbakstenen
+Cracked Yellow Travertine Brick=Gebarsten gele travertijnbakstenen
+
+Beige Tuff=Beige tufsteen
+Beige Tuff Block=Beige tufsteenblok
+Cobbled Beige Tuff=Beige tufsteenkeien
+Beige Tuff Brick=Beige tufsteenbakstenen
+Cracked Beige Tuff Brick=Gebarsten beige tufsteenbakstenen
+
+Grey Tuff=Grijs tufsteen
+Grey Tuff Block=Grijs tufsteenblok
+Cobbled Grey Tuff=Grijze tufsteenkeien
+Grey Tuff Brick=Grijze tufsteenbakstenen
+Cracked Grey Tuff Brick=Gebarsten grijze tufsteenbakstenen
+
+Red Tuff=Rood tufsteen
+Red Tuff Block=Rood tufsteenblok
+Cobbled Red Tuff=Rode tufsteenkeien
+Red Tuff Brick=Rode tufsteenbakstenen
+Cracked Red Tuff Brick=Gebarsten rode tufsteenbakstenen
+
+Turquoise=Turkoois
+Sandstone Turquoise Ore=Turkooiserts in zandsteen
+Desert Sandstone Turquoise Ore=Turkooiserts in woestijnzandsteen
+Silver Sandstone Turquoise Ore=Turkooiserts in zilverzandsteen
+Turquoise Block=Turkooisblok
+Turquoise Brick=Turkooisbakstenen
+Cracked Turquoise Brick=Gebarsten turkooisbakstenen
+Cobbled Turquoise=Turkooiskeien
+Turquoise Pebble=Turkooiskiezel
+
+Vivianite=Vivianiet
+Vivianite Block=Vivianietblok
+Vivianite Brick=Vivianietbakstenen
+Cracked Vivianite Brick=Gebarsten vivianietbakstenen
+
+### wall.lua ###
+
+Aegirine Wall=Aegirienmuur
+Aegirine Brick Wall=Aegirienbaksteenmuur
+
+Blue Agate Wall=Blauwe agaatmuur
+Gray Agate Wall=Grijze agaatmuur
+Green Agate Wall=Groene agaatmuur
+Moss Agate Wall=Mosagaatmuur
+Orange Agate Wall=Oranje agaatmuur
+Purple Agate Wall=Paarse agaatmuur
+Red Agate Wall=Rode agaatmuur
+
+Amazonite Wall=Amazonietmuur
+Cobbled Amazonite Wall=Amazonietkeienmuur
+Amazonite Brick Wall=Amazonietbaksteenmuur
+Amazonite Block Wall=Amazonietblokmuur
+Cracked Amazonite Brick Wall=Gebarsten amazonietbaksteenmuur
+
+Amber Wall=Barnsteenmuur
+Amber Brick Wall=Barnsteenbaksteenmuur
+Amber Block Wall=Barnsteenblokmuur
+Cracked Amber Brick Wall=Gebarsten barnsteenbaksteenmuur
+
+Amethyst Wall=Amethistmuur
+Amethyst Brick Wall=Amethistbaksteenmuur
+Amethyst Block Wall=Amethistblokmuur
+Cracked Amethyst Brick Wall=Gebarsten amethistbaksteenmuur
+
+Ammolite=Ammoliet
+
+Andesite Wall=Andesietmuur
+Andesite Block Wall=Andesietblokmuur
+Andesite Brick Wall=Andesietbaksteenmuur
+Cracked Andesite Brick Wall=Gebarsten andesietbaksteenmuur
+Cobbled Andesite Wall=Andesietkeienmuur
+
+Basalt Wall=Basaltmuur
+Basalt Block Wall=Basaltblokmuur
+Basalt Brick Wall=Basaltbaksteenmuur
+Cracked Basalt Brick Wall=Gebarsten basaltbaksteenmuur
+Cobbled Basalt Wall=Basaltkeienmuur
+Basalt Tile Wall=Basalttegelmuur
+
+Black Moonstone Wall=Zwarte maansteenmuur
+Black Moonstone Brick Wall=Zwarte maansteenbaksteenmuur
+Black Moonstone Block Wall=Zwarte maansteenblokmuur
+Cracked Black Moonstone Brick Wall=Gebarsten zwarte maansteenbaksteenmuur
+
+Calcite Wall=Calcietmuur
+Calcite Brick Wall=Calcietbaksteenmuur
+Calcite Block Wall=Calcietblokmuur
+Cracked Calcite Brick Wall=Gebarsten calcietbaksteenmuur
+
+Grey Calcite Wall=Grijze calcietmuur
+Grey Calcite Brick Wall=Grijze calcietbaksteenmuur
+Grey Calcite Block Wall=Grijze calcietblokmuur
+Cracked Grey Calcite Brick Wall=Gebarsten grijze calcietbaksteenmuur
+
+Orange Calcite Wall=Oranje calcietmuur
+Orange Calcite Brick Wall=Oranje calcietbaksteenmuur
+Orange Calcite Block Wall=Oranje calcietblokmuur
+Cracked Orange Calcite Brick Wall=Gebarsten oranje calcietbaksteenmuur
+
+Carnotite Wall=Carnotietmuur
+Carnotite Brick Wall=Carnotietbaksteenmuur
+Carnotite Block Wall=Carnotietblokmuur
+Cracked Carnotite Brick Wall=Gebarsten carnotietbaksteenmuur
+Cobbled Carnotite Wall=Carnotietkeienmuur
+
+Celestine Wall=Celestienmuur
+Celestine Brick Wall=Celestienbaksteenmuur
+Celestine Block Wall=Celestienblokmuur
+Cracked Celestine Brick Wall=Gebarsten celestienbaksteenmuur
+
+Chalcanthite Wall=Chalcanthietmuur
+Chalcanthite Brick Wall=Chalcanthietbaksteenmuur
+Chalcanthite Block Wall=Chalcanthietblokmuur
+Cracked Chalcanthite Brick Wall=Gebarsten chalcanthietbaksteenmuur
+Cobbled Chalcanthite Wall=Chalcanthietkeienmuur
+
+Chrysoprase Wall=Chrysopraasmuur
+Chrysoprase Brick Wall=Chrysopraasbaksteenmuur
+Chrysoprase Block Wall=Chrysopraasblokmuur
+Cracked Chrysoprase Brick Wall=Gebarsten chrysopraasbaksteenmuur
+
+Citrine Wall=Citrienmuur
+Citrine Brick Wall=Citrienbaksteenmuur
+Citrine Block Wall=Citrienblokmuur
+Cracked Citrine Brick Wall=Gebarsten citrienbaksteenmuur
+
+Covellite Wall=Covellietmuur
+Covellite Brick Wall=Covellietbaksteenmuur
+Covellite Block Wall=Covellietblokmuur
+Cracked Covellite Brick Wall=Gebarsten covellietbaksteenmuur
+Cobbled Covellite Wall=Covellietkeienmuur
+
+Crocoite Wall=Crocoietmuur
+Crocoite Brick Wall=Crocoietbaksteenmuur
+Crocoite Block Wall=Crocoietblokmuur
+Cracked Crocoite Brick Wall=Gebarsten crocoietbaksteenmuur
+
+Diorite Wall=Diorietmuur
+Diorite Brick Wall=Diorietbaksteenmuur
+Diorite Block Wall=Diorietblokmuur
+Cracked Diorite Brick Wall=Gebarsten diorietbaksteenmuur
+Cobbled Diorite Wall=Diorietkeienmuur
+
+Erythrite Wall=Erythrietmuur
+Erythrite Brick Wall=Erythrietbaksteenmuur
+Erythrite Block Wall=Erythrietblokmuur
+Cracked Erythrite Brick Wall=Gebarsten erythrietbaksteenmuur
+
+Eudialite Wall=Eudialietmuur
+Eudialite Brick Wall=Eudialietbaksteenmuur
+Eudialite Block Wall=Eudialietblokmuur
+Cracked Eudialite Brick Wall=Gebarsten eudialietbaksteenmuur
+
+Fluorite Wall=Fluorietmuur
+Fluorite Brick Wall=Fluorietbaksteenmuur
+Fluorite Block Wall=Fluorietblokmuur
+Cracked Fluorite Brick Wall=Gebarsten fluorietbaksteenmuur
+
+Gabbro Wall=Gabbromuur
+Cobbled Gabbro Wall=Gabbrokeienmuur
+Gabbro Brick Wall=Gabbrobaksteenmuur
+Gabbro Block Wall=Gabbroblokmuur
+Cracked Gabbro Brick Wall=Gebarsten gabbrobaksteenmuur
+
+Galena Wall=Galenietmuur
+Galena Brick Wall=Galenietbaksteenmuur
+Galena Block Wall=Galenietblokmuur
+Cracked Galena Brick Wall=Gebarsten galenietbaksteenmuur
+
+Geyserite Wall=Geyserietmuur
+Geyserite Block Wall=Geyserietblokmuur
+Cobbled Geyserite Wall=Geyserietkeienmuur
+Geyserite Brick Wall=Geyserietbaksteenmuur
+Cracked Geyserite Brick Wall=Gebarsten geyserietbaksteenmuur
+
+Gneiss Wall=Gneismuur
+Gneiss Block Wall=Gneisblokmuur
+Cobbled Gneiss Wall=Gneiskeienmuur
+Gneiss Brick Wall=Gneisbaksteenmuur
+Cracked Gneiss Brick Wall=Gebarsten gneisbaksteenmuur
+
+Black Granite Wall=Zwarte granietmuur
+Black Granite Brick Wall=Zwarte granietbaksteenmuur
+Black Granite Block Wall=Zwarte granietblokmuur
+Cracked Black Granite Brick Wall=Gebarsten zwarte granietbaksteenmuur
+Cobbled Black Granite Wall=Zwarte granietkeienmuur
+
+Blue Granite Wall=Blauwe granietmuur
+Blue Granite Brick Wall=Blauwe granietbaksteenmuur
+Blue Granite Block Wall=Blauwe granietblokmuur
+Cracked Blue Granite Brick Wall=Gebarsten blauwe granietbaksteenmuur
+Cobbled Blue Granite Wall=Blauwe granietkeienmuur
+
+Gray Granite Wall=Grijze granietmuur
+Gray Granite Brick Wall=Grijze granietbaksteenmuur
+Gray Granite Block Wall=Grijze granietblokmuur
+Cracked Gray Granite Brick Wall=Gebarsten grijze granietbaksteenmuur
+Cobbled Gray Granite Wall=Grijze granietkeienmuur
+
+Green Granite Wall=Groene granietmuur
+Green Granite Brick Wall=Groene granietbaksteenmuur
+Green Granite Block Wall=Groene granietblokmuur
+Cracked Green Granite Brick Wall=Gebarsten groene granietbaksteenmuur
+Cobbled Green Granite Wall=Groene granietkeienmuur
+
+Pink Granite Wall=Roze granietmuur
+Pink Granite Brick Wall=Roze granietbaksteenmuur
+Pink Granite Block Wall=Roze granietblokmuur
+Cracked Pink Granite Brick Wall=Gebarsten roze granietbaksteenmuur
+Cobbled Pink Granite Wall=Roze granietkeienmuur
+
+Red Granite Wall=Rode granietmuur
+Red Granite Brick Wall=Rode granietbaksteenmuur
+Red Granite Block Wall=Rode granietblokmuur
+Cracked Red Granite Brick Wall=Gebarsten rode granietbaksteenmuur
+Cobbled Red Granite Wall=Rode granietkeienmuur
+
+White Granite Wall=Witte granietmuur
+White Granite Brick Wall=Witte granietbaksteenmuur
+White Granite Block Wall=Witte granietblokmuur
+Cracked White Granite Brick Wall=Gebarsten witte granietbaksteenmuur
+Cobbled White Granite Wall=Witte granietkeienmuur
+
+Yellow Granite Wall=Gele granietmuur
+Yellow Granite Brick Wall=Gele granietbaksteenmuur
+Yellow Granite Block Wall=Gele granietblokmuur
+Cracked Yellow Granite Brick Wall=Gebarsten gele granietbaksteenmuur
+Cobbled Yellow Granite Wall=Gele granietkeienmuur
+
+Heliodor Wall=Heliodoormuur
+Heliodor Brick Wall=Heliodoorbaksteenmuur
+Heliodor Block Wall=Heliodoorblokmuur
+Cracked Heliodor Brick Wall=Gebarsten heliodoorbaksteenmuur
+
+Howlite Wall=Howlietmuur
+Howlite Brick Wall=Howlietbaksteenmuur
+Howlite Block Wall=Howlietblokmuur
+Cracked Howlite Brick Wall=Gebarsten howlietbaksteenmuur
+Cobbled Howlite Wall=Howlietkeienmuur
+
+Ilvaite Wall=Ilvaietmuur
+Ilvaite Brick Wall=Ilvaietbaksteenmuur
+Ilvaite Block Wall=Ilvaietblokmuur
+Cracked Ilvaite Brick Wall=Gebarsten ilvaietbaksteenmuur
+Cobbled Ilvaite Wall=Ilvaietkeienmuur
+
+Jade Wall=Jademuur
+Jade Brick Wall=Jadebaksteenmuur
+Jade Block Wall=Jadeblokmuur
+Cracked Jade Brick Wall=Gebarsten jadebaksteenmuur
+Cobbled Jade Wall=Jadekeienmuur
+
+Red Jasper Wall=Rode jaspismuur
+Red Jasper Brick Wall=Rode jaspisbaksteenmuur
+Red Jasper Block Wall=Rode jaspisblokmuur
+Cracked Red Jasper Brick Wall=Gebarsten rode jaspisbaksteenmuur
+Cobbled Red Jasper Wall=Rode jaspiskeienmuur
+
+Kyanite Wall=Kyanietmuur
+Kyanite Brick Wall=Kyanietbaksteenmuur
+Kyanite Block Wall=Kyanietblokmuur
+Cracked Kyanite Brick Wall=Gebarsten kyanietbaksteenmuur
+Cobbled Kyanite Wall=Kyanietkeienmuur
+
+Lapis Lazuli Wall=Lapis-lazulimuur
+Lapis Lazuli Brick Wall=Lapis-lazulibaksteenmuur
+Lapis Lazuli Block Wall=Lapis-lazuliblokmuur
+Cracked Lapis Lazuli Brick Wall=Gebarsten lapis-lazulibaksteenmuur
+
+Lepidolite Wall=Lepidolietmuur
+Lepidolite Brick Wall=Lepidolietbaksteenmuur
+Lepidolite Block Wall=Lepidolietblokmuur
+Cracked Lepidolite Brick Wall=Gebarsten lepidolietbaksteenmuur
+Cobbled Lepidolite Wall=Lepidolietkeienmuur
+
+Blue Limestone Wall=Blauwe kalksteenmuur
+Blue Limestone Brick Wall=Blauwe kalksteenbaksteenmuur
+Blue Limestone Block Wall=Blauwe kalksteenblokmuur
+Cracked Blue Limestone Brick Wall=Gebarsten blauwe kalksteenbaksteenmuur
+Cobbled Blue Limestone Wall=Blauwe kalksteenkeienmuur
+
+White Limestone Wall=Witte kalksteenmuur
+White Limestone Brick Wall=Witte kalksteenbaksteenmuur
+White Limestone Block Wall=Witte kalksteenblokmuur
+Cracked White Limestone Brick Wall=Gebarsten witte kalksteenbaksteenmuur
+Cobbled White Limestone Wall=Witte kalksteenkeienmuur
+
+Marble Wall=Marmermuur
+Marble Brick Wall=Marmerbaksteenmuur
+Marble Block Wall=Marmerblokmuur
+Cracked Marble Brick Wall=Gebarsten marmerbaksteenmuur
+Cobbled Marble Wall=Marmerkeienmuur
+
+Moonstone Wall=Maansteenmuur
+Moonstone Brick Wall=Maansteenbaksteenmuur
+Moonstone Block Wall=Maansteenblokmuur
+Cracked Moonstone Brick Wall=Gebarsten maansteenbaksteenmuur
+
+Morion Quartz Wall=Morionkwartsmuur
+Morion Quartz Brick Wall=Morionkwartsbaksteenmuur
+Morion Quartz Block Wall=Morionkwartsblokmuur
+Cracked Morion Quartz Brick Wall=Gebarsten morionkwartsbaksteenmuur
+
+Mudstone Wall=Moddersteenmuur
+Cobbled Mudstone Wall=Moddersteenkeienmuur
+Mudstone Brick Wall=Moddersteenbaksteenmuur
+Mudstone Block Wall=Moddersteenblokmuur
+Cracked Mudstone Brick Wall=Gebarsten moddersteenbaksteenmuur
+
+Prasiolite Wall=Prasiolietmuur
+Prasiolite Brick Wall=Prasiolietbaksteenmuur
+Prasiolite Block Wall=Prasiolietblokmuur
+Cracked Prasiolite Brick Wall=Gebarsten prasiolietbaksteenmuur
+
+Pumice Wall=Puimsteenmuur
+Pumice Brick Wall=Puimsteenbaksteenmuur
+Pumice Block Wall=Puimsteenblokmuur
+Cracked Pumice Brick Wall=Gebarsten puimsteenbaksteenmuur
+
+Pyrite Wall=Pyrietmuur
+Pyrite Brick Wall=Pyrietbaksteenmuur
+Pyrite Block Wall=Pyrietblokmuur
+Cracked Pyrite Brick Wall=Gebarsten pyrietbaksteenmuur
+
+Quartz Wall=Kwartsmuur
+Quartz Brick Wall=Kwartsbaksteenmuur
+Quartz Block Wall=Kwartsblokmuur
+Cracked Quartz Brick Wall=Gebarsten kwartsbaksteenmuur
+
+Rhodonite Wall=Rhodonietmuur
+Rhodonite Brick Wall=Rhodonietbaksteenmuur
+Rhodonite Block Wall=Rhodonietblokmuur
+Cracked Rhodonite Brick Wall=Gebarsten rhodonietbaksteenmuur
+Cobbled Rhodonite Wall=Rhodonietkeienmuur
+
+Rose Quartz Wall=Rozenkwartsmuur
+Rose Quartz Brick Wall=Rozenkwartsbaksteenmuur
+Rose Quartz Block Wall=Rozenkwartsblokmuur
+Cracked Rose Quartz Brick Wall=Gebarsten rozenkwartsbaksteenmuur
+
+Scoria Wall=Scoriamuur
+Scoria Brick Wall=Scoriabaksteenmuur
+Scoria Block Wall=Scoriablokmuur
+Cracked Scoria Brick Wall=Gebarsten scoriabaksteenmuur
+Cobbled Scoria Wall=Scoriakeienmuur
+
+Serpentine Wall=Serpentijnmuur
+Cobbled Serpentine Wall=Serpentijnkeienmuur
+Serpentine Brick Wall=Serpentijnbaksteenmuur
+Serpentine Block Wall=Serpentijnblokmuur
+Cracked Serpentine Brick Wall=Gebarsten serpentijnbaksteenmuur
+
+Shale Wall=Schaliemuur
+Shale Brick Wall=Schaliebaksteenmuur
+Shale Block Wall=Schalieblokmuur
+Cracked Shale Brick Wall=Gebarsten schaliebaksteenmuur
+Cobbled Shale Wall=Schaliekeienmuur
+
+Slate Wall=Leisteenmuur
+Slate Brick Wall=Leisteenbaksteenmuur
+Slate Block Wall=Leisteenblokmuur
+Cracked Slate Brick Wall=Gebarsten leisteenbaksteenmuur
+Cobbled Slate Wall=Leisteenkeienmuur
+Slate Tile Wall=Leisteentegelmuur
+
+Smokey Quartz Wall=Rookkwartsmuur
+Smokey Quartz Brick Wall=Rookkwartsbaksteenmuur
+Smokey Quartz Block Wall=Rookkwartsblokmuur
+Cracked Smokey Quartz Brick Wall=Gebarsten rookkwartsbaksteenmuur
+
+Soapstone Wall=Speksteenmuur
+Soapstone Brick Wall=Speksteenbaksteenmuur
+Soapstone Block Wall=Speksteenblokmuur
+Cracked Soapstone Brick Wall=Gebarsten speksteenbaksteenmuur
+
+Sodalite Wall=Sodalietmuur
+Cobbled Sodalite Wall=Sodalietkeienmuur
+Sodalite Brick Wall=Sodalietbaksteenmuur
+Sodalite Block Wall=Sodalietblokmuur
+Cracked Sodalite Brick Wall=Gebarsten sodalietbaksteenmuur
+
+Sugilite Wall=Sugilietmuur
+Sugilite Brick Wall=Sugilietbaksteenmuur
+Sugilite Block Wall=Sugilietblokmuur
+Cracked Sugilite Brick Wall=Gebarsten sugilietbaksteenmuur
+Cobbled Sugilite Wall=Sugilietkeienmuur
+
+Green Tourmaline Wall=Groene toermalijnmuur
+Green Tourmaline Brick Wall=Groene toermalijnbaksteenmuur
+Green Tourmaline Block Wall=Groene toermalijnblokmuur
+Cracked Green Tourmaline Brick Wall=Gebarsten groene toermalijnbaksteenmuur
+
+Paraiba Tourmaline Wall=Paraíbatoermalijnmuur
+Paraiba Tourmaline Brick Wall=Paraíbatoermalijnbaksteenmuur
+Paraiba Tourmaline Block Wall=Paraíbatoermalijnblokmuur
+Cracked Paraiba Tourmaline Brick Wall=Gebarsten paraíbatoermalijnbaksteenmuur
+
+Pink Tourmaline Wall=Roze toermalijnmuur
+Pink Tourmaline Brick Wall=Roze toermalijnbaksteenmuur
+Pink Tourmaline Block Wall=Roze toermalijnblokmuur
+Cracked Pink Tourmaline Brick Wall=Gebarsten roze toermalijnbaksteenmuur
+
+Travertine Wall=Travertijnmuur
+Cobbled Travertine Wall=Travertijnkeienmuur
+Travertine Brick Wall=Travertijnbaksteenmuur
+Travertine Block Wall=Travertijnblokmuur
+Cracked Travertine Brick Wall=Gebarsten travertijnbaksteenmuur
+
+Yellow Travertine Wall=Gele travertijnmuur
+Cobbled Yellow Travertine Wall=Gele travertijnkeienmuur
+Yellow Travertine Brick Wall=Gele travertijnbaksteenmuur
+Yellow Travertine Block Wall=Gele travertijnblokmuur
+Cracked Yellow Travertine Brick Wall=Gebarsten gele travertijnbaksteenmuur
+
+Beige Tuff Wall=Beige tufsteenmuur
+Cobbled Beige Tuff Wall=Beige tufsteenkeienmuur
+Beige Tuff Block Wall=Beige tufsteenblokmuur
+Beige Tuff Brick Wall=Beige tufsteenbaksteenmuur
+Cracked Beige Tuff Brick Wall=Gebarsten beige tufsteenbaksteenmuur
+
+Grey Tuff Wall=Grijze tufsteenmuur
+Cobbled Grey Tuff Wall=Grijze tufsteenkeienmuur
+Grey Tuff Block Wall=Grijze tufsteenblokmuur
+Grey Tuff Brick Wall=Grijze tufsteenbaksteenmuur
+Cracked Grey Tuff Brick Wall=Gebarsten grijze tufsteenbaksteenmuur
+
+Red Tuff Wall=Rode tufsteenmuur
+Cobbled Red Tuff Wall=Rode tufsteenkeienmuur
+Red Tuff Block Wall=Rode tufsteenblokmuur
+Red Tuff Brick Wall=Rode tufsteenbaksteenmuur
+Cracked Red Tuff Brick Wall=Gebarsten rode tufsteenbaksteenmuur
+
+Turquoise Wall=Turkooismuur
+Turquoise Brick Wall=Turkooisbaksteenmuur
+Turquoise Block Wall=Turkooisblokmuur
+Cracked Turquoise Brick Wall=Gebarsten turkooisbaksteenmuur
+Cobbled Turquoise Wall=Turkooiskeienmuur
+
+Vivianite Wall=Vivianietmuur
+Vivianite Brick Wall=Vivianietbaksteenmuur
+Vivianite Block Wall=Vivianietblokmuur
+Cracked Vivianite Brick Wall=Gebarsten vivianietbaksteenmuur
+
+### stairs.lua ###
+
+Aegirine Slab=Aegirienplaat
+
+Blue Agate Slab=Blauwe agaatplaat
+Gray Agate Slab=Grijze agaatplaat
+Green Agate Slab=Groene agaatplaat
+Moss Agate Slab=Mosagaatplaat
+Orange Agate Slab=Oranje agaatplaat
+Purple Agate Slab=Paarse agaatplaat
+Red Agate Slab=Rode agaatplaat
+
+Amazonite Slab=Amazonietplaat
+Cobbled Amazonite Slab=Amazonietkeienplaat
+Amazonite Brick Slab=Amazonietbaksteenplaat
+Amazonite Block Slab=Amazonietblokplaat
+Cracked Amazonite Brick Slab=Gebarsten amazonietbaksteenplaat
+
+Amber Slab=Barnsteenplaat
+Amber Brick Slab=Barnsteenbaksteenplaat
+Amber Block Slab=Barnsteenblokplaat
+Cracked Amber Brick Slab=Gebarsten barnsteenbaksteenplaat
+
+Amethyst Slab=Amethistplaat
+Amethyst Brick Slab=Amethistbaksteenplaat
+Amethyst Block Slab=Amethistblokplaat
+Cracked Amethyst Brick Slab=Gebarsten amethistbaksteenplaat
+
+Andesite Slab=Andesietplaat
+Andesite Block Slab=Andesietblokplaat
+Cobbled Andesite Slab=Andesietkeienplaat
+Andesite Brick Slab=Andesietbaksteenplaat
+Cracked Andesite Brick Slab=Gebarsten andesietbaksteenplaat
+
+Basalt Slab=Basaltplaat
+Basalt Block Slab=Basaltblokplaat
+Basalt Brick Slab=Basaltbaksteenplaat
+Cracked Basalt Brick Slab=Gebarsten basaltbaksteenplaat
+Cobbled Basalt Slab=Basaltkeienplaat
+Basalt Tile Slab=Basalttegelplaat
+
+Black Moonstone Slab=Zwarte maansteenplaat
+Black Moonstone Brick Slab=Zwarte maansteenbaksteenplaat
+Black Moonstone Block Slab=Zwarte maansteenblokplaat
+Cracked Black Moonstone Brick Slab=Gebarsten zwarte maansteenbaksteenplaat
+
+Calcite Slab=Calcietplaat
+Calcite Brick Slab=Calcietbaksteenplaat
+Calcite Block Slab=Calcietblokplaat
+Cracked Calcite Brick Slab=Gebarsten calcietbaksteenplaat
+
+Grey Calcite Slab=Grijze calcietplaat
+Grey Calcite Brick Slab=Grijze calcietbaksteenplaat
+Grey Calcite Block Slab=Grijze calcietblokplaat
+Cracked Grey Calcite Brick Slab=Gebarsten grijze calcietbaksteenplaat
+
+Orange Calcite Slab=Oranje calcietplaat
+Orange Calcite Brick Slab=Oranje calcietbaksteenplaat
+Orange Calcite Block Slab=Oranje calcietblokplaat
+Cracked Orange Calcite Brick Slab=Gebarsten oranje calcietbaksteenplaat
+
+Carnotite Slab=Carnotietplaat
+Carnotite Brick Slab=Carnotietbaksteenplaat
+Carnotite Block Slab=Carnotietblokplaat
+Cracked Carnotite Brick Slab=Gebarsten carnotietbaksteenplaat
+Cobbled Carnotite Slab=Carnotietkeienplaat
+
+Celestine Slab=Celestienplaat
+Celestine Brick Slab=Celestienbaksteenplaat
+Celestine Block Slab=Celestienblokplaat
+Cracked Celestine Brick Slab=Gebarsten celestienbaksteenplaat
+
+Chalcanthite Slab=Chalcanthietplaat
+Chalcanthite Brick Slab=Chalcanthietbaksteenplaat
+Chalcanthite Block Slab=Chalcanthietblokplaat
+Cracked Chalcanthite Brick Slab=Gebarsten chalcanthietbaksteenplaat
+Cobbled Chalcanthite Slab=Chalcanthietkeienplaat
+
+Chrysoprase Slab=Chrysopraasplaat
+Chrysoprase Brick Slab=Chrysopraasbaksteenplaat
+Chrysoprase Block Slab=Chrysopraasblokplaat
+Cracked Chrysoprase Brick Slab=Gebarsten chrysopraasbaksteenplaat
+
+Citrine Slab=Citrienplaat
+Citrine Brick Slab=Citrienbaksteenplaat
+Citrine Block Slab=Citrienblokplaat
+Cracked Citrine Brick Slab=Gebarsten citrienbaksteenplaat
+
+Covellite Slab=Covellietplaat
+Covellite Brick Slab=Covellietbaksteenplaat
+Covellite Block Slab=Covellietblokplaat
+Cracked Covellite Brick Slab=Gebarsten covellietbaksteenplaat
+Cobbled Covellite Slab=Covellietkeienplaat
+
+Crocoite Slab=Crocoietplaat
+Crocoite Brick Slab=Crocoietbaksteenplaat
+Crocoite Block Slab=Crocoietblokplaat
+Cracked Crocoite Brick Slab=Gebarsten crocoietbaksteenplaat
+
+Diorite Slab=Diorietplaat
+Diorite Brick Slab=Diorietbaksteenplaat
+Diorite Block Slab=Diorietblokplaat
+Cracked Diorite Brick Slab=Gebarsten diorietbaksteenplaat
+Cobbled Diorite Slab=Diorietkeienplaat
+
+Erythrite Slab=Erythrietplaat
+Erythrite Brick Slab=Erythrietbaksteenplaat
+Erythrite Block Slab=Erythrietblokplaat
+Cracked Erythrite Brick Slab=Gebarsten erythrietbaksteenplaat
+
+Eudialite Slab=Eudialietplaat
+Eudialite Brick Slab=Eudialietbaksteenplaat
+Eudialite Block Slab=Eudialietblokplaat
+Cracked Eudialite Brick Slab=Gebarsten eudialietbaksteenplaat
+
+Fluorite Slab=Fluorietplaat
+Fluorite Brick Slab=Fluorietbaksteenplaat
+Fluorite Block Slab=Fluorietblokplaat
+Cracked Fluorite Brick Slab=Gebarsten fluorietbaksteenplaat
+
+Gabbro Slab=Gabbroplaat
+Cobbled Gabbro Slab=Gabbrokeienplaat
+Gabbro Brick Slab=Gabbrobaksteenplaat
+Gabbro Block Slab=Gabbroblokplaat
+Cracked Gabbro Brick Slab=Gebarsten gabbrobaksteenplaat
+
+Galena Slab=Galenietplaat
+Galena Brick Slab=Galenietbaksteenplaat
+Galena Block Slab=Galenietblokplaat
+Cracked Galena Brick Slab=Gebarsten galenietbaksteenplaat
+
+Geyserite Slab=Geyserietplaat
+Geyserite Block Slab=Geyserietblokplaat
+Cobbled Geyserite Slab=Geyserietkeienplaat
+Geyserite Brick Slab=Geyserietbaksteenplaat
+Cracked Geyserite Brick Slab=Gebarsten geyserietbaksteenplaat
+
+Gneiss Slab=Gneisplaat
+Gneiss Block Slab=Gneisblokplaat
+Cobbled Gneiss Slab=Gneiskeienplaat
+Gneiss Brick Slab=Gneisbaksteenplaat
+Cracked Gneiss Brick Slab=Gebarsten gneisbaksteenplaat
+
+Black Granite Slab=Zwarte granietplaat
+Black Granite Brick Slab=Zwarte granietbaksteenplaat
+Black Granite Block Slab=Zwarte granietblokplaat
+Cracked Black Granite Brick Slab=Gebarsten zwarte granietbaksteenplaat
+Cobbled Black Granite Slab=Zwarte granietkeienplaat
+
+Blue Granite Slab=Blauwe granietplaat
+Blue Granite Brick Slab=Blauwe granietbaksteenplaat
+Blue Granite Block Slab=Blauwe granietblokplaat
+Cracked Blue Granite Brick Slab=Gebarsten blauwe granietbaksteenplaat
+Cobbled Blue Granite Slab=Blauwe granietkeienplaat
+
+Gray Granite Slab=Grijze granietplaat
+Gray Granite Brick Slab=Grijze granietbaksteenplaat
+Gray Granite Block Slab=Grijze granietblokplaat
+Cracked Gray Granite Brick Slab=Gebarsten grijze granietbaksteenplaat
+Cobbled Gray Granite Slab=Grijze granietkeienplaat
+
+Green Granite Slab=Groene granietplaat
+Green Granite Brick Slab=Groene granietbaksteenplaat
+Green Granite Block Slab=Groene granietblokplaat
+Cracked Green Granite Brick Slab=Gebarsten groene granietbaksteenplaat
+Cobbled Green Granite Slab=Groene granietkeienplaat
+
+Pink Granite Slab=Roze granietplaat
+Pink Granite Brick Slab=Roze granietbaksteenplaat
+Pink Granite Block Slab=Roze granietblokplaat
+Cracked Pink Granite Brick Slab=Gebarsten roze granietbaksteenplaat
+Cobbled Pink Granite Slab=Roze granietkeienplaat
+
+Red Granite Slab=Rode granietplaat
+Red Granite Brick Slab=Rode granietbaksteenplaat
+Red Granite Block Slab=Rode granietblokplaat
+Cracked Red Granite Brick Slab=Gebarsten rode granietbaksteenplaat
+Cobbled Red Granite Slab=Rode granietkeienplaat
+
+White Granite Slab=Witte granietplaat
+White Granite Brick Slab=Witte granietbaksteenplaat
+White Granite Block Slab=Witte granietblokplaat
+Cracked White Granite Brick Slab=Gebarsten witte granietbaksteenplaat
+Cobbled White Granite Slab=Witte granietkeienplaat
+
+Yellow Granite Slab=Gele granietplaat
+Yellow Granite Brick Slab=Gele granietbaksteenplaat
+Yellow Granite Block Slab=Gele granietblokplaat
+Cracked Yellow Granite Brick Slab=Gebarsten gele granietbaksteenplaat
+Cobbled Yellow Granite Slab=Gele granietkeienplaat
+
+Heliodor Slab=Heliodoorplaat
+Heliodor Brick Slab=Heliodoorbaksteenplaat
+Heliodor Block Slab=Heliodoorblokplaat
+Cracked Heliodor Brick Slab=Gebarsten heliodoorbaksteenplaat
+
+Howlite Slab=Howlietplaat
+Howlite Brick Slab=Howlietbaksteenplaat
+Howlite Block Slab=Howlietblokplaat
+Cracked Howlite Brick Slab=Gebarsten howlietbaksteenplaat
+Cobbled Howlite Slab=Howlietkeienplaat
+
+Ilvaite Slab=Ilvaietplaat
+Ilvaite Brick Slab=Ilvaietbaksteenplaat
+Ilvaite Block Slab=Ilvaietblokplaat
+Cracked Ilvaite Brick Slab=Gebarsten ilvaietbaksteenplaat
+Cobbled Ilvaite Slab=Ilvaietkeienplaat
+
+Jade Slab=Jadeplaat
+Jade Brick Slab=Jadebaksteenplaat
+Jade Block Slab=Jadeblokplaat
+Cracked Jade Brick Slab=Gebarsten jadebaksteenplaat
+Cobbled Jade Slab=Jadekeienplaat
+
+Red Jasper Slab=Rode jaspisplaat
+Red Jasper Brick Slab=Rode jaspisbaksteenplaat
+Red Jasper Block Slab=Rode jaspisblokplaat
+Cracked Red Jasper Brick Slab=Gebarsten rode jaspisbaksteenplaat
+Cobbled Red Jasper Slab=Rode jaspiskeienplaat
+
+Kyanite Slab=Kyanietplaat
+Kyanite Brick Slab=Kyanietbaksteenplaat
+Kyanite Block Slab=Kyanietblokplaat
+Cracked Kyanite Brick Slab=Gebarsten kyanietbaksteenplaat
+Cobbled Kyanite Slab=Kyanietkeienplaat
+
+Lapis Lazuli Slab=Lapis-lazuliplaat
+Lapis Lazuli Brick Slab=Lapis-lazulibaksteenplaat
+Lapis Lazuli Block Slab=Lapis-lazuliblokplaat
+Cracked Lapis Lazuli Brick Slab=Gebarsten lapis-lazulibaksteenplaat
+
+Lepidolite Slab=Lepidolietplaat
+Lepidolite Brick Slab=Lepidolietbaksteenplaat
+Lepidolite Block Slab=Lepidolietblokplaat
+Cracked Lepidolite Brick Slab=Gebarsten lepidolietbaksteenplaat
+Cobbled Lepidolite Slab=Lepidolietkeienplaat
+
+Blue Limestone Slab=Blauwe kalksteenplaat
+Blue Limestone Brick Slab=Blauwe kalksteenbaksteenplaat
+Blue Limestone Block Slab=Blauwe kalksteenblokplaat
+Cracked Blue Limestone Brick Slab=Gebarsten blauwe kalksteenbaksteenplaat
+Cobbled Blue Limestone Slab=Blauwe kalksteenkeienplaat
+
+White Limestone Slab=Witte kalksteenplaat
+White Limestone Brick Slab=Witte kalksteenbaksteenplaat
+White Limestone Block Slab=Witte kalksteenblokplaat
+Cracked White Limestone Brick Slab=Gebarsten witte kalksteenbaksteenplaat
+Cobbled White Limestone Slab=Witte kalksteenkeienplaat
+
+Marble Slab=Marmerplaat
+Marble Brick Slab=Marmerbaksteenplaat
+Marble Block Slab=Marmerblokplaat
+Cracked Marble Brick Slab=Gebarsten marmerbaksteenplaat
+Cobbled Marble Slab=Marmerkeienplaat
+
+Moonstone Slab=Maansteenplaat
+Moonstone Brick Slab=Maansteenbaksteenplaat
+Moonstone Block Slab=Maansteenblokplaat
+Cracked Moonstone Brick Slab=Gebarsten maansteenbaksteenplaat
+
+Morion Quartz Slab=Morionkwartsplaat
+Morion Quartz Brick Slab=Morionkwartsbaksteenplaat
+Morion Quartz Block Slab=Morionkwartsblokplaat
+Cracked Morion Quartz Brick Slab=Gebarsten morionkwartsbaksteenplaat
+
+Mudstone Slab=Moddersteenplaat
+Cobbled Mudstone Slab=Moddersteenkeienplaat
+Mudstone Brick Slab=Moddersteenbaksteenplaat
+Mudstone Block Slab=Moddersteenblokplaat
+Cracked Mudstone Brick Slab=Gebarsten moddersteenbaksteenplaat
+
+Prasiolite Slab=Prasiolietplaat
+Prasiolite Brick Slab=Prasiolietbaksteenplaat
+Prasiolite Block Slab=Prasiolietblokplaat
+Cracked Prasiolite Brick Slab=Gebarsten prasiolietbaksteenplaat
+
+Pumice Slab=Puimsteenplaat
+Pumice Brick Slab=Puimsteenbaksteenplaat
+Pumice Block Slab=Puimsteenblokplaat
+Cracked Pumice Brick Slab=Gebarsten puimsteenbaksteenplaat
+
+Pyrite Slab=Pyrietplaat
+Pyrite Brick Slab=Pyrietbaksteenplaat
+Pyrite Block Slab=Pyrietblokplaat
+Cracked Pyrite Brick Slab=Gebarsten pyrietbaksteenplaat
+
+Quartz Slab=Kwartsplaat
+Quartz Brick Slab=Kwartsbaksteenplaat
+Quartz Block Slab=Kwartsblokplaat
+Cracked Quartz Brick Slab=Gebarsten kwartsbaksteenplaat
+
+Rhodonite Slab=Rhodonietplaat
+Rhodonite Brick Slab=Rhodonietbaksteenplaat
+Rhodonite Block Slab=Rhodonietblokplaat
+Cracked Rhodonite Brick Slab=Gebarsten rhodonietbaksteenplaat
+Cobbled Rhodonite Slab=Rhodonietkeienplaat
+
+Rose Quartz Slab=Rozenkwartsplaat
+Rose Quartz Brick Slab=Rozenkwartsbaksteenplaat
+Rose Quartz Block Slab=Rozenkwartsblokplaat
+Cracked Rose Quartz Brick Slab=Gebarsten rozenkwartsbaksteenplaat
+
+Scoria Slab=Scoriaplaat
+Scoria Brick Slab=Scoriabaksteenplaat
+Scoria Block Slab=Scoriablokplaat
+Cracked Scoria Brick Slab=Gebarsten scoriabaksteenplaat
+Cobbled Scoria Slab=Scoriakeienplaat
+
+Serpentine Slab=Serpentijnplaat
+Cobbled Serpentine Slab=Serpentijnkeienplaat
+Serpentine Brick Slab=Serpentijnbaksteenplaat
+Serpentine Block Slab=Serpentijnblokplaat
+Cracked Serpentine Brick Slab=Gebarsten serpentijnbaksteenplaat
+
+Shale Slab=Schalieplaat
+Shale Brick Slab=Schaliebaksteenplaat
+Shale Block Slab=Schalieblokplaat
+Cracked Shale Brick Slab=Gebarsten schaliebaksteenplaat
+Cobbled Shale Slab=Schaliekeienplaat
+
+Slate Slab=Leisteenplaat
+Slate Brick Slab=Leisteenbaksteenplaat
+Slate Block Slab=Leisteenblokplaat
+Cracked Slate Brick Slab=Gebarsten leisteenbaksteenplaat
+Cobbled Slate Slab=Leisteenkeienplaat
+Slate Tile Slab=Leisteentegelplaat
+
+Smokey Quartz Slab=Rookkwartsplaat
+Smokey Quartz Brick Slab=Rookkwartsbaksteenplaat
+Smokey Quartz Block Slab=Rookkwartsblokplaat
+Cracked Smokey Quartz Brick Slab=Gebarsten rookkwartsbaksteenplaat
+
+Soapstone Slab=Speksteenplaat
+Soapstone Brick Slab=Speksteenbaksteenplaat
+Soapstone Block Slab=Speksteenblokplaat
+Cracked Soapstone Brick Slab=Gebarsten speksteenbaksteenplaat
+
+Sodalite Slab=Sodalietplaat
+Cobbled Sodalite Slab=Sodalietkeienplaat
+Sodalite Brick Slab=Sodalietbaksteenplaat
+Sodalite Block Slab=Sodalietblokplaat
+Cracked Sodalite Brick Slab=Gebarsten sodalietbaksteenplaat
+
+Sugilite Slab=Sugilietplaat
+Sugilite Brick Slab=Sugilietbaksteenplaat
+Sugilite Block Slab=Sugilietblokplaat
+Cracked Sugilite Brick Slab=Gebarsten sugilietbaksteenplaat
+Cobbled Sugilite Slab=Sugilietkeienplaat
+
+Green Tourmaline Slab=Groene toermalijnplaat
+Green Tourmaline Brick Slab=Groene toermalijnbaksteenplaat
+Green Tourmaline Block Slab=Groene toermalijnblokplaat
+Cracked Green Tourmaline Brick Slab=Gebarsten groene toermalijnbaksteenplaat
+
+Paraiba Tourmaline Slab=Paraíbatoermalijnplaat
+Paraiba Tourmaline Brick Slab=Paraíbatoermalijnbaksteenplaat
+Paraiba Tourmaline Block Slab=Paraíbatoermalijnblokplaat
+Cracked Paraiba Tourmaline Brick Slab=Gebarsten paraíbatoermalijnbaksteenplaat
+
+Pink Tourmaline Slab=Roze toermalijnplaat
+Pink Tourmaline Brick Slab=Roze toermalijnbaksteenplaat
+Pink Tourmaline Block Slab=Roze toermalijnblokplaat
+Cracked Pink Tourmaline Brick Slab=Gebarsten roze toermalijnbaksteenplaat
+
+Travertine Slab=Travertijnplaat
+Cobbled Travertine Slab=Travertijnkeienplaat
+Travertine Brick Slab=Travertijnbaksteenplaat
+Travertine Block Slab=Travertijnblokplaat
+Cracked Travertine Brick Slab=Gebarsten travertijnbaksteenplaat
+
+Yellow Travertine Slab=Gele travertijnplaat
+Cobbled Yellow Travertine Slab=Gele travertijnkeienplaat
+Yellow Travertine Brick Slab=Gele travertijnbaksteenplaat
+Yellow Travertine Block Slab=Gele travertijnblokplaat
+Cracked Yellow Travertine Brick Slab=Gebarsten gele travertijnbaksteenplaat
+
+Beige Tuff Slab=Beige tufsteenplaat
+Cobbled Beige Tuff Slab=Beige tufsteenkeienplaat
+Beige Tuff Block Slab=Beige tufsteenblokplaat
+Beige Tuff Brick Slab=Beige tufsteenbaksteenplaat
+Cracked Beige Tuff Brick Slab=Gebarsten beige tufsteenbaksteenplaat
+
+Grey Tuff Slab=Grijze tufsteenplaat
+Cobbled Grey Tuff Slab=Grijze tufsteenkeienplaat
+Grey Tuff Block Slab=Grijze tufsteenblokplaat
+Grey Tuff Brick Slab=Grijze tufsteenbaksteenplaat
+Cracked Grey Tuff Brick Slab=Gebarsten grijze tufsteenbaksteenplaat
+
+Red Tuff Slab=Rode tufsteenplaat
+Cobbled Red Tuff Slab=Rode tufsteenkeienplaat
+Red Tuff Block Slab=Rode tufsteenblokplaat
+Red Tuff Brick Slab=Rode tufsteenbaksteenplaat
+Cracked Red Tuff Brick Slab=Gebarsten rode tufsteenbaksteenplaat
+
+Turquoise Slab=Turkooisplaat
+Turquoise Brick Slab=Turkooisbaksteenplaat
+Turquoise Block Slab=Turkooisblokplaat
+Cracked Turquoise Brick Slab=Gebarsten turkooisbaksteenplaat
+Cobbled Turquoise Slab=Turkooiskeienplaat
+
+Vivianite Slab=Vivianietplaat
+Vivianite Brick Slab=Vivianietbaksteenplaat
+Vivianite Block Slab=Vivianietblokplaat
+Cracked Vivianite Brick Slab=Gebarsten vivianietbaksteenplaat
+
+
+
+Aegirine Stair=Aegirientrap
+
+Blue Agate Stair=Blauwe agaattrap
+Gray Agate Stair=Grijze agaattrap
+Green Agate Stair=Groene agaattrap
+Moss Agate Stair=Mosagaattrap
+Orange Agate Stair=Oranje agaattrap
+Purple Agate Stair=Paarse agaattrap
+Red Agate Stair=Rode agaattrap
+
+Amazonite Stair=Amazoniettrap
+Cobbled Amazonite Stair=Amazonietkeientrap
+Amazonite Brick Stair=Amazonietbaksteentrap
+Amazonite Block Stair=Amazonietbloktrap
+Cracked Amazonite Brick Stair=Gebarsten amazonietbaksteentrap
+
+Amber Stair=Barnsteentrap
+Amber Brick Stair=Barnsteenbaksteentrap
+Amber Block Stair=Barnsteenbloktrap
+Cracked Amber Brick Stair=Gebarsten barnsteenbaksteentrap
+
+Amethyst Stair=Amethisttrap
+Amethyst Brick Stair=Amethistbaksteentrap
+Amethyst Block Stair=Amethistbloktrap
+Cracked Amethyst Brick Stair=Gebarsten amethistbaksteentrap
+
+Andesite Stair=Andesiettrap
+Andesite Block Stair=Andesietbloktrap
+Cobbled Andesite Stair=Andesietkeientrap
+Andesite Brick Stair=Andesietbaksteentrap
+Cracked Andesite Brick Stair=Gebarsten andesietbaksteentrap
+
+Basalt Stair=Basalttrap
+Basalt Block Stair=Basaltbloktrap
+Basalt Brick Stair=Basaltbaksteentrap
+Cracked Basalt Brick Stair=Gebarsten basaltbaksteentrap
+Cobbled Basalt Stair=Basaltkeientrap
+Basalt Tile Stair=Basalttegeltrap
+
+Black Moonstone Stair=Zwarte maansteentrap
+Black Moonstone Brick Stair=Zwarte maansteenbaksteentrap
+Black Moonstone Block Stair=Zwarte maansteenbloktrap
+Cracked Black Moonstone Brick Stair=Gebarsten zwarte maansteenbaksteentrap
+
+Calcite Stair=Calciettrap
+Calcite Brick Stair=Calcietbaksteentrap
+Calcite Block Stair=Calcietbloktrap
+Cracked Calcite Brick Stair=Gebarsten calcietbaksteentrap
+
+Grey Calcite Stair=Grijze calciettrap
+Grey Calcite Brick Stair=Grijze calcietbaksteentrap
+Grey Calcite Block Stair=Grijze calcietbloktrap
+Cracked Grey Calcite Brick Stair=Gebarsten grijze calcietbaksteentrap
+
+Orange Calcite Stair=Oranje calciettrap
+Orange Calcite Brick Stair=Oranje calcietbaksteentrap
+Orange Calcite Block Stair=Oranje calcietbloktrap
+Cracked Orange Calcite Brick Stair=Gebarsten oranje calcietbaksteentrap
+
+Carnotite Stair=Carnotiettrap
+Carnotite Brick Stair=Carnotietbaksteentrap
+Carnotite Block Stair=Carnotietbloktrap
+Cracked Carnotite Brick Stair=Gebarsten carnotietbaksteentrap
+Cobbled Carnotite Stair=Carnotietkeientrap
+
+Celestine Stair=Celestientrap
+Celestine Brick Stair=Celestienbaksteentrap
+Celestine Block Stair=Celestienbloktrap
+Cracked Celestine Brick Stair=Gebarsten celestienbaksteentrap
+
+Chalcanthite Stair=Chalcanthiettrap
+Chalcanthite Brick Stair=Chalcanthietbaksteentrap
+Chalcanthite Block Stair=Chalcanthietbloktrap
+Cracked Chalcanthite Brick Stair=Gebarsten chalcanthietbaksteentrap
+Cobbled Chalcanthite Stair=Chalcanthietkeientrap
+
+Chrysoprase Stair=Chrysopraastrap
+Chrysoprase Brick Stair=Chrysopraasbaksteentrap
+Chrysoprase Block Stair=Chrysopraasbloktrap
+Cracked Chrysoprase Brick Stair=Gebarsten chrysopraasbaksteentrap
+
+Citrine Stair=Citrientrap
+Citrine Brick Stair=Citrienbaksteentrap
+Citrine Block Stair=Citrienbloktrap
+Cracked Citrine Brick Stair=Gebarsten citrienbaksteentrap
+
+Covellite Stair=Covelliettrap
+Covellite Brick Stair=Covellietbaksteentrap
+Covellite Block Stair=Covellietbloktrap
+Cracked Covellite Brick Stair=Gebarsten covellietbaksteentrap
+Cobbled Covellite Stair=Covellietkeientrap
+
+Crocoite Stair=Crocoiettrap
+Crocoite Brick Stair=Crocoietbaksteentrap
+Crocoite Block Stair=Crocoietbloktrap
+Cracked Crocoite Brick Stair=Gebarsten crocoietbaksteentrap
+
+Diorite Stair=Dioriettrap
+Diorite Brick Stair=Diorietbaksteentrap
+Diorite Block Stair=Diorietbloktrap
+Cracked Diorite Brick Stair=Gebarsten diorietbaksteentrap
+Cobbled Diorite Stair=Diorietkeientrap
+
+Erythrite Stair=Erythriettrap
+Erythrite Brick Stair=Erythrietbaksteentrap
+Erythrite Block Stair=Erythrietbloktrap
+Cracked Erythrite Brick Stair=Gebarsten erythrietbaksteentrap
+
+Eudialite Stair=Eudialiettrap
+Eudialite Brick Stair=Eudialietbaksteentrap
+Eudialite Block Stair=Eudialietbloktrap
+Cracked Eudialite Brick Stair=Gebarsten eudialietbaksteentrap
+
+Fluorite Stair=Fluoriettrap
+Fluorite Brick Stair=Fluorietbaksteentrap
+Fluorite Block Stair=Fluorietbloktrap
+Cracked Fluorite Brick Stair=Gebarsten fluorietbaksteentrap
+
+Gabbro Stair=Gabbrotrap
+Cobbled Gabbro Stair=Gabbrokeientrap
+Gabbro Brick Stair=Gabbrobaksteentrap
+Gabbro Block Stair=Gabbrobloktrap
+Cracked Gabbro Brick Stair=Gebarsten gabbrobaksteentrap
+
+Galena Stair=Galeniettrap
+Galena Brick Stair=Galenietbaksteentrap
+Galena Block Stair=Galenietbloktrap
+Cracked Galena Brick Stair=Gebarsten galenietbaksteentrap
+
+Geyserite Stair=Geyseriettrap
+Geyserite Block Stair=Geyserietbloktrap
+Cobbled Geyserite Stair=Geyserietkeientrap
+Geyserite Brick Stair=Geyserietbaksteentrap
+Cracked Geyserite Brick Stair=Gebarsten geyserietbaksteentrap
+
+Gneiss Stair=Gneistrap
+Gneiss Block Stair=Gneisbloktrap
+Cobbled Gneiss Stair=Gneiskeientrap
+Gneiss Brick Stair=Gneisbaksteentrap
+Cracked Gneiss Brick Stair=Gebarsten gneisbaksteentrap
+
+Black Granite Stair=Zwarte graniettrap
+Black Granite Brick Stair=Zwarte granietbaksteentrap
+Black Granite Block Stair=Zwarte granietbloktrap
+Cracked Black Granite Brick Stair=Gebarsten zwarte granietbaksteentrap
+Cobbled Black Granite Stair=Zwarte granietkeientrap
+
+Blue Granite Stair=Blauwe graniettrap
+Blue Granite Brick Stair=Blauwe granietbaksteentrap
+Blue Granite Block Stair=Blauwe granietbloktrap
+Cracked Blue Granite Brick Stair=Gebarsten blauwe granietbaksteentrap
+Cobbled Blue Granite Stair=Blauwe granietkeientrap
+
+Gray Granite Stair=Grijze graniettrap
+Gray Granite Brick Stair=Grijze granietbaksteentrap
+Gray Granite Block Stair=Grijze granietbloktrap
+Cracked Gray Granite Brick Stair=Gebarsten grijze granietbaksteentrap
+Cobbled Gray Granite Stair=Grijze granietkeientrap
+
+Green Granite Stair=Groene graniettrap
+Green Granite Brick Stair=Groene granietbaksteentrap
+Green Granite Block Stair=Groene granietbloktrap
+Cracked Green Granite Brick Stair=Gebarsten groene granietbaksteentrap
+Cobbled Green Granite Stair=Groene granietkeientrap
+
+Pink Granite Stair=Roze graniettrap
+Pink Granite Brick Stair=Roze granietbaksteentrap
+Pink Granite Block Stair=Roze granietbloktrap
+Cracked Pink Granite Brick Stair=Gebarsten roze granietbaksteentrap
+Cobbled Pink Granite Stair=Roze granietkeientrap
+
+Red Granite Stair=Rode graniettrap
+Red Granite Brick Stair=Rode granietbaksteentrap
+Red Granite Block Stair=Rode granietbloktrap
+Cracked Red Granite Brick Stair=Gebarsten rode granietbaksteentrap
+Cobbled Red Granite Stair=Rode granietkeientrap
+
+White Granite Stair=Witte graniettrap
+White Granite Brick Stair=Witte granietbaksteentrap
+White Granite Block Stair=Witte granietbloktrap
+Cracked White Granite Brick Stair=Gebarsten witte granietbaksteentrap
+Cobbled White Granite Stair=Witte granietkeientrap
+
+Yellow Granite Stair=Gele graniettrap
+Yellow Granite Brick Stair=Gele granietbaksteentrap
+Yellow Granite Block Stair=Gele granietbloktrap
+Cracked Yellow Granite Brick Stair=Gebarsten gele granietbaksteentrap
+Cobbled Yellow Granite Stair=Gele granietkeientrap
+
+Heliodor Stair=Heliodoortrap
+Heliodor Brick Stair=Heliodoorbaksteentrap
+Heliodor Block Stair=Heliodoorbloktrap
+Cracked Heliodor Brick Stair=Gebarsten heliodoorbaksteentrap
+
+Howlite Stair=Howliettrap
+Howlite Brick Stair=Howlietbaksteentrap
+Howlite Block Stair=Howlietbloktrap
+Cracked Howlite Brick Stair=Gebarsten howlietbaksteentrap
+Cobbled Howlite Stair=Howlietkeientrap
+
+Ilvaite Stair=Ilvaiettrap
+Ilvaite Brick Stair=Ilvaietbaksteentrap
+Ilvaite Block Stair=Ilvaietbloktrap
+Cracked Ilvaite Brick Stair=Gebarsten ilvaietbaksteentrap
+Cobbled Ilvaite Stair=Ilvaietkeientrap
+
+Jade Stair=Jadetrap
+Jade Brick Stair=Jadebaksteentrap
+Jade Block Stair=Jadebloktrap
+Cracked Jade Brick Stair=Gebarsten jadebaksteentrap
+Cobbled Jade Stair=Jadekeientrap
+
+Red Jasper Stair=Rode jaspistrap
+Red Jasper Brick Stair=Rode jaspisbaksteentrap
+Red Jasper Block Stair=Rode jaspisbloktrap
+Cracked Red Jasper Brick Stair=Gebarsten rode jaspisbaksteentrap
+Cobbled Red Jasper Stair=Rode jaspiskeientrap
+
+Kyanite Stair=Kyaniettrap
+Kyanite Brick Stair=Kyanietbaksteentrap
+Kyanite Block Stair=Kyanietbloktrap
+Cracked Kyanite Brick Stair=Gebarsten kyanietbaksteentrap
+Cobbled Kyanite Stair=Kyanietkeientrap
+
+Lapis Lazuli Stair=Lapis-lazulitrap
+Lapis Lazuli Brick Stair=Lapis-lazulibaksteentrap
+Lapis Lazuli Block Stair=Lapis-lazulibloktrap
+Cracked Lapis Lazuli Brick Stair=Gebarsten lapis-lazulibaksteentrap
+
+Lepidolite Stair=Lepidoliettrap
+Lepidolite Brick Stair=Lepidolietbaksteentrap
+Lepidolite Block Stair=Lepidolietbloktrap
+Cracked Lepidolite Brick Stair=Gebarsten lepidolietbaksteentrap
+Cobbled Lepidolite Stair=Lepidolietkeientrap
+
+Blue Limestone Stair=Blauwe kalksteentrap
+Blue Limestone Brick Stair=Blauwe kalksteenbaksteentrap
+Blue Limestone Block Stair=Blauwe kalksteenbloktrap
+Cracked Blue Limestone Brick Stair=Gebarsten blauwe kalksteenbaksteentrap
+Cobbled Blue Limestone Stair=Blauwe kalksteenkeientrap
+
+White Limestone Stair=Witte kalksteentrap
+White Limestone Brick Stair=Witte kalksteenbaksteentrap
+White Limestone Block Stair=Witte kalksteenbloktrap
+Cracked White Limestone Brick Stair=Gebarsten witte kalksteenbaksteentrap
+Cobbled White Limestone Stair=Witte kalksteenkeientrap
+
+Marble Stair=Marmertrap
+Marble Brick Stair=Marmerbaksteentrap
+Marble Block Stair=Marmerbloktrap
+Cracked Marble Brick Stair=Gebarsten marmerbaksteentrap
+Cobbled Marble Stair=Marmerkeientrap
+
+Moonstone Stair=Maansteentrap
+Moonstone Brick Stair=Maansteenbaksteentrap
+Moonstone Block Stair=Maansteenbloktrap
+Cracked Moonstone Brick Stair=Gebarsten maansteenbaksteentrap
+
+Morion Quartz Stair=Morionkwartstrap
+Morion Quartz Brick Stair=Morionkwartsbaksteentrap
+Morion Quartz Block Stair=Morionkwartsbloktrap
+Cracked Morion Quartz Brick Stair=Gebarsten morionkwartsbaksteentrap
+
+Mudstone Stair=Moddersteentrap
+Cobbled Mudstone Stair=Moddersteenkeientrap
+Mudstone Brick Stair=Moddersteenbaksteentrap
+Mudstone Block Stair=Moddersteenbloktrap
+Cracked Mudstone Brick Stair=Gebarsten moddersteenbaksteentrap
+
+Prasiolite Stair=Prasioliettrap
+Prasiolite Brick Stair=Prasiolietbaksteentrap
+Prasiolite Block Stair=Prasiolietbloktrap
+Cracked Prasiolite Brick Stair=Gebarsten prasiolietbaksteentrap
+
+Pumice Stair=Puimsteentrap
+Pumice Brick Stair=Puimsteenbaksteentrap
+Pumice Block Stair=Puimsteenbloktrap
+Cracked Pumice Brick Stair=Gebarsten puimsteenbaksteentrap
+
+Pyrite Stair=Pyriettrap
+Pyrite Brick Stair=Pyrietbaksteentrap
+Pyrite Block Stair=Pyrietbloktrap
+Cracked Pyrite Brick Stair=Gebarsten pyrietbaksteentrap
+
+Quartz Stair=Kwartstrap
+Quartz Brick Stair=Kwartsbaksteentrap
+Quartz Block Stair=Kwartsbloktrap
+Cracked Quartz Brick Stair=Gebarsten kwartsbaksteentrap
+
+Rhodonite Stair=Rhodoniettrap
+Rhodonite Brick Stair=Rhodonietbaksteentrap
+Rhodonite Block Stair=Rhodonietbloktrap
+Cracked Rhodonite Brick Stair=Gebarsten rhodonietbaksteentrap
+Cobbled Rhodonite Stair=Rhodonietkeientrap
+
+Rose Quartz Stair=Rozenkwartstrap
+Rose Quartz Brick Stair=Rozenkwartsbaksteentrap
+Rose Quartz Block Stair=Rozenkwartsbloktrap
+Cracked Rose Quartz Brick Stair=Gebarsten rozenkwartsbaksteentrap
+
+Scoria Stair=Scoriatrap
+Scoria Brick Stair=Scoriabaksteentrap
+Scoria Block Stair=Scoriabloktrap
+Cracked Scoria Brick Stair=Gebarsten scoriabaksteentrap
+Cobbled Scoria Stair=Scoriakeientrap
+
+Serpentine Stair=Serpentijntrap
+Cobbled Serpentine Stair=Serpentijnkeientrap
+Serpentine Brick Stair=Serpentijnbaksteentrap
+Serpentine Block Stair=Serpentijnbloktrap
+Cracked Serpentine Brick Stair=Gebarsten serpentijnbaksteentrap
+
+Shale Stair=Schalietrap
+Shale Brick Stair=Schaliebaksteentrap
+Shale Block Stair=Schaliebloktrap
+Cracked Shale Brick Stair=Gebarsten schaliebaksteentrap
+Cobbled Shale Stair=Schaliekeientrap
+
+Slate Stair=Leisteentrap
+Slate Brick Stair=Leisteenbaksteentrap
+Slate Block Stair=Leisteenbloktrap
+Cracked Slate Brick Stair=Gebarsten leisteenbaksteentrap
+Cobbled Slate Stair=Leisteenkeientrap
+Slate Tile Stair=Leisteentegeltrap
+
+Smokey Quartz Stair=Rookkwartstrap
+Smokey Quartz Brick Stair=Rookkwartsbaksteentrap
+Smokey Quartz Block Stair=Rookkwartsbloktrap
+Cracked Smokey Quartz Brick Stair=Gebarsten rookkwartsbaksteentrap
+
+Soapstone Stair=Speksteentrap
+Soapstone Brick Stair=Speksteenbaksteentrap
+Soapstone Block Stair=Speksteenbloktrap
+Cracked Soapstone Brick Stair=Gebarsten speksteenbaksteentrap
+
+Sodalite Stair=Sodaliettrap
+Cobbled Sodalite Stair=Sodalietkeientrap
+Sodalite Brick Stair=Sodalietbaksteentrap
+Sodalite Block Stair=Sodalietbloktrap
+Cracked Sodalite Brick Stair=Gebarsten sodalietbaksteentrap
+
+Sugilite Stair=Sugiliettrap
+Sugilite Brick Stair=Sugilietbaksteentrap
+Sugilite Block Stair=Sugilietbloktrap
+Cracked Sugilite Brick Stair=Gebarsten sugilietbaksteentrap
+Cobbled Sugilite Stair=Sugilietkeientrap
+
+Green Tourmaline Stair=Groene toermalijntrap
+Green Tourmaline Brick Stair=Groene toermalijnbaksteentrap
+Green Tourmaline Block Stair=Groene toermalijnbloktrap
+Cracked Green Tourmaline Brick Stair=Gebarsten groene toermalijnbaksteentrap
+
+Paraiba Tourmaline Stair=Paraíbatoermalijntrap
+Paraiba Tourmaline Brick Stair=Paraíbatoermalijnbaksteentrap
+Paraiba Tourmaline Block Stair=Paraíbatoermalijnbloktrap
+Cracked Paraiba Tourmaline Brick Stair=Gebarsten paraíbatoermalijnbaksteentrap
+
+Pink Tourmaline Stair=Roze toermalijntrap
+Pink Tourmaline Brick Stair=Roze toermalijnbaksteentrap
+Pink Tourmaline Block Stair=Roze toermalijnbloktrap
+Cracked Pink Tourmaline Brick Stair=Gebarsten roze toermalijnbaksteentrap
+
+Travertine Stair=Travertijntrap
+Cobbled Travertine Stair=Travertijnkeientrap
+Travertine Brick Stair=Travertijnbaksteentrap
+Travertine Block Stair=Travertijnbloktrap
+Cracked Travertine Brick Stair=Gebarsten travertijnbaksteentrap
+
+Yellow Travertine Stair=Gele travertijntrap
+Cobbled Yellow Travertine Stair=Gele travertijnkeientrap
+Yellow Travertine Brick Stair=Gele travertijnbaksteentrap
+Yellow Travertine Block Stair=Gele travertijnbloktrap
+Cracked Yellow Travertine Brick Stair=Gebarsten gele travertijnbaksteentrap
+
+Beige Tuff Stair=Beige tufsteentrap
+Beige Tuff Brick Stair=Beige tufsteenbaksteentrap
+Beige Tuff Block Stair=Beige tufsteenbloktrap
+Cracked Beige Tuff Brick Stair=Gebarsten beige tufsteenbaksteentrap
+Cobbled Beige Tuff Stair=Beige tufsteenkeientrap
+
+Grey Tuff Stair=Grijze tufsteentrap
+Grey Tuff Brick Stair=Grijze tufsteenbaksteentrap
+Grey Tuff Block Stair=Grijze tufsteenbloktrap
+Cracked Grey Tuff Brick Stair=Gebarsten grijze tufsteenbaksteentrap
+Cobbled Grey Tuff Stair=Grijze tufsteenkeientrap
+
+Red Tuff Stair=Rode tufsteentrap
+Red Tuff Brick Stair=Rode tufsteenbaksteentrap
+Red Tuff Block Stair=Rode tufsteenbloktrap
+Cracked Red Tuff Brick Stair=Gebarsten rode tufsteenbaksteentrap
+Cobbled Red Tuff Stair=Rode tufsteenkeientrap
+
+Turquoise Stair=Turkooistrap
+Turquoise Brick Stair=Turkooisbaksteentrap
+Turquoise Block Stair=Turkooisbloktrap
+Cracked Turquoise Brick Stair=Gebarsten turkooisbaksteentrap
+Cobbled Turquoise Stair=Turkooiskeientrap
+
+Vivianite Stair=Vivianiettrap
+Vivianite Brick Stair=Vivianietbaksteentrap
+Vivianite Block Stair=Vivianietbloktrap
+Cracked Vivianite Brick Stair=Gebarsten vivianietbaksteentrap
+
+
+
+Inner Aegirine Stair=Aegirientrap (binnenhoek)
+
+Inner Blue Agate Stair=Blauwe agaattrap (binnenhoek)
+Inner Gray Agate Stair=Grijze agaattrap (binnenhoek)
+Inner Green Agate Stair=Groene agaattrap (binnenhoek)
+Inner Moss Agate Stair=Mosagaattrap (binnenhoek)
+Inner Orange Agate Stair=Oranje agaattrap (binnenhoek)
+Inner Purple Agate Stair=Paarse agaattrap (binnenhoek)
+Inner Red Agate Stair=Rode agaattrap (binnenhoek)
+
+Inner Amazonite Stair=Amazoniettrap (binnenhoek)
+Inner Cobbled Amazonite Stair=Amazonietkeientrap (binnenhoek)
+Inner Amazonite Brick Stair=Amazonietbaksteentrap (binnenhoek)
+Inner Amazonite Block Stair=Amazonietbloktrap (binnenhoek)
+Inner Cracked Amazonite Brick Stair=Gebarsten amazonietbaksteentrap (binnenhoek)
+
+Inner Amber Stair=Barnsteentrap (binnenhoek)
+Inner Amber Brick Stair=Barnsteenbaksteentrap (binnenhoek)
+Inner Amber Block Stair=Barnsteenbloktrap (binnenhoek)
+Inner Cracked Amber Brick Stair=Gebarsten barnsteenbaksteentrap (binnenhoek)
+
+Inner Amethyst Stair=Amethisttrap (binnenhoek)
+Inner Amethyst Brick Stair=Amethistbaksteentrap (binnenhoek)
+Inner Amethyst Block Stair=Amethistbloktrap (binnenhoek)
+Inner Cracked Amethyst Brick Stair=Gebarsten amethistbaksteentrap (binnenhoek)
+
+Inner Andesite Stair=Andesiettrap (binnenhoek)
+Inner Andesite Block Stair=Andesietbloktrap (binnenhoek)
+Inner Andesite Brick Stair=Andesietbaksteentrap (binnenhoek)
+Inner Cracked Andesite Brick Stair=Gebarsten andesietbaksteentrap (binnenhoek)
+Inner Cobbled Andesite Stair=Andesietkeientrap (binnenhoek)
+
+Inner Basalt Stair=Basalttrap (binnenhoek)
+Inner Basalt Block Stair=Basaltbloktrap (binnenhoek)
+Inner Basalt Brick Stair=Basaltbaksteentrap (binnenhoek)
+Inner Cracked Basalt Brick Stair=Gebarsten basaltbaksteentrap (binnenhoek)
+Inner Cobbled Basalt Stair=Basaltkeientrap (binnenhoek)
+Inner Basalt Tile Stair=Basalttegeltrap (binnenhoek)
+
+Inner Black Moonstone Stair=Zwarte maansteentrap (binnenhoek)
+Inner Black Moonstone Brick Stair=Zwarte maansteenbaksteentrap (binnenhoek)
+Inner Black Moonstone Block Stair=Zwarte maansteenbloktrap (binnenhoek)
+Inner Cracked Black Moonstone Brick Stair=Gebarsten zwarte maansteenbaksteentrap (binnenhoek)
+
+Inner Calcite Stair=Calciettrap (binnenhoek)
+Inner Calcite Brick Stair=Calcietbaksteentrap (binnenhoek)
+Inner Calcite Block Stair=Calcietbloktrap (binnenhoek)
+Inner Cracked Calcite Brick Stair=Gebarsten calcietbaksteentrap (binnenhoek)
+
+Inner Grey Calcite Stair=Grijze calciettrap (binnenhoek)
+Inner Grey Calcite Brick Stair=Grijze calcietbaksteentrap (binnenhoek)
+Inner Grey Calcite Block Stair=Grijze calcietbloktrap (binnenhoek)
+Inner Cracked Grey Calcite Brick Stair=Gebarsten grijze calcietbaksteentrap (binnenhoek)
+
+Inner Orange Calcite Stair=Oranje calciettrap (binnenhoek)
+Inner Orange Calcite Brick Stair=Oranje calcietbaksteentrap (binnenhoek)
+Inner Orange Calcite Block Stair=Oranje calcietbloktrap (binnenhoek)
+Inner Cracked Orange Calcite Brick Stair=Gebarsten oranje calcietbaksteentrap (binnenhoek)
+
+Inner Carnotite Stair=Carnotiettrap (binnenhoek)
+Inner Carnotite Brick Stair=Carnotietbaksteentrap (binnenhoek)
+Inner Carnotite Block Stair=Carnotietbloktrap (binnenhoek)
+Inner Cracked Carnotite Brick Stair=Gebarsten carnotietbaksteentrap (binnenhoek)
+Inner Cobbled Carnotite Stair=Carnotietkeientrap (binnenhoek)
+
+Inner Celestine Stair=Celestientrap (binnenhoek)
+Inner Celestine Brick Stair=Celestienbaksteentrap (binnenhoek)
+Inner Celestine Block Stair=Celestienbloktrap (binnenhoek)
+Inner Cracked Celestine Brick Stair=Gebarsten celestienbaksteentrap (binnenhoek)
+
+Inner Chalcanthite Stair=Chalcanthiettrap (binnenhoek)
+Inner Chalcanthite Brick Stair=Chalcanthietbaksteentrap (binnenhoek)
+Inner Chalcanthite Block Stair=Chalcanthietbloktrap (binnenhoek)
+Inner Cracked Chalcanthite Brick Stair=Gebarsten chalcanthietbaksteentrap (binnenhoek)
+Inner Cobbled Chalcanthite Stair=Chalcanthietkeientrap (binnenhoek)
+
+Inner Chrysoprase Stair=Chrysopraastrap (binnenhoek)
+Inner Chrysoprase Brick Stair=Chrysopraasbaksteentrap (binnenhoek)
+Inner Chrysoprase Block Stair=Chrysopraasbloktrap (binnenhoek)
+Inner Cracked Chrysoprase Brick Stair=Gebarsten chrysopraasbaksteentrap (binnenhoek)
+
+Inner Citrine Stair=Citrientrap (binnenhoek)
+Inner Citrine Brick Stair=Citrienbaksteentrap (binnenhoek)
+Inner Citrine Block Stair=Citrienbloktrap (binnenhoek)
+Inner Cracked Citrine Brick Stair=Gebarsten citrienbaksteentrap (binnenhoek)
+
+Inner Covellite Stair=Covelliettrap (binnenhoek)
+Inner Covellite Brick Stair=Covellietbaksteentrap (binnenhoek)
+Inner Covellite Block Stair=Covellietbloktrap (binnenhoek)
+Inner Cracked Covellite Brick Stair=Gebarsten covellietbaksteentrap (binnenhoek)
+Inner Cobbled Covellite Stair=Covellietkeientrap (binnenhoek)
+
+Inner Crocoite Stair=Crocoiettrap (binnenhoek)
+Inner Crocoite Brick Stair=Crocoietbaksteentrap (binnenhoek)
+Inner Crocoite Block Stair=Crocoietbloktrap (binnenhoek)
+Inner Cracked Crocoite Brick Stair=Gebarsten crocoietbaksteentrap (binnenhoek)
+
+Inner Diorite Stair=Dioriettrap (binnenhoek)
+Inner Diorite Brick Stair=Diorietbaksteentrap (binnenhoek)
+Inner Diorite Block Stair=Diorietbloktrap (binnenhoek)
+Inner Cracked Diorite Brick Stair=Gebarsten diorietbaksteentrap (binnenhoek)
+Inner Cobbled Diorite Stair=Diorietkeientrap (binnenhoek)
+
+Inner Erythrite Stair=Erythriettrap (binnenhoek)
+Inner Erythrite Brick Stair=Erythrietbaksteentrap (binnenhoek)
+Inner Erythrite Block Stair=Erythrietbloktrap (binnenhoek)
+Inner Cracked Erythrite Brick Stair=Gebarsten erythrietbaksteentrap (binnenhoek)
+
+Inner Eudialite Stair=Eudialiettrap (binnenhoek)
+Inner Eudialite Brick Stair=Eudialietbaksteentrap (binnenhoek)
+Inner Eudialite Block Stair=Eudialietbloktrap (binnenhoek)
+Inner Cracked Eudialite Brick Stair=Gebarsten eudialietbaksteentrap (binnenhoek)
+
+Inner Fluorite Stair=Fluoriettrap (binnenhoek)
+Inner Fluorite Brick Stair=Fluorietbaksteentrap (binnenhoek)
+Inner Fluorite Block Stair=Fluorietbloktrap (binnenhoek)
+Inner Cracked Fluorite Brick Stair=Gebarsten fluorietbaksteentrap (binnenhoek)
+
+Inner Gabbro Stair=Gabbrotrap (binnenhoek)
+Inner Cobbled Gabbro Stair=Gabbrokeientrap (binnenhoek)
+Inner Gabbro Brick Stair=Gabbrobaksteentrap (binnenhoek)
+Inner Gabbro Block Stair=Gabbrobloktrap (binnenhoek)
+Inner Cracked Gabbro Brick Stair=Gebarsten gabbrobaksteentrap (binnenhoek)
+
+Inner Galena Stair=Galeniettrap (binnenhoek)
+Inner Galena Brick Stair=Galenietbaksteentrap (binnenhoek)
+Inner Galena Block Stair=Galenietbloktrap (binnenhoek)
+Inner Cracked Galena Brick Stair=Gebarsten galenietbaksteentrap (binnenhoek)
+
+Inner Geyserite Stair=Geyseriettrap (binnenhoek)
+Inner Geyserite Block Stair=Geyserietbloktrap (binnenhoek)
+Inner Cobbled Geyserite Stair=Geyserietkeientrap (binnenhoek)
+Inner Geyserite Brick Stair=Geyserietbaksteentrap (binnenhoek)
+Inner Cracked Geyserite Brick Stair=Gebarsten geyserietbaksteentrap (binnenhoek)
+
+Inner Gneiss Stair=Gneistrap (binnenhoek)
+Inner Gneiss Block Stair=Gneisbloktrap (binnenhoek)
+Inner Cobbled Gneiss Stair=Gneiskeientrap (binnenhoek)
+Inner Gneiss Brick Stair=Gneisbaksteentrap (binnenhoek)
+Inner Cracked Gneiss Brick Stair=Gebarsten gneisbaksteentrap (binnenhoek)
+
+Inner Black Granite Stair=Zwarte graniettrap (binnenhoek)
+Inner Black Granite Brick Stair=Zwarte granietbaksteentrap (binnenhoek)
+Inner Black Granite Block Stair=Zwarte granietbloktrap (binnenhoek)
+Inner Cracked Black Granite Brick Stair=Gebarsten zwarte granietbaksteentrap (binnenhoek)
+Inner Cobbled Black Granite Stair=Zwarte granietkeientrap (binnenhoek)
+
+Inner Blue Granite Stair=Blauwe graniettrap (binnenhoek)
+Inner Blue Granite Brick Stair=Blauwe granietbaksteentrap (binnenhoek)
+Inner Blue Granite Block Stair=Blauwe granietbloktrap (binnenhoek)
+Inner Cracked Blue Granite Brick Stair=Gebarsten blauwe granietbaksteentrap (binnenhoek)
+Inner Cobbled Blue Granite Stair=Blauwe granietkeientrap (binnenhoek)
+
+Inner Gray Granite Stair=Grijze graniettrap (binnenhoek)
+Inner Gray Granite Brick Stair=Grijze granietbaksteentrap (binnenhoek)
+Inner Gray Granite Block Stair=Grijze granietbloktrap (binnenhoek)
+Inner Cracked Gray Granite Brick Stair=Gebarsten grijze granietbaksteentrap (binnenhoek)
+Inner Cobbled Gray Granite Stair=Grijze granietkeientrap (binnenhoek)
+
+Inner Green Granite Stair=Groene graniettrap (binnenhoek)
+Inner Green Granite Brick Stair=Groene granietbaksteentrap (binnenhoek)
+Inner Green Granite Block Stair=Groene granietbloktrap (binnenhoek)
+Inner Cracked Green Granite Brick Stair=Gebarsten groene granietbaksteentrap (binnenhoek)
+Inner Cobbled Green Granite Stair=Groene granietkeientrap (binnenhoek)
+
+Inner Pink Granite Stair=Roze graniettrap (binnenhoek)
+Inner Pink Granite Brick Stair=Roze granietbaksteentrap (binnenhoek)
+Inner Pink Granite Block Stair=Roze granietbloktrap (binnenhoek)
+Inner Cracked Pink Granite Brick Stair=Gebarsten roze granietbaksteentrap (binnenhoek)
+Inner Cobbled Pink Granite Stair=Roze granietkeientrap (binnenhoek)
+
+Inner Red Granite Stair=Rode graniettrap (binnenhoek)
+Inner Red Granite Brick Stair=Rode granietbaksteentrap (binnenhoek)
+Inner Red Granite Block Stair=Rode granietbloktrap (binnenhoek)
+Inner Cracked Red Granite Brick Stair=Gebarsten rode granietbaksteentrap (binnenhoek)
+Inner Cobbled Red Granite Stair=Rode granietkeientrap (binnenhoek)
+
+Inner White Granite Stair=Witte graniettrap (binnenhoek)
+Inner White Granite Brick Stair=Witte granietbaksteentrap (binnenhoek)
+Inner White Granite Block Stair=Witte granietbloktrap (binnenhoek)
+Inner Cracked White Granite Brick Stair=Gebarsten witte granietbaksteentrap (binnenhoek)
+Inner Cobbled White Granite Stair=Witte granietkeientrap (binnenhoek)
+
+Inner Yellow Granite Stair=Gele graniettrap (binnenhoek)
+Inner Yellow Granite Brick Stair=Gele granietbaksteentrap (binnenhoek)
+Inner Yellow Granite Block Stair=Gele granietbloktrap (binnenhoek)
+Inner Cracked Yellow Granite Brick Stair=Gebarsten gele granietbaksteentrap (binnenhoek)
+Inner Cobbled Yellow Granite Stair=Gele granietkeientrap (binnenhoek)
+
+Inner Heliodor Stair=Heliodoortrap (binnenhoek)
+Inner Heliodor Brick Stair=Heliodoorbaksteentrap (binnenhoek)
+Inner Heliodor Block Stair=Heliodoorbloktrap (binnenhoek)
+Inner Cracked Heliodor Brick Stair=Gebarsten heliodoorbaksteentrap (binnenhoek)
+
+Inner Howlite Stair=Howliettrap (binnenhoek)
+Inner Howlite Brick Stair=Howlietbaksteentrap (binnenhoek)
+Inner Howlite Block Stair=Howlietbloktrap (binnenhoek)
+Inner Cracked Howlite Brick Stair=Gebarsten howlietbaksteentrap (binnenhoek)
+Inner Cobbled Howlite Stair=Howlietkeientrap (binnenhoek)
+
+Inner Ilvaite Stair=Ilvaiettrap (binnenhoek)
+Inner Ilvaite Brick Stair=Ilvaietbaksteentrap (binnenhoek)
+Inner Ilvaite Block Stair=Ilvaietbloktrap (binnenhoek)
+Inner Cracked Ilvaite Brick Stair=Gebarsten ilvaietbaksteentrap (binnenhoek)
+Inner Cobbled Ilvaite Stair=Ilvaietkeientrap (binnenhoek)
+
+Inner Jade Stair=Jadetrap (binnenhoek)
+Inner Jade Brick Stair=Jadebaksteentrap (binnenhoek)
+Inner Jade Block Stair=Jadebloktrap (binnenhoek)
+Inner Cracked Jade Brick Stair=Gebarsten jadebaksteentrap (binnenhoek)
+Inner Cobbled Jade Stair=Jadekeientrap (binnenhoek)
+
+Inner Red Jasper Stair=Rode jaspistrap (binnenhoek)
+Inner Red Jasper Brick Stair=Rode jaspisbaksteentrap (binnenhoek)
+Inner Red Jasper Block Stair=Rode jaspisbloktrap (binnenhoek)
+Inner Cracked Red Jasper Brick Stair=Gebarsten rode jaspisbaksteentrap (binnenhoek)
+Inner Cobbled Red Jasper Stair=Rode jaspiskeientrap (binnenhoek)
+
+Inner Kyanite Stair=Kyaniettrap (binnenhoek)
+Inner Kyanite Brick Stair=Kyanietbaksteentrap (binnenhoek)
+Inner Kyanite Block Stair=Kyanietbloktrap (binnenhoek)
+Inner Cracked Kyanite Brick Stair=Gebarsten kyanietbaksteentrap (binnenhoek)
+Inner Cobbled Kyanite Stair=Kyanietkeientrap (binnenhoek)
+
+Inner Lapis Lazuli Stair=Lapis-lazulitrap (binnenhoek)
+Inner Lapis Lazuli Brick Stair=Lapis-lazulibaksteentrap (binnenhoek)
+Inner Lapis Lazuli Block Stair=Lapis-lazulibloktrap (binnenhoek)
+Inner Cracked Lapis Lazuli Brick Stair=Gebarsten lapis-lazulibaksteentrap (binnenhoek)
+
+Inner Lepidolite Stair=Lepidoliettrap (binnenhoek)
+Inner Lepidolite Brick Stair=Lepidolietbaksteentrap (binnenhoek)
+Inner Lepidolite Block Stair=Lepidolietbloktrap (binnenhoek)
+Inner Cracked Lepidolite Brick Stair=Gebarsten lepidolietbaksteentrap (binnenhoek)
+Inner Cobbled Lepidolite Stair=Lepidolietkeientrap (binnenhoek)
+
+Inner Blue Limestone Stair=Blauwe kalksteentrap (binnenhoek)
+Inner Blue Limestone Brick Stair=Blauwe kalksteenbaksteentrap (binnenhoek)
+Inner Blue Limestone Block Stair=Blauwe kalksteenbloktrap (binnenhoek)
+Inner Cracked Blue Limestone Brick Stair=Gebarsten blauwe kalksteenbaksteentrap (binnenhoek)
+Inner Cobbled Blue Limestone Stair=Blauwe kalksteenkeientrap (binnenhoek)
+
+Inner White Limestone Stair=Witte kalksteentrap (binnenhoek)
+Inner White Limestone Brick Stair=Witte kalksteenbaksteentrap (binnenhoek)
+Inner White Limestone Block Stair=Witte kalksteenbloktrap (binnenhoek)
+Inner Cracked White Limestone Brick Stair=Gebarsten witte kalksteenbaksteentrap (binnenhoek)
+Inner Cobbled White Limestone Stair=Witte kalksteenkeientrap (binnenhoek)
+
+Inner Marble Stair=Marmertrap (binnenhoek)
+Inner Marble Brick Stair=Marmerbaksteentrap (binnenhoek)
+Inner Marble Block Stair=Marmerbloktrap (binnenhoek)
+Inner Cracked Marble Brick Stair=Gebarsten marmerbaksteentrap (binnenhoek)
+Inner Cobbled Marble Stair=Marmerkeientrap (binnenhoek)
+
+Inner Moonstone Stair=Maansteentrap (binnenhoek)
+Inner Moonstone Brick Stair=Maansteenbaksteentrap (binnenhoek)
+Inner Moonstone Block Stair=Maansteenbloktrap (binnenhoek)
+Inner Cracked Moonstone Brick Stair=Gebarsten maansteenbaksteentrap (binnenhoek)
+
+Inner Morion Quartz Stair=Morionkwartstrap (binnenhoek)
+Inner Morion Quartz Brick Stair=Morionkwartsbaksteentrap (binnenhoek)
+Inner Morion Quartz Block Stair=Morionkwartsbloktrap (binnenhoek)
+Inner Cracked Morion Quartz Brick Stair=Gebarsten morionkwartsbaksteentrap (binnenhoek)
+
+Inner Mudstone Stair=Moddersteentrap (binnenhoek)
+Inner Cobbled Mudstone Stair=Moddersteenkeientrap (binnenhoek)
+Inner Mudstone Brick Stair=Moddersteenbaksteentrap (binnenhoek)
+Inner Mudstone Block Stair=Moddersteenbloktrap (binnenhoek)
+Inner Cracked Mudstone Brick Stair=Gebarsten moddersteenbaksteentrap (binnenhoek)
+
+Inner Prasiolite Stair=Prasioliettrap (binnenhoek)
+Inner Prasiolite Brick Stair=Prasiolietbaksteentrap (binnenhoek)
+Inner Prasiolite Block Stair=Prasiolietbloktrap (binnenhoek)
+Inner Cracked Prasiolite Brick Stair=Gebarsten prasiolietbaksteentrap (binnenhoek)
+
+Inner Pumice Stair=Puimsteentrap (binnenhoek)
+Inner Pumice Brick Stair=Puimsteenbaksteentrap (binnenhoek)
+Inner Pumice Block Stair=Puimsteenbloktrap (binnenhoek)
+Inner Cracked Pumice Brick Stair=Gebarsten puimsteenbaksteentrap (binnenhoek)
+
+Inner Pyrite Stair=Pyriettrap (binnenhoek)
+Inner Pyrite Brick Stair=Pyrietbaksteentrap (binnenhoek)
+Inner Pyrite Block Stair=Pyrietbloktrap (binnenhoek)
+Inner Cracked Pyrite Brick Stair=Gebarsten pyrietbaksteentrap (binnenhoek)
+
+Inner Quartz Stair=Kwartstrap (binnenhoek)
+Inner Quartz Brick Stair=Kwartsbaksteentrap (binnenhoek)
+Inner Quartz Block Stair=Kwartsbloktrap (binnenhoek)
+Inner Cracked Quartz Brick Stair=Gebarsten kwartsbaksteentrap (binnenhoek)
+
+Inner Rhodonite Stair=Rhodoniettrap (binnenhoek)
+Inner Rhodonite Brick Stair=Rhodonietbaksteentrap (binnenhoek)
+Inner Rhodonite Block Stair=Rhodonietbloktrap (binnenhoek)
+Inner Cracked Rhodonite Brick Stair=Gebarsten rhodonietbaksteentrap (binnenhoek)
+Inner Cobbled Rhodonite Stair=Rhodonietkeientrap (binnenhoek)
+
+Inner Rose Quartz Stair=Rozenkwartstrap (binnenhoek)
+Inner Rose Quartz Brick Stair=Rozenkwartsbaksteentrap (binnenhoek)
+Inner Rose Quartz Block Stair=Rozenkwartsbloktrap (binnenhoek)
+Inner Cracked Rose Quartz Brick Stair=Gebarsten rozenkwartsbaksteentrap (binnenhoek)
+
+Inner Scoria Stair=Scoriatrap (binnenhoek)
+Inner Scoria Brick Stair=Scoriabaksteentrap (binnenhoek)
+Inner Scoria Block Stair=Scoriabloktrap (binnenhoek)
+Inner Cracked Scoria Brick Stair=Gebarsten scoriabaksteentrap (binnenhoek)
+Inner Cobbled Scoria Stair=Scoriakeientrap (binnenhoek)
+
+Inner Serpentine Stair=Serpentijntrap (binnenhoek)
+Inner Cobbled Serpentine Stair=Serpentijnkeientrap (binnenhoek)
+Inner Serpentine Brick Stair=Serpentijnbaksteentrap (binnenhoek)
+Inner Serpentine Block Stair=Serpentijnbloktrap (binnenhoek)
+Inner Cracked Serpentine Brick Stair=Gebarsten serpentijnbaksteentrap (binnenhoek)
+
+Inner Shale Stair=Schalietrap (binnenhoek)
+Inner Shale Brick Stair=Schaliebaksteentrap (binnenhoek)
+Inner Shale Block Stair=Schaliebloktrap (binnenhoek)
+Inner Cracked Shale Brick Stair=Gebarsten schaliebaksteentrap (binnenhoek)
+Inner Cobbled Shale Stair=Schaliekeientrap (binnenhoek)
+
+Inner Slate Stair=Leisteentrap (binnenhoek)
+Inner Slate Brick Stair=Leisteenbaksteentrap (binnenhoek)
+Inner Slate Block Stair=Leisteenbloktrap (binnenhoek)
+Inner Cracked Slate Brick Stair=Gebarsten leisteenbaksteentrap (binnenhoek)
+Inner Cobbled Slate Stair=Leisteenkeientrap (binnenhoek)
+Inner Slate Tile Stair=Leisteentegeltrap (binnenhoek)
+
+Inner Smokey Quartz Stair=Rookkwartstrap (binnenhoek)
+Inner Smokey Quartz Brick Stair=Rookkwartsbaksteentrap (binnenhoek)
+Inner Smokey Quartz Block Stair=Rookkwartsbloktrap (binnenhoek)
+Inner Cracked Smokey Quartz Brick Stair=Gebarsten rookkwartsbaksteentrap (binnenhoek)
+
+Inner Soapstone Stair=Speksteentrap (binnenhoek)
+Inner Soapstone Brick Stair=Speksteenbaksteentrap (binnenhoek)
+Inner Soapstone Block Stair=Speksteenbloktrap (binnenhoek)
+Inner Cracked Soapstone Brick Stair=Gebarsten speksteenbaksteentrap (binnenhoek)
+
+Inner Sodalite Stair=Sodaliettrap (binnenhoek)
+Inner Cobbled Sodalite Stair=Sodalietkeientrap (binnenhoek)
+Inner Sodalite Brick Stair=Sodalietbaksteentrap (binnenhoek)
+Inner Sodalite Block Stair=Sodalietbloktrap (binnenhoek)
+Inner Cracked Sodalite Brick Stair=Gebarsten sodalietbaksteentrap (binnenhoek)
+
+Inner Sugilite Stair=Sugiliettrap (binnenhoek)
+Inner Sugilite Brick Stair=Sugilietbaksteentrap (binnenhoek)
+Inner Sugilite Block Stair=Sugilietbloktrap (binnenhoek)
+Inner Cracked Sugilite Brick Stair=Gebarsten sugilietbaksteentrap (binnenhoek)
+Inner Cobbled Sugilite Stair=Sugilietkeientrap (binnenhoek)
+
+Inner Green Tourmaline Stair=Groene toermalijntrap (binnenhoek)
+Inner Green Tourmaline Brick Stair=Groene toermalijnbaksteentrap (binnenhoek)
+Inner Green Tourmaline Block Stair=Groene toermalijnbloktrap (binnenhoek)
+Inner Cracked Green Tourmaline Brick Stair=Gebarsten groene toermalijnbaksteentrap (binnenhoek)
+
+Inner Paraiba Tourmaline Stair=Paraíbatoermalijntrap (binnenhoek)
+Inner Paraiba Tourmaline Brick Stair=Paraíbatoermalijnbaksteentrap (binnenhoek)
+Inner Paraiba Tourmaline Block Stair=Paraíbatoermalijnbloktrap (binnenhoek)
+Inner Cracked Paraiba Tourmaline Brick Stair=Gebarsten paraíbatoermalijnbaksteentrap (binnenhoek)
+
+Inner Pink Tourmaline Stair=Roze toermalijntrap (binnenhoek)
+Inner Pink Tourmaline Brick Stair=Roze toermalijnbaksteentrap (binnenhoek)
+Inner Pink Tourmaline Block Stair=Roze toermalijnbloktrap (binnenhoek)
+Inner Cracked Pink Tourmaline Brick Stair=Gebarsten roze toermalijnbaksteentrap (binnenhoek)
+
+Inner Travertine Stair=Travertijntrap (binnenhoek)
+Inner Cobbled Travertine Stair=Travertijnkeientrap (binnenhoek)
+Inner Travertine Brick Stair=Travertijnbaksteentrap (binnenhoek)
+Inner Travertine Block Stair=Travertijnbloktrap (binnenhoek)
+Inner Cracked Travertine Brick Stair=Gebarsten travertijnbaksteentrap (binnenhoek)
+
+Inner Yellow Travertine Stair=Gele travertijntrap (binnenhoek)
+Inner Cobbled Yellow Travertine Stair=Gele travertijnkeientrap (binnenhoek)
+Inner Yellow Travertine Brick Stair=Gele travertijnbaksteentrap (binnenhoek)
+Inner Yellow Travertine Block Stair=Gele travertijnbloktrap (binnenhoek)
+Inner Cracked Yellow Travertine Brick Stair=Gebarsten gele travertijnbaksteentrap (binnenhoek)
+
+Inner Beige Tuff Stair=Beige tufsteentrap (binnenhoek)
+Inner Cobbled Beige Tuff Stair=Beige tufsteenkeientrap (binnenhoek)
+Inner Beige Tuff Brick Stair=Beige tufsteenbaksteentrap (binnenhoek)
+Inner Beige Tuff Block Stair=Beige tufsteenbloktrap (binnenhoek)
+Inner Cracked Beige Tuff Brick Stair=Gebarsten beige tufsteenbaksteentrap (binnenhoek)
+
+Inner Grey Tuff Stair=Grijze tufsteentrap (binnenhoek)
+Inner Cobbled Grey Tuff Stair=Grijze tufsteenkeientrap (binnenhoek)
+Inner Grey Tuff Brick Stair=Grijze tufsteenbaksteentrap (binnenhoek)
+Inner Grey Tuff Block Stair=Grijze tufsteenbloktrap (binnenhoek)
+Inner Cracked Grey Tuff Brick Stair=Gebarsten grijze tufsteenbaksteentrap (binnenhoek)
+
+Inner Red Tuff Stair=Rode tufsteentrap (binnenhoek)
+Inner Cobbled Red Tuff Stair=Rode tufsteenkeientrap (binnenhoek)
+Inner Red Tuff Brick Stair=Rode tufsteenbaksteentrap (binnenhoek)
+Inner Red Tuff Block Stair=Rode tufsteenbloktrap (binnenhoek)
+Inner Cracked Red Tuff Brick Stair=Gebarsten rode tufsteenbaksteentrap (binnenhoek)
+
+Inner Turquoise Stair=Turkooistrap (binnenhoek)
+Inner Turquoise Brick Stair=Turkooisbaksteentrap (binnenhoek)
+Inner Turquoise Block Stair=Turkooisbloktrap (binnenhoek)
+Inner Cracked Turquoise Brick Stair=Gebarsten turkooisbaksteentrap (binnenhoek)
+Inner Cobbled Turquoise Stair=Turkooiskeientrap (binnenhoek)
+
+Inner Vivianite Stair=Vivianiettrap (binnenhoek)
+Inner Vivianite Brick Stair=Vivianietbaksteentrap (binnenhoek)
+Inner Vivianite Block Stair=Vivianietbloktrap (binnenhoek)
+Inner Cracked Vivianite Brick Stair=Gebarsten vivianietbaksteentrap (binnenhoek)
+
+
+
+Outer Aegirine Stair=Aegirientrap (buitenhoek)
+
+Outer Blue Agate Stair=Blauwe agaattrap (buitenhoek)
+Outer Gray Agate Stair=Grijze agaattrap (buitenhoek)
+Outer Green Agate Stair=Groene agaattrap (buitenhoek)
+Outer Moss Agate Stair=Mosagaattrap (buitenhoek)
+Outer Orange Agate Stair=Oranje agaattrap (buitenhoek)
+Outer Purple Agate Stair=Paarse agaattrap (buitenhoek)
+Outer Red Agate Stair=Rode agaattrap (buitenhoek)
+
+Outer Amazonite Stair=Amazoniettrap (buitenhoek)
+Outer Cobbled Amazonite Stair=Amazonietkeientrap (buitenhoek)
+Outer Amazonite Brick Stair=Amazonietbaksteentrap (buitenhoek)
+Outer Amazonite Block Stair=Amazonietbloktrap (buitenhoek)
+Outer Cracked Amazonite Brick Stair=Gebarsten amazonietbaksteentrap (buitenhoek)
+
+Outer Amber Stair=Barnsteentrap (buitenhoek)
+Outer Amber Brick Stair=Barnsteenbaksteentrap (buitenhoek)
+Outer Amber Block Stair=Barnsteenbloktrap (buitenhoek)
+Outer Cracked Amber Brick Stair=Gebarsten barnsteenbaksteentrap (buitenhoek)
+
+Outer Amethyst Stair=Amethisttrap (buitenhoek)
+Outer Amethyst Brick Stair=Amethistbaksteentrap (buitenhoek)
+Outer Amethyst Block Stair=Amethistbloktrap (buitenhoek)
+Outer Cracked Amethyst Brick Stair=Gebarsten amethistbaksteentrap (buitenhoek)
+
+Outer Andesite Stair=Andesiettrap (buitenhoek)
+Outer Andesite Block Stair=Andesietbloktrap (buitenhoek)
+Outer Andesite Brick Stair=Andesietbaksteentrap (buitenhoek)
+Outer Cracked Andesite Brick Stair=Gebarsten andesietbaksteentrap (buitenhoek)
+Outer Cobbled Andesite Stair=Andesietkeientrap (buitenhoek)
+
+Outer Basalt Stair=Basalttrap (buitenhoek)
+Outer Basalt Block Stair=Basaltbloktrap (buitenhoek)
+Outer Basalt Brick Stair=Basaltbaksteentrap (buitenhoek)
+Outer Cracked Basalt Brick Stair=Gebarsten basaltbaksteentrap (buitenhoek)
+Outer Cobbled Basalt Stair=Basaltkeientrap (buitenhoek)
+Outer Basalt Tile Stair=Basalttegeltrap (buitenhoek)
+
+Outer Black Moonstone Stair=Zwarte maansteentrap (buitenhoek)
+Outer Black Moonstone Brick Stair=Zwarte maansteenbaksteentrap (buitenhoek)
+Outer Black Moonstone Block Stair=Zwarte maansteenbloktrap (buitenhoek)
+Outer Cracked Black Moonstone Brick Stair=Gebarsten zwarte maansteenbaksteentrap (buitenhoek)
+
+Outer Calcite Stair=Calciettrap (buitenhoek)
+Outer Calcite Brick Stair=Calcietbaksteentrap (buitenhoek)
+Outer Calcite Block Stair=Calcietbloktrap (buitenhoek)
+Outer Cracked Calcite Brick Stair=Gebarsten calcietbaksteentrap (buitenhoek)
+
+Outer Grey Calcite Stair=Grijze calciettrap (buitenhoek)
+Outer Grey Calcite Brick Stair=Grijze calcietbaksteentrap (buitenhoek)
+Outer Grey Calcite Block Stair=Grijze calcietbloktrap (buitenhoek)
+Outer Cracked Grey Calcite Brick Stair=Gebarsten grijze calcietbaksteentrap (buitenhoek)
+
+Outer Orange Calcite Stair=Oranje calciettrap (buitenhoek)
+Outer Orange Calcite Brick Stair=Oranje calcietbaksteentrap (buitenhoek)
+Outer Orange Calcite Block Stair=Oranje calcietbloktrap (buitenhoek)
+Outer Cracked Orange Calcite Brick Stair=Gebarsten oranje calcietbaksteentrap (buitenhoek)
+
+Outer Carnotite Stair=Carnotiettrap (buitenhoek)
+Outer Carnotite Brick Stair=Carnotietbaksteentrap (buitenhoek)
+Outer Carnotite Block Stair=Carnotietbloktrap (buitenhoek)
+Outer Cracked Carnotite Brick Stair=Gebarsten carnotietbaksteentrap (buitenhoek)
+Outer Cobbled Carnotite Stair=Carnotietkeientrap (buitenhoek)
+
+Outer Celestine Stair=Celestientrap (buitenhoek)
+Outer Celestine Brick Stair=Celestienbaksteentrap (buitenhoek)
+Outer Celestine Block Stair=Celestienbloktrap (buitenhoek)
+Outer Cracked Celestine Brick Stair=Gebarsten celestienbaksteentrap (buitenhoek)
+
+Outer Chalcanthite Stair=Chalcanthiettrap (buitenhoek)
+Outer Chalcanthite Brick Stair=Chalcanthietbaksteentrap (buitenhoek)
+Outer Chalcanthite Block Stair=Chalcanthietbloktrap (buitenhoek)
+Outer Cracked Chalcanthite Brick Stair=Gebarsten chalcanthietbaksteentrap (buitenhoek)
+Outer Cobbled Chalcanthite Stair=Chalcanthietkeientrap (buitenhoek)
+
+Outer Chrysoprase Stair=Chrysopraastrap (buitenhoek)
+Outer Chrysoprase Brick Stair=Chrysopraasbaksteentrap (buitenhoek)
+Outer Chrysoprase Block Stair=Chrysopraasbloktrap (buitenhoek)
+Outer Cracked Chrysoprase Brick Stair=Gebarsten chrysopraasbaksteentrap (buitenhoek)
+
+Outer Citrine Stair=Citrientrap (buitenhoek)
+Outer Citrine Brick Stair=Citrienbaksteentrap (buitenhoek)
+Outer Citrine Block Stair=Citrienbloktrap (buitenhoek)
+Outer Cracked Citrine Brick Stair=Gebarsten citrienbaksteentrap (buitenhoek)
+
+Outer Covellite Stair=Covelliettrap (buitenhoek)
+Outer Covellite Brick Stair=Covellietbaksteentrap (buitenhoek)
+Outer Covellite Block Stair=Covellietbloktrap (buitenhoek)
+Outer Cracked Covellite Brick Stair=Gebarsten covellietbaksteentrap (buitenhoek)
+Outer Cobbled Covellite Stair=Covellietkeientrap (buitenhoek)
+
+Outer Crocoite Stair=Crocoiettrap (buitenhoek)
+Outer Crocoite Brick Stair=Crocoietbaksteentrap (buitenhoek)
+Outer Crocoite Block Stair=Crocoietbloktrap (buitenhoek)
+Outer Cracked Crocoite Brick Stair=Gebarsten crocoietbaksteentrap (buitenhoek)
+
+Outer Diorite Stair=Dioriettrap (buitenhoek)
+Outer Diorite Brick Stair=Diorietbaksteentrap (buitenhoek)
+Outer Diorite Block Stair=Diorietbloktrap (buitenhoek)
+Outer Cracked Diorite Brick Stair=Gebarsten diorietbaksteentrap (buitenhoek)
+Outer Cobbled Diorite Stair=Diorietkeientrap (buitenhoek)
+
+Outer Erythrite Stair=Erythriettrap (buitenhoek)
+Outer Erythrite Brick Stair=Erythrietbaksteentrap (buitenhoek)
+Outer Erythrite Block Stair=Erythrietbloktrap (buitenhoek)
+Outer Cracked Erythrite Brick Stair=Gebarsten erythrietbaksteentrap (buitenhoek)
+
+Outer Eudialite Stair=Eudialiettrap (buitenhoek)
+Outer Eudialite Brick Stair=Eudialietbaksteentrap (buitenhoek)
+Outer Eudialite Block Stair=Eudialietbloktrap (buitenhoek)
+Outer Cracked Eudialite Brick Stair=Gebarsten eudialietbaksteentrap (buitenhoek)
+
+Outer Fluorite Stair=Fluoriettrap (buitenhoek)
+Outer Fluorite Brick Stair=Fluorietbaksteentrap (buitenhoek)
+Outer Fluorite Block Stair=Fluorietbloktrap (buitenhoek)
+Outer Cracked Fluorite Brick Stair=Gebarsten fluorietbaksteentrap (buitenhoek)
+
+Outer Gabbro Stair=Gabbrotrap (buitenhoek)
+Outer Cobbled Gabbro Stair=Gabbrokeientrap (buitenhoek)
+Outer Gabbro Brick Stair=Gabbrobaksteentrap (buitenhoek)
+Outer Gabbro Block Stair=Gabbrobloktrap (buitenhoek)
+Outer Cracked Gabbro Brick Stair=Gebarsten gabbrobaksteentrap (buitenhoek)
+
+Outer Galena Stair=Galeniettrap (buitenhoek)
+Outer Galena Brick Stair=Galenietbaksteentrap (buitenhoek)
+Outer Galena Block Stair=Galenietbloktrap (buitenhoek)
+Outer Cracked Galena Brick Stair=Gebarsten galenietbaksteentrap (buitenhoek)
+
+Outer Geyserite Stair=Geyseriettrap (buitenhoek)
+Outer Geyserite Block Stair=Geyserietbloktrap (buitenhoek)
+Outer Cobbled Geyserite Stair=Geyserietkeientrap (buitenhoek)
+Outer Geyserite Brick Stair=Geyserietbaksteentrap (buitenhoek)
+Outer Cracked Geyserite Brick Stair=Gebarsten geyserietbaksteentrap (buitenhoek)
+
+Outer Gneiss Stair=Gneistrap (buitenhoek)
+Outer Gneiss Block Stair=Gneisbloktrap (buitenhoek)
+Outer Cobbled Gneiss Stair=Gneiskeientrap (buitenhoek)
+Outer Gneiss Brick Stair=Gneisbaksteentrap (buitenhoek)
+Outer Cracked Gneiss Brick Stair=Gebarsten gneisbaksteentrap (buitenhoek)
+
+Outer Black Granite Stair=Zwarte graniettrap (buitenhoek)
+Outer Black Granite Brick Stair=Zwarte granietbaksteentrap (buitenhoek)
+Outer Black Granite Block Stair=Zwarte granietbloktrap (buitenhoek)
+Outer Cracked Black Granite Brick Stair=Gebarsten zwarte granietbaksteentrap (buitenhoek)
+Outer Cobbled Black Granite Stair=Zwarte granietkeientrap (buitenhoek)
+
+Outer Blue Granite Stair=Blauwe graniettrap (buitenhoek)
+Outer Blue Granite Brick Stair=Blauwe granietbaksteentrap (buitenhoek)
+Outer Blue Granite Block Stair=Blauwe granietbloktrap (buitenhoek)
+Outer Cracked Blue Granite Brick Stair=Gebarsten blauwe granietbaksteentrap (buitenhoek)
+Outer Cobbled Blue Granite Stair=Blauwe granietkeientrap (buitenhoek)
+
+Outer Gray Granite Stair=Grijze graniettrap (buitenhoek)
+Outer Gray Granite Brick Stair=Grijze granietbaksteentrap (buitenhoek)
+Outer Gray Granite Block Stair=Grijze granietbloktrap (buitenhoek)
+Outer Cracked Gray Granite Brick Stair=Gebarsten grijze granietbaksteentrap (buitenhoek)
+Outer Cobbled Gray Granite Stair=Grijze granietkeientrap (buitenhoek)
+
+Outer Green Granite Stair=Groene graniettrap (buitenhoek)
+Outer Green Granite Brick Stair=Groene granietbaksteentrap (buitenhoek)
+Outer Green Granite Block Stair=Groene granietbloktrap (buitenhoek)
+Outer Cracked Green Granite Brick Stair=Gebarsten groene granietbaksteentrap (buitenhoek)
+Outer Cobbled Green Granite Stair=Groene granietkeientrap (buitenhoek)
+
+Outer Pink Granite Stair=Roze graniettrap (buitenhoek)
+Outer Pink Granite Brick Stair=Roze granietbaksteentrap (buitenhoek)
+Outer Pink Granite Block Stair=Roze granietbloktrap (buitenhoek)
+Outer Cracked Pink Granite Brick Stair=Gebarsten roze granietbaksteentrap (buitenhoek)
+Outer Cobbled Pink Granite Stair=Roze granietkeientrap (buitenhoek)
+
+Outer Red Granite Stair=Rode graniettrap (buitenhoek)
+Outer Red Granite Brick Stair=Rode granietbaksteentrap (buitenhoek)
+Outer Red Granite Block Stair=Rode granietbloktrap (buitenhoek)
+Outer Cracked Red Granite Brick Stair=Gebarsten rode granietbaksteentrap (buitenhoek)
+Outer Cobbled Red Granite Stair=Rode granietkeientrap (buitenhoek)
+
+Outer White Granite Stair=Witte graniettrap (buitenhoek)
+Outer White Granite Brick Stair=Witte granietbaksteentrap (buitenhoek)
+Outer White Granite Block Stair=Witte granietbloktrap (buitenhoek)
+Outer Cracked White Granite Brick Stair=Gebarsten witte granietbaksteentrap (buitenhoek)
+Outer Cobbled White Granite Stair=Witte granietkeientrap (buitenhoek)
+
+Outer Yellow Granite Stair=Gele graniettrap (buitenhoek)
+Outer Yellow Granite Brick Stair=Gele granietbaksteentrap (buitenhoek)
+Outer Yellow Granite Block Stair=Gele granietbloktrap (buitenhoek)
+Outer Cracked Yellow Granite Brick Stair=Gebarsten gele granietbaksteentrap (buitenhoek)
+Outer Cobbled Yellow Granite Stair=Gele granietkeientrap (buitenhoek)
+
+Outer Heliodor Stair=Heliodoortrap (buitenhoek)
+Outer Heliodor Brick Stair=Heliodoorbaksteentrap (buitenhoek)
+Outer Heliodor Block Stair=Heliodoorbloktrap (buitenhoek)
+Outer Cracked Heliodor Brick Stair=Gebarsten heliodoorbaksteentrap (buitenhoek)
+
+Outer Howlite Stair=Howliettrap (buitenhoek)
+Outer Howlite Brick Stair=Howlietbaksteentrap (buitenhoek)
+Outer Howlite Block Stair=Howlietbloktrap (buitenhoek)
+Outer Cracked Howlite Brick Stair=Gebarsten howlietbaksteentrap (buitenhoek)
+Outer Cobbled Howlite Stair=Howlietkeientrap (buitenhoek)
+
+Outer Ilvaite Stair=Ilvaiettrap (buitenhoek)
+Outer Ilvaite Brick Stair=Ilvaietbaksteentrap (buitenhoek)
+Outer Ilvaite Block Stair=Ilvaietbloktrap (buitenhoek)
+Outer Cracked Ilvaite Brick Stair=Gebarsten ilvaietbaksteentrap (buitenhoek)
+Outer Cobbled Ilvaite Stair=Ilvaietkeientrap (buitenhoek)
+
+Outer Jade Stair=Jadetrap (buitenhoek)
+Outer Jade Brick Stair=Jadebaksteentrap (buitenhoek)
+Outer Jade Block Stair=Jadebloktrap (buitenhoek)
+Outer Cracked Jade Brick Stair=Gebarsten jadebaksteentrap (buitenhoek)
+Outer Cobbled Jade Stair=Jadekeientrap (buitenhoek)
+
+Outer Red Jasper Stair=Rode jaspistrap (buitenhoek)
+Outer Red Jasper Brick Stair=Rode jaspisbaksteentrap (buitenhoek)
+Outer Red Jasper Block Stair=Rode jaspisbloktrap (buitenhoek)
+Outer Cracked Red Jasper Brick Stair=Gebarsten rode jaspisbaksteentrap (buitenhoek)
+Outer Cobbled Red Jasper Stair=Rode jaspiskeientrap (buitenhoek)
+
+Outer Kyanite Stair=Kyaniettrap (buitenhoek)
+Outer Kyanite Brick Stair=Kyanietbaksteentrap (buitenhoek)
+Outer Kyanite Block Stair=Kyanietbloktrap (buitenhoek)
+Outer Cracked Kyanite Brick Stair=Gebarsten kyanietbaksteentrap (buitenhoek)
+Outer Cobbled Kyanite Stair=Kyanietkeientrap (buitenhoek)
+
+Outer Lapis Lazuli Stair=Lapis-lazulitrap (buitenhoek)
+Outer Lapis Lazuli Brick Stair=Lapis-lazulibaksteentrap (buitenhoek)
+Outer Lapis Lazuli Block Stair=Lapis-lazulibloktrap (buitenhoek)
+Outer Cracked Lapis Lazuli Brick Stair=Gebarsten lapis-lazulibaksteentrap (buitenhoek)
+
+Outer Lepidolite Stair=Lepidoliettrap (buitenhoek)
+Outer Lepidolite Brick Stair=Lepidolietbaksteentrap (buitenhoek)
+Outer Lepidolite Block Stair=Lepidolietbloktrap (buitenhoek)
+Outer Cracked Lepidolite Brick Stair=Gebarsten lepidolietbaksteentrap (buitenhoek)
+Outer Cobbled Lepidolite Stair=Lepidolietkeientrap (buitenhoek)
+
+Outer Blue Limestone Stair=Blauwe kalksteentrap (buitenhoek)
+Outer Blue Limestone Brick Stair=Blauwe kalksteenbaksteentrap (buitenhoek)
+Outer Blue Limestone Block Stair=Blauwe kalksteenbloktrap (buitenhoek)
+Outer Cracked Blue Limestone Brick Stair=Gebarsten blauwe kalksteenbaksteentrap (buitenhoek)
+Outer Cobbled Blue Limestone Stair=Blauwe kalksteenkeientrap (buitenhoek)
+
+Outer White Limestone Stair=Witte kalksteentrap (buitenhoek)
+Outer White Limestone Brick Stair=Witte kalksteenbaksteentrap (buitenhoek)
+Outer White Limestone Block Stair=Witte kalksteenbloktrap (buitenhoek)
+Outer Cracked White Limestone Brick Stair=Gebarsten witte kalksteenbaksteentrap (buitenhoek)
+Outer Cobbled White Limestone Stair=Witte kalksteenkeientrap (buitenhoek)
+
+Outer Marble Stair=Marmertrap (buitenhoek)
+Outer Marble Brick Stair=Marmerbaksteentrap (buitenhoek)
+Outer Marble Block Stair=Marmerbloktrap (buitenhoek)
+Outer Cracked Marble Brick Stair=Gebarsten marmerbaksteentrap (buitenhoek)
+Outer Cobbled Marble Stair=Marmerkeientrap (buitenhoek)
+
+Outer Moonstone Stair=Maansteentrap (buitenhoek)
+Outer Moonstone Brick Stair=Maansteenbaksteentrap (buitenhoek)
+Outer Moonstone Block Stair=Maansteenbloktrap (buitenhoek)
+Outer Cracked Moonstone Brick Stair=Gebarsten maansteenbaksteentrap (buitenhoek)
+
+Outer Morion Quartz Stair=Morionkwartstrap (buitenhoek)
+Outer Morion Quartz Brick Stair=Morionkwartsbaksteentrap (buitenhoek)
+Outer Morion Quartz Block Stair=Morionkwartsbloktrap (buitenhoek)
+Outer Cracked Morion Quartz Brick Stair=Gebarsten morionkwartsbaksteentrap (buitenhoek)
+
+Outer Mudstone Stair=Moddersteentrap (buitenhoek)
+Outer Cobbled Mudstone Stair=Moddersteenkeientrap (buitenhoek)
+Outer Mudstone Brick Stair=Moddersteenbaksteentrap (buitenhoek)
+Outer Mudstone Block Stair=Moddersteenbloktrap (buitenhoek)
+Outer Cracked Mudstone Brick Stair=Gebarsten moddersteenbaksteentrap (buitenhoek)
+
+Outer Prasiolite Stair=Prasioliettrap (buitenhoek)
+Outer Prasiolite Brick Stair=Prasiolietbaksteentrap (buitenhoek)
+Outer Prasiolite Block Stair=Prasiolietbloktrap (buitenhoek)
+Outer Cracked Prasiolite Brick Stair=Gebarsten prasiolietbaksteentrap (buitenhoek)
+
+Outer Pumice Stair=Puimsteentrap (buitenhoek)
+Outer Pumice Brick Stair=Puimsteenbaksteentrap (buitenhoek)
+Outer Pumice Block Stair=Puimsteenbloktrap (buitenhoek)
+Outer Cracked Pumice Brick Stair=Gebarsten puimsteenbaksteentrap (buitenhoek)
+
+Outer Pyrite Stair=Pyriettrap (buitenhoek)
+Outer Pyrite Brick Stair=Pyrietbaksteentrap (buitenhoek)
+Outer Pyrite Block Stair=Pyrietbloktrap (buitenhoek)
+Outer Cracked Pyrite Brick Stair=Gebarsten pyrietbaksteentrap (buitenhoek)
+
+Outer Quartz Stair=Kwartstrap (buitenhoek)
+Outer Quartz Brick Stair=Kwartsbaksteentrap (buitenhoek)
+Outer Quartz Block Stair=Kwartsbloktrap (buitenhoek)
+Outer Cracked Quartz Brick Stair=Gebarsten kwartsbaksteentrap (buitenhoek)
+
+Outer Rhodonite Stair=Rhodoniettrap (buitenhoek)
+Outer Rhodonite Brick Stair=Rhodonietbaksteentrap (buitenhoek)
+Outer Rhodonite Block Stair=Rhodonietbloktrap (buitenhoek)
+Outer Cracked Rhodonite Brick Stair=Gebarsten rhodonietbaksteentrap (buitenhoek)
+Outer Cobbled Rhodonite Stair=Rhodonietkeientrap (buitenhoek)
+
+Outer Rose Quartz Stair=Rozenkwartstrap (buitenhoek)
+Outer Rose Quartz Brick Stair=Rozenkwartsbaksteentrap (buitenhoek)
+Outer Rose Quartz Block Stair=Rozenkwartsbloktrap (buitenhoek)
+Outer Cracked Rose Quartz Brick Stair=Gebarsten rozenkwartsbaksteentrap (buitenhoek)
+
+Outer Scoria Stair=Scoriatrap (buitenhoek)
+Outer Scoria Brick Stair=Scoriabaksteentrap (buitenhoek)
+Outer Scoria Block Stair=Scoriabloktrap (buitenhoek)
+Outer Cracked Scoria Brick Stair=Gebarsten scoriabaksteentrap (buitenhoek)
+Outer Cobbled Scoria Stair=Scoriakeientrap (buitenhoek)
+
+Outer Serpentine Stair=Serpentijntrap (buitenhoek)
+Outer Cobbled Serpentine Stair=Serpentijnkeientrap (buitenhoek)
+Outer Serpentine Brick Stair=Serpentijnbaksteentrap (buitenhoek)
+Outer Serpentine Block Stair=Serpentijnbloktrap (buitenhoek)
+Outer Cracked Serpentine Brick Stair=Gebarsten serpentijnbaksteentrap (buitenhoek)
+
+Outer Shale Stair=Schalietrap (buitenhoek)
+Outer Shale Brick Stair=Schaliebaksteentrap (buitenhoek)
+Outer Shale Block Stair=Schaliebloktrap (buitenhoek)
+Outer Cracked Shale Brick Stair=Gebarsten schaliebaksteentrap (buitenhoek)
+Outer Cobbled Shale Stair=Schaliekeientrap (buitenhoek)
+
+Outer Slate Stair=Leisteentrap (buitenhoek)
+Outer Slate Brick Stair=Leisteenbaksteentrap (buitenhoek)
+Outer Slate Block Stair=Leisteenbloktrap (buitenhoek)
+Outer Cracked Slate Brick Stair=Gebarsten leisteenbaksteentrap (buitenhoek)
+Outer Cobbled Slate Stair=Leisteenkeientrap (buitenhoek)
+Outer Slate Tile Stair=Leisteentegeltrap (buitenhoek)
+
+Outer Smokey Quartz Stair=Rookkwartstrap (buitenhoek)
+Outer Smokey Quartz Brick Stair=Rookkwartsbaksteentrap (buitenhoek)
+Outer Smokey Quartz Block Stair=Rookkwartsbloktrap (buitenhoek)
+Outer Cracked Smokey Quartz Brick Stair=Gebarsten rookkwartsbaksteentrap (buitenhoek)
+
+Outer Soapstone Stair=Speksteentrap (buitenhoek)
+Outer Soapstone Brick Stair=Speksteenbaksteentrap (buitenhoek)
+Outer Soapstone Block Stair=Speksteenbloktrap (buitenhoek)
+Outer Cracked Soapstone Brick Stair=Gebarsten speksteenbaksteentrap (buitenhoek)
+
+Outer Sodalite Stair=Sodaliettrap (buitenhoek)
+Outer Cobbled Sodalite Stair=Sodalietkeientrap (buitenhoek)
+Outer Sodalite Brick Stair=Sodalietbaksteentrap (buitenhoek)
+Outer Sodalite Block Stair=Sodalietbloktrap (buitenhoek)
+Outer Cracked Sodalite Brick Stair=Gebarsten sodalietbaksteentrap (buitenhoek)
+
+Outer Sugilite Stair=Sugiliettrap (buitenhoek)
+Outer Sugilite Brick Stair=Sugilietbaksteentrap (buitenhoek)
+Outer Sugilite Block Stair=Sugilietbloktrap (buitenhoek)
+Outer Cracked Sugilite Brick Stair=Gebarsten sugilietbaksteentrap (buitenhoek)
+Outer Cobbled Sugilite Stair=Sugilietkeientrap (buitenhoek)
+
+Outer Green Tourmaline Stair=Groene toermalijntrap (buitenhoek)
+Outer Green Tourmaline Brick Stair=Groene toermalijnbaksteentrap (buitenhoek)
+Outer Green Tourmaline Block Stair=Groene toermalijnbloktrap (buitenhoek)
+Outer Cracked Green Tourmaline Brick Stair=Gebarsten groene toermalijnbaksteentrap (buitenhoek)
+
+Outer Paraiba Tourmaline Stair=Paraíbatoermalijntrap (buitenhoek)
+Outer Paraiba Tourmaline Brick Stair=Paraíbatoermalijnbaksteentrap (buitenhoek)
+Outer Paraiba Tourmaline Block Stair=Paraíbatoermalijnbloktrap (buitenhoek)
+Outer Cracked Paraiba Tourmaline Brick Stair=Gebarsten paraíbatoermalijnbaksteentrap (buitenhoek)
+
+Outer Pink Tourmaline Stair=Roze toermalijntrap (buitenhoek)
+Outer Pink Tourmaline Brick Stair=Roze toermalijnbaksteentrap (buitenhoek)
+Outer Pink Tourmaline Block Stair=Roze toermalijnbloktrap (buitenhoek)
+Outer Cracked Pink Tourmaline Brick Stair=Gebarsten roze toermalijnbaksteentrap (buitenhoek)
+
+Outer Travertine Stair=Travertijntrap (buitenhoek)
+Outer Cobbled Travertine Stair=Travertijnkeientrap (buitenhoek)
+Outer Travertine Brick Stair=Travertijnbaksteentrap (buitenhoek)
+Outer Travertine Block Stair=Travertijnbloktrap (buitenhoek)
+Outer Cracked Travertine Brick Stair=Gebarsten travertijnbaksteentrap (buitenhoek)
+
+Outer Yellow Travertine Stair=Gele travertijntrap (buitenhoek)
+Outer Cobbled Yellow Travertine Stair=Gele travertijnkeientrap (buitenhoek)
+Outer Yellow Travertine Brick Stair=Gele travertijnbaksteentrap (buitenhoek)
+Outer Yellow Travertine Block Stair=Gele travertijnbloktrap (buitenhoek)
+Outer Cracked Yellow Travertine Brick Stair=Gebarsten gele travertijnbaksteentrap (buitenhoek)
+
+Outer Beige Tuff Stair=Beige tufsteentrap (buitenhoek)
+Outer Cobbled Beige Tuff Stair=Beige tufsteenkeientrap (buitenhoek)
+Outer Beige Tuff Brick Stair=Beige tufsteenbaksteentrap (buitenhoek)
+Outer Beige Tuff Block Stair=Beige tufsteenbloktrap (buitenhoek)
+Outer Cracked Beige Tuff Brick Stair=Gebarsten beige tufsteenbaksteentrap (buitenhoek)
+
+Outer Grey Tuff Stair=Grijze tufsteentrap (buitenhoek)
+Outer Cobbled Grey Tuff Stair=Grijze tufsteenkeientrap (buitenhoek)
+Outer Grey Tuff Brick Stair=Grijze tufsteenbaksteentrap (buitenhoek)
+Outer Grey Tuff Block Stair=Grijze tufsteenbloktrap (buitenhoek)
+Outer Cracked Grey Tuff Brick Stair=Gebarsten grijze tufsteenbaksteentrap (buitenhoek)
+
+Outer Red Tuff Stair=Rode tufsteentrap (buitenhoek)
+Outer Cobbled Red Tuff Stair=Rode tufsteenkeientrap (buitenhoek)
+Outer Red Tuff Brick Stair=Rode tufsteenbaksteentrap (buitenhoek)
+Outer Red Tuff Block Stair=Rode tufsteenbloktrap (buitenhoek)
+Outer Cracked Red Tuff Brick Stair=Gebarsten rode tufsteenbaksteentrap (buitenhoek)
+
+Outer Turquoise Stair=Turkooistrap (buitenhoek)
+Outer Turquoise Brick Stair=Turkooisbaksteentrap (buitenhoek)
+Outer Turquoise Block Stair=Turkooisbloktrap (buitenhoek)
+Outer Cracked Turquoise Brick Stair=Gebarsten turkooisbaksteentrap (buitenhoek)
+Outer Cobbled Turquoise Stair=Turkooiskeientrap (buitenhoek)
+
+Outer Vivianite Stair=Vivianiettrap (buitenhoek)
+Outer Vivianite Brick Stair=Vivianietbaksteentrap (buitenhoek)
+Outer Vivianite Block Stair=Vivianietbloktrap (buitenhoek)
+Outer Cracked Vivianite Brick Stair=Gebarsten vivianietbaksteentrap (buitenhoek)
+
+### nodes_glowing.lua ###
+
+Glowing Apatite=Gloeiend apatiet
+Glowing Apatite Block=Gloeiend apatietblok
+Cobbled Glowing Apatite=Gloeiende apatietkeien
+Glowing Apatite Brick=Gloeiende apatietbakstenen
+Cracked Glowing Apatite Brick=Gebarsten gloeiende apatietbakstenen
+
+Glowing Calcite=Gloeiend calciet
+Glowing Calcite Block=Gloeiend calcietblok
+Cobbled Glowing Calcite=Gloeiende calcietkeien
+Glowing Calcite Brick=Gloeiende calcietbakstenen
+Cracked Glowing Calcite Brick=Gebarsten gloeiende calcietbakstenen
+
+Glowing Esperite=Gloeiend esperiet
+Glowing Esperite Block=Gloeiend esperietblok
+Cobbled Glowing Esperite=Gloeiende esperietkeien
+Glowing Esperite Brick=Gloeiende esperietbakstenen
+Cracked Glowing Esperite Brick=Gebarsten gloeiende esperietbakstenen
+
+Glowing Fluorite=Gloeiend fluoriet
+Glowing Fluorite Block=Gloeiend fluorietblok
+Cobbled Glowing Fluorite=Gloeiende fluorietkeien
+Glowing Fluorite Brick=Gloeiende fluorietbakstenen
+Cracked Glowing Fluorite Brick=Gebarsten gloeiende fluorietbakstenen
+
+Glowing Selenite=Gloeiend seleniet
+Glowing Selenite Block=Gloeiend selenietblok
+Cobbled Glowing Selenite=Gloeiende selenietkeien
+Glowing Selenite Brick=Gloeiende selenietbakstenen
+Cracked Glowing Selenite Brick=Gebarsten gloeiende selenietbakstenen
+
+Glowing Sodalite=Gloeiend sodaliet
+Glowing Sodalite Block=Gloeiend sodalietblok
+Cobbled Glowing Sodalite=Gloeiende sodalietkeien
+Glowing Sodalite Brick=Gloeiende sodalietbakstenen
+Cracked Glowing Sodalite Brick=Gebarsten gloeiende sodalietbakstenen
+
+Glowing Willemite=Gloeiend willemiet
+Glowing Willemite Block=Gloeiend willemietblok
+Cobbled Glowing Willemite=Gloeiende willemietkeien
+Glowing Willemite Brick=Gloeiende willemietbakstenen
+Cracked Glowing Willemite Brick=Gebarsten gloeiende willemietbakstenen
+
+### nodes_crystal.lua ###
+
+Budding Aegirine=Ontluikend aegirien
+Aegirine Crystal=Aegirienkristal
+
+Budding Amazonite=Ontluikend amazoniet
+Amazonite Crystal=Amazonietkristal
+
+Budding Amber=Ontluikend barnsteen
+Amber Crystal=Barnsteenkristal
+
+Budding Amethyst=Ontluikende amethist
+Amethyst Crystal=Amethistkristal
+
+Budding Celestine=Ontluikend celestien
+Celestine Crystal=Celestienkristal
+
+Budding Chalcanthite=Ontluikend chalcanthiet
+Chalcanthite Crystal=Chalcanthietkristal
+
+Budding Citrine=Ontluikende citrien
+Citrine Crystal=Citrienkristal
+
+Budding Crocoite=Ontluikend crocoiet
+Crocoite Crystal=Crocoietkristal
+
+Budding Eudialite=Ontluikend eudialiet
+Eudialite Crystal=Eudialietkristal
+
+Budding Heliodor=Ontluikende heliodoor
+Heliodor Crystal=Heliodoorkristal
+
+Budding Kyanite=Ontluikend kyaniet
+Kyanite Crystal=Kyanietkristal
+
+Budding Moonstone=Ontluikende maansteen
+Moonstone Crystal=Maansteenkristal
+
+Budding Morion Quartz=Ontluikend morionkwarts
+Morion Quartz Crystal=Morionkwartskristal
+
+Budding Prasiolite=Ontluikend prasioliet
+Prasiolite Crystal=Prasiolietkristal
+
+Budding Quartz=Ontluikend kwarts
+Quartz Crystal=Kwartskristal
+
+Budding Rose Quartz=Ontluikend rozenkwarts
+Rose Quartz Crystal=Rozenkwartskristal
+
+Budding Smokey Quartz=Ontluikend rookkwarts
+Smokey Quartz Crystal=Rookkwartskristal
+
+Budding Green Tourmaline=Ontluikende groene toermalijn
+Green Tourmaline Crystal=Groen toermalijnkristal
+
+Budding Paraiba Tourmaline=Ontluikende paraíbatoermalijn
+Paraiba Tourmaline Crystal=Paraíbatoermalijnkristal
+
+Budding Pink Tourmaline=Ontluikende roze toermalijn
+Pink Tourmaline Crystal=Roze toermalijnkristal
+
+Budding Vivianite=Ontluikend vivianiet
+Vivianite Crystal=Vivianietkristal
+
+# Added in 1.5.0: Pyroxene and Hematite
+Budding Pyroxene=Ontluikend pyroxeen
+Cracked Hematite Brick=Gebarsten hematietbakstenen
+Cracked Hematite Brick Slab=Gebarsten hematietbaksteenplaat
+Cracked Hematite Brick Stair=Gebarsten hematietbaksteentrap
+Cracked Hematite Brick Wall=Gebarsten hematietbaksteenmuur
+Cracked Pyroxene Brick=Gebarsten pyroxeenbakstenen
+Hematite=Hematiet
+Hematite Block=Hematietblok
+Hematite Block Slab=Hematietblokplaat
+Hematite Block Stair=Hematietbloktrap
+Hematite Block Wall=Hematietblokmuur
+Hematite Brick=Hematietbakstenen
+Hematite Brick Slab=Hematietbaksteenplaat
+Hematite Brick Stair=Hematietbaksteentrap
+Hematite Brick Wall=Hematietbaksteenmuur
+Hematite Slab=Hematietplaat
+Hematite Stair=Hematiettrap
+Hematite Wall=Hematietmuur
+Inner Cracked Hematite Brick Stair=Gebarsten hematietbaksteentrap (binnenhoek)
+Inner Hematite Block Stair=Hematietbloktrap (binnenhoek)
+Inner Hematite Brick Stair=Hematietbaksteentrap (binnenhoek)
+Inner Hematite Stair=Hematiettrap (binnenhoek)
+Inner Pyroxene Stair=Pyroxeentrap (binnenhoek)
+Outer Cracked Hematite Brick Stair=Gebarsten hematietbaksteentrap (buitenhoek)
+Outer Hematite Block Stair=Hematietbloktrap (buitenhoek)
+Outer Hematite Brick Stair=Hematietbaksteentrap (buitenhoek)
+Outer Hematite Stair=Hematiettrap (buitenhoek)
+Outer Pyroxene Stair=Pyroxeentrap (buitenhoek)
+Pyroxene=Pyroxeen
+Pyroxene Block=Pyroxeenblok
+Pyroxene Brick=Pyroxeenbakstenen
+Pyroxene Brick Wall=Pyroxeenbaksteenmuur
+Pyroxene Crystal=Pyroxeenkristal
+Pyroxene Slab=Pyroxeenplaat
+Pyroxene Stair=Pyroxeentrap
+Pyroxene Wall=Pyroxeenmuur
+
+# Added in 1.6.0: Flowstones
+Calcite Stalactite=Calcietstalactiet
+Calcite Stalagmite=Calcietstalagmiet
+Grey Calcite Stalactite=Grijze calcietstalactiet
+Grey Calcite Stalagmite=Grijze calcietstalagmiet
+Orange Calcite Stalactite=Oranje calcietstalactiet
+Orange Calcite Stalagmite=Oranje calcietstalagmiet
+Geyserite Stalactite=Geyserietstalactiet
+Geyserite Stalagmite=Geyserietstalagmiet
+Blue Limestone Stalactite=Blauwe kalksteenstalactiet
+Blue Limestone Stalagmite=Blauwe kalksteenstalagmiet
+White Limestone Stalactite=Witte kalksteenstalactiet
+White Limestone Stalagmite=Witte kalksteenstalagmiet
+Travertine Stalactite=Travertijnstalactiet
+Travertine Stalagmite=Travertijnstalagmiet
+Yellow Travertine Stalactite=Gele travertijnstalactiet
+Yellow Travertine Stalagmite=Gele travertijnstalagmiet
+
+# Added in 1.6.0: the missing stairs, slabs and walls
+Aegirine Block Slab=Aegirienblokplaat
+Aegirine Block Stair=Aegirienbloktrap
+Aegirine Block Wall=Aegirienblokmuur
+Aegirine Brick Slab=Aegirienbaksteenplaat
+Aegirine Brick Stair=Aegirienbaksteentrap
+Cracked Aegirine Brick Slab=Gebarsten aegirienbaksteenplaat
+Cracked Aegirine Brick Stair=Gebarsten aegirienbaksteentrap
+Cracked Aegirine Brick Wall=Gebarsten aegirienbaksteenmuur
+Cracked Pyroxene Brick Slab=Gebarsten pyroxeenbaksteenplaat
+Cracked Pyroxene Brick Stair=Gebarsten pyroxeenbaksteentrap
+Cracked Pyroxene Brick Wall=Gebarsten pyroxeenbaksteenmuur
+Inner Aegirine Block Stair=Aegirienbloktrap (binnenhoek)
+Inner Aegirine Brick Stair=Aegirienbaksteentrap (binnenhoek)
+Inner Cracked Aegirine Brick Stair=Gebarsten aegirienbaksteentrap (binnenhoek)
+Inner Cracked Pyroxene Brick Stair=Gebarsten pyroxeenbaksteentrap (binnenhoek)
+Inner Pyroxene Block Stair=Pyroxeenbloktrap (binnenhoek)
+Inner Pyroxene Brick Stair=Pyroxeenbaksteentrap (binnenhoek)
+Outer Aegirine Block Stair=Aegirienbloktrap (buitenhoek)
+Outer Aegirine Brick Stair=Aegirienbaksteentrap (buitenhoek)
+Outer Cracked Aegirine Brick Stair=Gebarsten aegirienbaksteentrap (buitenhoek)
+Outer Cracked Pyroxene Brick Stair=Gebarsten pyroxeenbaksteentrap (buitenhoek)
+Outer Pyroxene Block Stair=Pyroxeenbloktrap (buitenhoek)
+Outer Pyroxene Brick Stair=Pyroxeenbaksteentrap (buitenhoek)
+Pyroxene Block Slab=Pyroxeenblokplaat
+Pyroxene Block Stair=Pyroxeenbloktrap
+Pyroxene Block Wall=Pyroxeenblokmuur
+Pyroxene Brick Slab=Pyroxeenbaksteenplaat
+Pyroxene Brick Stair=Pyroxeenbaksteentrap

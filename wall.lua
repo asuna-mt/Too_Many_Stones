@@ -2,6 +2,18 @@
 local S = minetest.get_translator("too_many_stones")
 
 if minetest.get_modpath("walls") ~= nil then
+-- Aegirine
+walls.register("too_many_stones:aegirine_wall", S("Aegirine Wall"), "tms_aegirine.png",
+		"too_many_stones:aegirine", too_many_stones.node_sound_glass_defaults())
+
+walls.register("too_many_stones:aegirine_brick_wall", S("Aegirine Brick Wall"), "tms_aegirine_brick.png",
+		"too_many_stones:aegirine_brick", too_many_stones.node_sound_glass_defaults())
+
+walls.register("too_many_stones:aegirine_cracked_brick_wall", S("Cracked Aegirine Brick Wall"), "tms_aegirine_cracked_brick.png",
+		"too_many_stones:aegirine_cracked_brick", too_many_stones.node_sound_glass_defaults())
+
+walls.register("too_many_stones:aegirine_block_wall", S("Aegirine Block Wall"), "tms_aegirine_block.png",
+		"too_many_stones:aegirine_block", too_many_stones.node_sound_glass_defaults())
 -- Blue Agate
 walls.register("too_many_stones:agate_blue_wall", S("Blue Agate Wall"), "tms_agate_blue.png",
 		"too_many_stones:agate_blue", too_many_stones.node_sound_glass_defaults())
@@ -173,6 +185,9 @@ walls.register("too_many_stones:celestine_block_wall", S("Celestine Block Wall")
 -- Chalcanthite
 walls.register("too_many_stones:chalcanthite_wall", S("Chalcanthite Wall"), "tms_chalcanthite.png",
 		"too_many_stones:chalcanthite", too_many_stones.node_sound_glass_defaults())
+
+walls.register("too_many_stones:chalcanthite_cobble_wall", S("Cobbled Chalcanthite Wall"), "tms_chalcanthite_cobble.png",
+		"too_many_stones:chalcanthite_cobble", too_many_stones.node_sound_glass_defaults())
 		
 walls.register("too_many_stones:chalcanthite_brick_wall", S("Chalcanthite Brick Wall"), "tms_chalcanthite_brick.png",
 		"too_many_stones:chalcanthite_brick", too_many_stones.node_sound_glass_defaults())
@@ -311,6 +326,36 @@ walls.register("too_many_stones:galena_cracked_brick_wall", S("Cracked Galena Br
 
 walls.register("too_many_stones:galena_block_wall", S("Galena Block Wall"), "tms_galena_block.png",
 		"too_many_stones:galena_block", too_many_stones.node_sound_stone_defaults())
+-- Geyserite
+walls.register("too_many_stones:geyserite_wall", S("Geyserite Wall"), "tms_geyserite.png",
+		"too_many_stones:geyserite", too_many_stones.node_sound_stone_defaults())
+		
+walls.register("too_many_stones:geyserite_block_wall", S("Geyserite Block Wall"), "tms_geyserite_block.png",
+		"too_many_stones:geyserite_block", too_many_stones.node_sound_stone_defaults())
+
+walls.register("too_many_stones:geyserite_cobble_wall", S("Cobbled Geyserite Wall"), "tms_geyserite_cobble.png",
+		"too_many_stones:geyserite_cobble", too_many_stones.node_sound_stone_defaults())
+
+walls.register("too_many_stones:geyserite_brick_wall", S("Geyserite Brick Wall"), "tms_geyserite_brick.png",
+		"too_many_stones:geyserite_brick", too_many_stones.node_sound_stone_defaults())
+
+walls.register("too_many_stones:geyserite_cracked_brick_wall", S("Cracked Geyserite Brick Wall"), "tms_geyserite_cracked_brick.png",
+		"too_many_stones:geyserite_cracked_brick", too_many_stones.node_sound_stone_defaults())
+-- Gneiss
+walls.register("too_many_stones:gneiss_wall", S("Gneiss Wall"), "tms_gneiss.png",
+		"too_many_stones:gneiss", too_many_stones.node_sound_stone_defaults())
+		
+walls.register("too_many_stones:gneiss_block_wall", S("Gneiss Block Wall"), "tms_gneiss_block.png",
+		"too_many_stones:gneiss_block", too_many_stones.node_sound_stone_defaults())
+
+walls.register("too_many_stones:gneiss_cobble_wall", S("Cobbled Gneiss Wall"), "tms_gneiss_cobble.png",
+		"too_many_stones:gneiss_cobble", too_many_stones.node_sound_stone_defaults())
+
+walls.register("too_many_stones:gneiss_brick_wall", S("Gneiss Brick Wall"), "tms_gneiss_brick.png",
+		"too_many_stones:gneiss_brick", too_many_stones.node_sound_stone_defaults())
+
+walls.register("too_many_stones:gneiss_cracked_brick_wall", S("Cracked Gneiss Brick Wall"), "tms_gneiss_cracked_brick.png",
+		"too_many_stones:gneiss_cracked_brick", too_many_stones.node_sound_stone_defaults())
 -- Black Granite
 walls.register("too_many_stones:granite_black_wall", S("Black Granite Wall"), "tms_granite_black.png",
 		"too_many_stones:granite_black", too_many_stones.node_sound_stone_defaults())
@@ -339,7 +384,7 @@ walls.register("too_many_stones:granite_blue_cracked_brick_wall", S("Cracked Blu
 walls.register("too_many_stones:granite_blue_block_wall", S("Blue Granite Block Wall"), "tms_granite_blue_block.png",
 		"too_many_stones:granite_blue_block", too_many_stones.node_sound_stone_defaults())
 
-walls.register("too_many_stones:granite_blue_cobble_wall", S("Cobbled Black Granite Wall"), "tms_granite_blue_cobble.png",
+walls.register("too_many_stones:granite_blue_cobble_wall", S("Cobbled Blue Granite Wall"), "tms_granite_blue_cobble.png",
 		"too_many_stones:granite_blue_cobble", too_many_stones.node_sound_stone_defaults())
 -- Gray Granite
 walls.register("too_many_stones:granite_gray_wall", S("Gray Granite Wall"), "tms_granite_gray.png",
@@ -354,7 +399,7 @@ walls.register("too_many_stones:granite_gray_cracked_brick_wall", S("Cracked Gra
 walls.register("too_many_stones:granite_gray_block_wall", S("Gray Granite Block Wall"), "tms_granite_gray_block.png",
 		"too_many_stones:granite_gray_block", too_many_stones.node_sound_stone_defaults())
 
-walls.register("too_many_stones:granite_gray_cobble_wall", S("Cobbled Black Granite Wall"), "tms_granite_gray_cobble.png",
+walls.register("too_many_stones:granite_gray_cobble_wall", S("Cobbled Gray Granite Wall"), "tms_granite_gray_cobble.png",
 		"too_many_stones:granite_gray_cobble", too_many_stones.node_sound_stone_defaults())
 -- Green Granite
 walls.register("too_many_stones:granite_green_wall", S("Green Granite Wall"), "tms_granite_green.png",
@@ -369,7 +414,7 @@ walls.register("too_many_stones:granite_green_cracked_brick_wall", S("Cracked Gr
 walls.register("too_many_stones:granite_green_block_wall", S("Green Granite Block Wall"), "tms_granite_green_block.png",
 		"too_many_stones:granite_green_block", too_many_stones.node_sound_stone_defaults())
 
-walls.register("too_many_stones:granite_green_cobble_wall", S("Cobbled Black Granite Wall"), "tms_granite_green_cobble.png",
+walls.register("too_many_stones:granite_green_cobble_wall", S("Cobbled Green Granite Wall"), "tms_granite_green_cobble.png",
 		"too_many_stones:granite_green_cobble", too_many_stones.node_sound_stone_defaults())
 -- Pink Granite
 walls.register("too_many_stones:granite_pink_wall", S("Pink Granite Wall"), "tms_granite_pink.png",
@@ -384,7 +429,7 @@ walls.register("too_many_stones:granite_pink_cracked_brick_wall", S("Cracked Pin
 walls.register("too_many_stones:granite_pink_block_wall", S("Pink Granite Block Wall"), "tms_granite_pink_block.png",
 		"too_many_stones:granite_pink_block", too_many_stones.node_sound_stone_defaults())
 
-walls.register("too_many_stones:granite_pink_cobble_wall", S("Cobbled Black Granite Wall"), "tms_granite_pink_cobble.png",
+walls.register("too_many_stones:granite_pink_cobble_wall", S("Cobbled Pink Granite Wall"), "tms_granite_pink_cobble.png",
 		"too_many_stones:granite_pink_cobble", too_many_stones.node_sound_stone_defaults())
 -- Red Granite
 walls.register("too_many_stones:granite_red_wall", S("Red Granite Wall"), "tms_granite_red.png",
@@ -399,7 +444,7 @@ walls.register("too_many_stones:granite_red_cracked_brick_wall", S("Cracked Red 
 walls.register("too_many_stones:granite_red_block_wall", S("Red Granite Block Wall"), "tms_granite_red_block.png",
 		"too_many_stones:granite_red_block", too_many_stones.node_sound_stone_defaults())
 
-walls.register("too_many_stones:granite_red_cobble_wall", S("Cobbled Black Granite Wall"), "tms_granite_red_cobble.png",
+walls.register("too_many_stones:granite_red_cobble_wall", S("Cobbled Red Granite Wall"), "tms_granite_red_cobble.png",
 		"too_many_stones:granite_red_cobble", too_many_stones.node_sound_stone_defaults())
 -- White Granite
 walls.register("too_many_stones:granite_white_wall", S("White Granite Wall"), "tms_granite_white.png",
@@ -414,7 +459,7 @@ walls.register("too_many_stones:granite_white_cracked_brick_wall", S("Cracked Wh
 walls.register("too_many_stones:granite_white_block_wall", S("White Granite Block Wall"), "tms_granite_white_block.png",
 		"too_many_stones:granite_white_block", too_many_stones.node_sound_stone_defaults())
 
-walls.register("too_many_stones:granite_white_cobble_wall", S("Cobbled Black Granite Wall"), "tms_granite_white_cobble.png",
+walls.register("too_many_stones:granite_white_cobble_wall", S("Cobbled White Granite Wall"), "tms_granite_white_cobble.png",
 		"too_many_stones:granite_white_cobble", too_many_stones.node_sound_stone_defaults())
 -- Yellow Granite
 walls.register("too_many_stones:granite_yellow_wall", S("Yellow Granite Wall"), "tms_granite_yellow.png",
@@ -429,7 +474,7 @@ walls.register("too_many_stones:granite_yellow_cracked_brick_wall", S("Cracked Y
 walls.register("too_many_stones:granite_yellow_block_wall", S("Yellow Granite Block Wall"), "tms_granite_yellow_block.png",
 		"too_many_stones:granite_yellow_block", too_many_stones.node_sound_stone_defaults())
 
-walls.register("too_many_stones:granite_yellow_cobble_wall", S("Cobbled Black Granite Wall"), "tms_granite_yellow_cobble.png",
+walls.register("too_many_stones:granite_yellow_cobble_wall", S("Cobbled Yellow Granite Wall"), "tms_granite_yellow_cobble.png",
 		"too_many_stones:granite_yellow_cobble", too_many_stones.node_sound_stone_defaults())
 -- Heliodor
 walls.register("too_many_stones:heliodor_wall", S("Heliodor Wall"), "tms_heliodor.png",
@@ -443,6 +488,18 @@ walls.register("too_many_stones:heliodor_cracked_brick_wall", S("Cracked Heliodo
 
 walls.register("too_many_stones:heliodor_block_wall", S("Heliodor Block Wall"), "tms_heliodor_block.png",
 		"too_many_stones:heliodor_block", too_many_stones.node_sound_glass_defaults())
+-- Hematite
+walls.register("too_many_stones:hematite_wall", S("Hematite Wall"), "tms_hematite.png",
+		"too_many_stones:hematite", too_many_stones.node_sound_stone_defaults())
+
+walls.register("too_many_stones:hematite_brick_wall", S("Hematite Brick Wall"), "tms_hematite_brick.png",
+		"too_many_stones:hematite_brick", too_many_stones.node_sound_stone_defaults())
+
+walls.register("too_many_stones:hematite_cracked_brick_wall", S("Cracked Hematite Brick Wall"), "tms_hematite_cracked_brick.png",
+		"too_many_stones:hematite_cracked_brick", too_many_stones.node_sound_stone_defaults())
+
+walls.register("too_many_stones:hematite_block_wall", S("Hematite Block Wall"), "tms_hematite_block.png",
+		"too_many_stones:hematite_block", too_many_stones.node_sound_stone_defaults())
 -- Howlite
 walls.register("too_many_stones:howlite_wall", S("Howlite Wall"), "tms_howlite.png",
 		"too_many_stones:howlite", too_many_stones.node_sound_stone_defaults())
@@ -665,6 +722,18 @@ walls.register("too_many_stones:pyrite_cracked_brick_wall", S("Cracked Pyrite Br
 
 walls.register("too_many_stones:pyrite_block_wall", S("Pyrite Block Wall"), "tms_pyrite_block.png",
 		"too_many_stones:pyrite_block", too_many_stones.node_sound_stone_defaults())
+-- Pyroxene
+walls.register("too_many_stones:pyroxene_wall", S("Pyroxene Wall"), "tms_pyroxene.png",
+		"too_many_stones:pyroxene", too_many_stones.node_sound_glass_defaults())
+
+walls.register("too_many_stones:pyroxene_brick_wall", S("Pyroxene Brick Wall"), "tms_pyroxene_brick.png",
+		"too_many_stones:pyroxene_brick", too_many_stones.node_sound_glass_defaults())
+
+walls.register("too_many_stones:pyroxene_cracked_brick_wall", S("Cracked Pyroxene Brick Wall"), "tms_pyroxene_cracked_brick.png",
+		"too_many_stones:pyroxene_cracked_brick", too_many_stones.node_sound_glass_defaults())
+
+walls.register("too_many_stones:pyroxene_block_wall", S("Pyroxene Block Wall"), "tms_pyroxene_block.png",
+		"too_many_stones:pyroxene_block", too_many_stones.node_sound_glass_defaults())
 -- Quartz
 walls.register("too_many_stones:quartz_wall", S("Quartz Wall"), "tms_quartz.png",
 		"too_many_stones:quartz", too_many_stones.node_sound_glass_defaults())
@@ -860,6 +929,9 @@ walls.register("too_many_stones:tourmaline_pink_block_wall", S("Pink Tourmaline 
 -- Travertine
 walls.register("too_many_stones:travertine_wall", S("Travertine Wall"), "tms_travertine.png",
 		"too_many_stones:travertine", too_many_stones.node_sound_stone_defaults())
+
+walls.register("too_many_stones:travertine_cobble_wall", S("Cobbled Travertine Wall"), "tms_travertine_cobble.png",
+		"too_many_stones:travertine_cobble", too_many_stones.node_sound_stone_defaults())
 		
 walls.register("too_many_stones:travertine_brick_wall", S("Travertine Brick Wall"), "tms_travertine_brick.png",
 		"too_many_stones:travertine_brick", too_many_stones.node_sound_stone_defaults())
@@ -872,6 +944,9 @@ walls.register("too_many_stones:travertine_block_wall", S("Travertine Block Wall
 -- Yellow Travertine
 walls.register("too_many_stones:travertine_yellow_wall", S("Yellow Travertine Wall"), "tms_travertine_yellow.png",
 		"too_many_stones:travertine_yellow", too_many_stones.node_sound_stone_defaults())
+
+walls.register("too_many_stones:travertine_yellow_cobble_wall", S("Cobbled Yellow Travertine Wall"), "tms_travertine_yellow_cobble.png",
+		"too_many_stones:travertine_yellow_cobble", too_many_stones.node_sound_stone_defaults())
 		
 walls.register("too_many_stones:travertine_yellow_brick_wall", S("Yellow Travertine Brick Wall"), "tms_travertine_yellow_brick.png",
 		"too_many_stones:travertine_yellow_brick", too_many_stones.node_sound_stone_defaults())
